@@ -106,3 +106,9 @@ Auf iPhone und iPad wechselst du mit einem Wisch nach links oder rechts zwischen
 ## Modellwechsel und Dauerbetrieb
 
 Fällt ein Gemini-Modell aus (Limit leer, Modell abgeschaltet, Fehler), probieren `update.py` und die Einzelanalyse in der App automatisch das nächste: erst `gemini-2.5-flash`, dann `gemini-2.5-flash-lite`, `gemini-2.5-pro`, `gemini-2.0-flash`, danach alle weiteren verfügbaren Flash-Modelle laut Google. Eigene Reihenfolge: Variable `GEMINI_MODELS` (mit Komma getrennt) in GitHub unter Settings, Secrets and variables, Actions, Variables. GitHub schaltet geplante Läufe nach 60 Tagen ohne Änderungen im Repository ab. Der Workflow macht deshalb einen Leer-Commit, falls 30 Tage nichts passiert ist. "Für immer" kann niemand garantieren: Wenn Google den Key sperrt, alle Modelle abschaltet oder das Gratis-Limit streicht, scheitert der Lauf, GitHub schickt dann eine E-Mail über den fehlgeschlagenen Lauf.
+
+## Verbindungen und Design
+
+Oben rechts in der Leiste (iPhone: unter "Mehr") steht der Tab "Verbindungen". Er zeigt, welche Dienste verbunden sind (Kurs-API, Gemini, Euro-Kurs, TradingView, Tagesanalyse), maskiert die Keys (nur die letzten 4 Zeichen), testet jede Verbindung einzeln oder alle auf einmal und listet die letzten Läufe von GitHub Actions mit Link zum Protokoll. Der Punkt am Symbol ist grün, orange (etwas fehlt) oder rot (Fehler). GitHub-Secrets kann die App nicht lesen. `update.py` schreibt deshalb in `data.json` unter `meta`, ob Gemini oder Claude gelaufen ist, mit welchem Modell und ob mit Websuche.
+
+Das Design ist jetzt neutral im Stil von Liquid Glass (Graphit statt Blau, keine farbigen Leuchtflächen). Die Akzentfarbe stellst du im Tab "Verbindungen" ein: Graphit, Indigo, Lila, Orange, Mint oder wieder Blau.

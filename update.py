@@ -150,6 +150,8 @@ def gemini_models():
         print("Modellliste nicht abrufbar, nutze Standardliste:", str(e)[:80])
         return pref
 
+USED = {}
+
 def llm(prompt, maxtok=12000, ctx=False):
     global NOSEARCH
     """Fragt Gemini (mit Google-Suche) oder Claude (mit Websuche) und gibt den Text zurück."""
@@ -174,6 +176,7 @@ def llm(prompt, maxtok=12000, ctx=False):
                     text = "".join(x.get("text", "") for x in parts)
                     if text.strip():
                         print("Gemini-Modell:", gm)
+                        USED.update(engine="gemini", model=gm, search=not NOSEARCH)
                         return text
                     last = f"{gm}: leere Antwort"
                     break
@@ -205,6 +208,7 @@ def llm(prompt, maxtok=12000, ctx=False):
     })
     with urllib.request.urlopen(req, timeout=600) as r:
         resp = json.load(r)
+    USED.update(engine="claude", model=MODEL, search=True)
     return "".join(b.get("text", "") for b in resp.get("content", []) if b.get("type") == "text")
 
 def jsonof(text, kind="{"):
@@ -336,5 +340,6 @@ hist = list(prev.get("history", []))
 if prev.get("date") != new["date"]:
     hist.append({k: prev.get(k) for k in ("date", "tl", "summary", "indices", "today", "report", "scenarios")})
 new["history"] = hist[-30:]
+new["meta"] = {**USED, "run": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")}
 json.dump(new, open("data.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("data.json aktualisiert für", new["date"])
