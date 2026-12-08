@@ -29,69 +29,69 @@
   "close": 26454.18,
   "recordDate": "nicht belegt"
  },
- "summary": "Die US-Indizes gaben am jüngsten Handelstag nach, während die Anleger auf den anstehenden Zinsentscheid der Fed blickten. Der S&P 500 sank um 1,02 %, der Nasdaq Composite um 1,49 %, der Dow Jones um 0,67 % und der Nasdaq 100 um 1,64 %. Der VIX stieg um 7,34 % auf 23.26.",
+ "summary": "Die US-Indizes gaben am Handelstag vom 7. Dezember 2026 nach. Belastet von Kursverlusten bei großen Halbleiter- und Technologieaktien sowie Fusionsabsagen fiel der S&P 500 um 1,02 %, der Nasdaq Composite um 1,49 %, der Dow Jones um 0,67 % und der Nasdaq 100 um 1,64 %. Der Volatilitätsindex VIX kletterte um 7,34 % auf 23.26.",
  "movers": [
   {
    "s": "NASDAQ:META",
    "n": "Meta Platforms",
    "p": 3.98,
-   "why": "Kursgewinn im US-Handel laut Korb."
-  },
-  {
-   "s": "NASDAQ:MSFT",
-   "n": "Microsoft",
-   "p": 1.9,
-   "why": "Kursgewinn im US-Handel laut Korb."
+   "why": "Gewinne dank positiver Dynamik im Bereich KI-Agenten und relativer Stärke gegenüber anderen Big-Tech-Konzernen."
   },
   {
    "s": "NYSE:DIS",
    "n": "Disney",
    "p": 2.24,
-   "why": "Kursgewinn im US-Handel laut Korb."
+   "why": "Erreichte ein Vier-Jahres-Hoch nach einer Dividendenanhebung um 33 %."
+  },
+  {
+   "s": "NASDAQ:MSFT",
+   "n": "Microsoft",
+   "p": 1.9,
+   "why": "Behauptete sich mit Gewinnen trotz des Abverkaufs im breiteren Technologiesektor."
   },
   {
    "s": "NASDAQ:NFLX",
    "n": "Netflix",
    "p": 1.72,
-   "why": "Kursgewinn im US-Handel laut Korb."
+   "why": "Zuwächse im Kommunikationssektor (XLC), der als einziger S&P-500-Sektor im Plus schloss."
   },
   {
    "s": "NASDAQ:TSLA",
    "n": "Tesla",
    "p": -10.36,
-   "why": "Kursrückgang im US-Handel laut Korb."
+   "why": "Einbruch um über 10 % nach dem Scheitern der Fusionsgespräche mit SpaceX aufgrund von Preisdiskrepanzen."
   },
   {
    "s": "NASDAQ:NVDA",
    "n": "Nvidia",
    "p": -5.72,
-   "why": "Kursrückgang im US-Handel laut Korb."
+   "why": "Unter Druck nach DOJ-Anklagen wegen Halbleiter-Smuggels nach China und Bohren in der Kongressanhörung von CEO Jensen Huang."
   },
   {
    "s": "NASDAQ:AMD",
    "n": "AMD",
    "p": -4.98,
-   "why": "Kursrückgang im US-Handel laut Korb."
+   "why": "Abgaben im Zuge des Ausverkaufs im Halbleiterbereich und Sorgen über KI-Kapitalströme."
   },
   {
    "s": "NASDAQ:INTC",
    "n": "Intel",
    "p": -4.91,
-   "why": "Kursrückgang im US-Handel laut Korb."
+   "why": "Belastet durch die Sektorschwäche bei Halbleitern und Berichte über Engpässe bei KI-Mikrochips."
   }
  ],
  "scenarios": [
   {
-   "t": "Fortsetzung des Abwärtsdrucks",
-   "x": "Die Aktienmärkte leiden unter dem Gewicht großer Technologiewerte und anhaltenden Zinsängsten."
+   "t": "Fortgesetzter Druck auf den Technologiesektor",
+   "x": "Anhaltende Ermittlungen bezüglich Exportkontrollen, Schwäche im Halbleiterbereich und Sorgen über KI-Kapitalallokationen könnten Big-Tech-Aktien weiter belasten."
   },
   {
-   "t": "Zinsangst und Geldpolitik",
-   "x": "Die von der Federal Reserve erwarteten Zinserhöhungen und Diskussionen über das Tempo für 2027 belasten das Marktgeschehen."
+   "t": "Zinsentscheid und Rhetorik der Fed",
+   "x": "Die Federal Reserve steht vor Zinserhöhungen zur Bekämpfung der Inflation, während politischer Druck von US-Präsident Trump auf Zinsentscheidungen trifft."
   },
   {
-   "t": "Politischer und regulatorischer Druck",
-   "x": "Untersuchungen, Exportkontrollfragen (wie im Fall Nvidia und Megaspeed) sowie Risiken eines Regierungs-Shutdowns belasten die Märkte."
+   "t": "Fiskalpolitische Unsicherheiten in Washington",
+   "x": "Ein drohender Regierungs-Shutdown am Wochenende in den USA verstärkt die Marktvolatilität und die Zurückhaltung der Investoren."
   }
  ],
  "ticker": [
@@ -143,46 +143,46 @@
   }
  ],
  "risks": [
-  "Looming interest rate increases by the Federal Reserve and debate over the 2027 pace.",
-  "Risiken eines US-Regierungs-Shutdowns ab diesem Wochenende.",
-  "Untersuchungen und Exportkontroll-Vorwürfe im Zusammenhang mit Nvidia und Megaspeed.",
-  "Schwierige Marktbedingungen in der europäischen Industrie und steigende Insolvenzen in Deutschland."
+  "Anstehender Zinsentscheid der US-Notenbank Fed und Debatte über weitere Zinserhöhungen.",
+  "Steigendes Risiko eines US-Regierungs-Shutdowns zum kommenden Wochenende.",
+  "US-DOJ-Anklagen wegen Umleitung von Nvidia-Halbleitern nach China und politische Befragungen im Kongress.",
+  "Scheitern von Fusionsgesprächen (Tesla/SpaceX) und Engpässe bei KI-Mikrochips in der Elektroindustrie."
  ],
  "radar": [
   {
-   "s": "NASDAQ:META",
-   "n": "Meta Platforms",
-   "th": "Solide Kursentwicklung im S&P-500-Korb (+3,98 %).",
-   "src": "Marktdaten, 8. Dez. 2026",
-   "r": "Regulatorischer Druck auf Social-Media-Konzerne."
+   "s": "NASDAQ:TSLA",
+   "n": "Tesla",
+   "th": "Starker Kursverlust (-10,36 %) nach Abbruch der Fusionsgespräche mit SpaceX.",
+   "src": "Electrek, MarketWatch, 7.-8. Dez. 2026",
+   "r": "Hohe Volatilität und Bewertungsrisiken."
   },
   {
-   "s": "NASDAQ:MSFT",
-   "n": "Microsoft",
-   "th": "Führende Rolle im Technologiesektor mit einem Plus von 1,90 %.",
-   "src": "Marktdaten, 8. Dez. 2026",
-   "r": "Technologie- und Sektor-Volatilität."
+   "s": "NASDAQ:NVDA",
+   "n": "Nvidia",
+   "th": "Rückgang um 5,72 % durch DOJ-Smuggling-Anklagen und Befragung im Kongress.",
+   "src": "MarketWatch, CNBC, 8. Dez. 2026",
+   "r": "Exportkontrollen und Governance-Diskussionen."
+  },
+  {
+   "s": "NASDAQ:META",
+   "n": "Meta Platforms",
+   "th": "Plus von 3,98 % durch Stärke bei KI-Agenten und Kommunikation.",
+   "src": "Barron's, Yahoo Finance, 8. Dez. 2026",
+   "r": "Allgemeine Markt- und Regulierungsrisiken."
+  },
+  {
+   "s": "NYSE:DIS",
+   "n": "Disney",
+   "th": "Erreichte ein Vier-Jahres-Hoch nach Dividendensteigerung um 33 %.",
+   "src": "TipRanks, 24/7 Wall St., 8. Dez. 2026",
+   "r": "Streikandrohung im Disneyland Hotel."
   },
   {
    "s": "XETR:MUV2",
    "n": "Munich Re",
-   "th": "Kursgewinn von 1,96 % im DAX.",
-   "src": "Marktdaten, 8. Dez. 2026",
-   "r": "Cyber-Risiken und Schadensereignisse."
-  },
-  {
-   "s": "XETR:IFX",
-   "n": "Infineon",
-   "th": "Kursrückgang im DAX (-3,48 %) durch branchenweite Chip-Engpässe.",
-   "src": "Marktdaten, 8. Dez. 2026",
-   "r": "Engpässe bei Mikrochips und zyklische Risiken."
-  },
-  {
-   "s": "XETR:DBK",
-   "n": "Deutsche Bank",
-   "th": "Leichtes Plus von 0,61 % im DAX.",
-   "src": "Marktdaten, 8. Dez. 2026",
-   "r": "Bankensektor- und Zinsrisiken."
+   "th": "Plus von 1,96 % im DAX trotz gemeldeter Cyberattacken.",
+   "src": "Tagesschau, AktienCheck, 8. Dez. 2026",
+   "r": "Cyber-Risiken und Schadensabwicklungen."
   }
  ],
  "media": {
@@ -219,70 +219,70 @@
    ]
   ]
  },
- "tl": "Die US-Börsen gaben nach, während die Wall Street mit der bevorstehenden Zinsentscheidung der Fed und regulatorischen Themen ringt.",
+ "tl": "Die US-Börsen schlossen schwächer vor der Fed-Zinsentscheidung, während Tesla nach geplatzten Fusionsgesprächen einbrach und Chip-Aktien unter Aufsichtsdruck gerieten.",
  "today": [
   {
-   "h": "Rückgänge an der Wall Street",
-   "x": "Die US-Indizes gaben nach: S&P 500 -1,02 % auf 7222.54 Punkte, Nasdaq Composite -1,49 %, Dow Jones -0,67% und Nasdaq 100 -1,64 %."
+   "h": "Abgaben an den US-Märkten",
+   "x": "Der S&P 500 sank um 1,02 %, der Nasdaq Composite verlor 1,49 % und der Dow Jones gab um 0,67 % nach, während der VIX auf 23,26 stieg."
   },
   {
-   "h": "Fed-Zinserhöhung im Fokus",
-   "x": "Die Federal Reserve bereitet sich auf eine erwartete Zinserhöhung vor, während die Debatte über das Tempo für 2027 zunimmt und US-Präsident Trump Zinssenkungen fordert."
+   "h": "Tesla bricht nach geplatztem SpaceX-Deal ein",
+   "x": "Die Aktie von Tesla verlor 10,36 %, nachdem Verhandlungen über den Zusammenschluss mit SpaceX wegen Preisuneinigkeiten beendet wurden."
   },
   {
-   "h": "Justiz und Exportkontrollen im Fokus",
-   "x": "Das US-Justizministerium hat einen chinesischen Manager im Auftrag von Megaspeed wegen der Umleitung von Nvidia-Chips angeklagt, was die Aufmerksamkeit auf Exportkontrollregeln lenkt."
+   "h": "Halbleitersektor unter Druck",
+   "x": "Nvidia (-5,72 %), AMD (-4,98 %) und Intel (-4,91 %) gaben deutlich nach, belastet durch DOJ-Anklagen zu Chip-Schmuggel und Nachrichten über Bauteile-Engpässe."
   },
   {
-   "h": "Risiko eines Regierungs-Shutdowns",
-   "x": "Die Risiken für einen Regierungs-Shutdown in Washington steigen zum Ende der Woche, was zu möglichen Reise- und Behördenunterbrechungen führen könnte."
+   "h": "Bevorstehende Fed-Zinsentscheidung",
+   "x": "Die Federal Reserve steuert auf einen Zinsentscheid zu; erwartet wird eine Zinserhöhung zur Inflationsbekämpfung entgegen den Forderungen von Präsident Trump nach Zinssenkungen."
   }
  ],
  "report": [
   {
    "h": "Die Marktlage",
    "p": [
-    "Die US-Märkte verzeichneten Rückgänge, belastet durch ein schweres Umfeld für Technologieunternehmen (WSJ, MarketWatch). Der S&P 500 schloss bei 7222.54 Punkten (-1.02 %), der Nasdaq Composite bei 23826.04 Punkten (-1.49 %), der Dow Jones bei 50420.61 Punkten (-0.67 %) und der Nasdaq 100 bei 26454.18 Punkten (-1.64 %).",
-    "Der VIX stieg um 7.34 % auf 23.26. Unter den Sektoren verzeichnete Kommunikation (XLC) mit +1.74 % den stärksten Zuwachs, während Technologie (XLK) mit -2.23 %, zyklischer Konsum (XLY) mit -2.18 % und Industrie (XLI) mit -2.19 % nachgaben."
+    "Die US-Aktienmärkte verzeichneten am 7. Dezember 2026 deutliche Kursverluste, vor allem getrieben von Abgaben in den Sektoren Technologie (XLK -2.23 %), zyklischer Konsum (XLY -2.18 %) und Industrie (XLI -2.19 %). Der S&P 500 schloss bei 7222,54 Punkten (-1,02 %), der Nasdaq Composite bei 23826,04 Punkten (-1,49 %) und der Dow Jones bei 50420,61 Punkten (-0,67 %). Der Nasdaq 100 gab um 1,64 % auf 26454,18 Punkte nach.",
+    "Der Volatilitätsindex VIX legte um 7,34 % auf 23,26 Punkte zu. Einzig der Kommunikationssektor (XLC) konnte sich mit einem Plus von 1,74 % gegen den negativen Trend behaupten, getragen von Gewinnen bei Meta Platforms (+3,98 %) und Disney (+2,24 %)."
    ]
   },
   {
-   "h": "Geldpolitik und Fed-Erwartungen",
+   "h": "Geplatzter Tesla-SpaceX-Deal und Druck auf Tech",
    "p": [
-    "Die Federal Reserve wird voraussichtlich mit Zinserhöhungen voranschreiten, obwohl Warnungen aus der Wall Street laut werden und die Zentralbank seit mehreren Jahren darum kämpft, die Inflation auf ihr 2-Prozent-Ziel zurückzubringen (MarketWatch).",
-    "Während die Fed vor einer erwarteten Zinserhöhung steht, sorgt der Druck von US-Präsident Trump für anhaltende Diskussionen, der stattdessen Zinssenkungen und eine Lockerung fordert."
+    "Im Mittelpunkt des Tagesgeschehens stand der Kurseinbruch der Tesla-Aktie um 10,36 % auf 368,12 USD. Medienberichten zufolge wurden die Fusionsgespräche zwischen Tesla und SpaceX aufgrund unüberbrückbarer Preisvorstellungen eingestellt, was zu einem Marktwertverlust im dreistelligen Milliardenbereich führte.",
+    "Zusätzlicher Druck lastete auf dem Chip-Sektor. Das US-Justizministerium (DOJ) erhob Anklage gegen drei Personen bezüglich des Schmuggels von Nvidia-Halbleitern nach China im Auftrag von Megaspeed. Nvidia-Chef Jensen Huang sah sich zudem kritischen Fragen im US-Kongress ausgesetzt. Nvidia verlor 5,72 %, während AMD um 4,98 % und Intel um 4,91 % nachgaben."
    ]
   },
   {
-   "h": "Regulierung und geopolitische Spannungen",
+   "h": "Geldpolitik und makroökonomisches Umfeld",
    "p": [
-    "Das US-Justizministerium hat einen chinesischen Manager, der für Megaspeed tätig war, wegen der Umleitung von Nvidia-Chips angeklagt, zusammen mit zwei weiteren Personen (MarketWatch). Dies geschieht vor dem Hintergrund einer intensiven Fixierung von Silicon Valley, Wall Street und Washington auf die Einhaltung von US-Exportkontrollregeln.",
-    "Zudem gerät Nvidia-Chef Jensen Huang nach einer Kongressanhörung, bei der er zu seiner Beziehung zu der ehemaligen Megaspeed-Führungskraft Alice Huang befragt wurde, weiter unter Druck, wobei auch Spenden für einen geplanten Ballsaal im Weißen Haus und Differenzen mit dem Nvidia-Chefjurist thematisiert wurden (CNBC, Tagesschau)."
+    "Die Marktteilnehmer richteten ihren Blick gebannt auf die bevorstehende Zinsentscheidung der Federal Reserve. Trotz Warnungen von Teilen der Wall Street steuert die US-Notenbank auf Zinserhöhungen zu, um die hartnäckige Inflation in Richtung des 2-Prozent-Ziels zu drängen.",
+    "Dies geschieht vor dem Hintergrund politischer Kontroversen, da US-Präsident Donald Trump erneut vehement Zinssenkungen fordert und die Zinspolitik der Fed scharf kritisiert."
    ]
   },
   {
-   "h": "Wirtschaftsrisiken und politische Lage in Washington",
+   "h": "Fiskalpolitische Risiken und Industrie-Herausforderungen",
    "p": [
-    "Die Chancen für einen Regierungs-Shutdown ab diesem Wochenende steigen in Washington, was bei einem Eintritt zu Reise- und Parkschließungen sowie Verzögerungen bei staatlichen Leistungen führen könnte (MarketWatch).",
-    "In Deutschland zeigt der Bericht der Tagesschau, dass die Chemie- und Pharmaindustrie im vierten schwierigen Jahr in Folge steckt, die Produktion gesunken ist und die Insolvenzen in Deutschland einen deutlichen Anstieg verzeichnen."
+    "In Washington steigen unterdessen die Risiken für einen Regierungs-Shutdown zum kommenden Wochenende. Ein Shutdown könnte zu Schließungen staatlicher Einrichtungen, Verzögerungen bei Leistungszahlungen und Störungen im Reiseverkehr führen.",
+    "In Deutschland driftete der DAX auf 25799,36 Punkte (-0,45 %) ab. Berichte der Tagesschau hoben die angespannte Lage in der deutschen Chemieindustrie hervor, die im vierten Jahr in Folge mit Produktionsrückgängen kämpft, sowie einen rapiden Anstieg bei Unternehmensinsolvenzen."
    ]
   },
   {
-   "h": "Sektor- und Aktienentwicklungen",
+   "h": "Lichtblicke und Sektor-Gewinner",
    "p": [
-    "Im S&P 500 führten Charter und Comcast die Gewinnerliste an, begünstigt durch einen Stolperstein bei AT&T im Breitbandbereich (MarketWatch). Im großen US-Korb stachen Meta (+3.98 %) und Microsoft (+1.90 %) hervor, während Tesla (-10.36 %), Nvidia (-5.72 %) und AMD (-4.98 %) nachgaben.",
-    "Im DAX schloss der Index bei 25799.36 Punkten (-0.45 %), belastet durch schwache Konjunkturdaten und den anstehenden US-Zinsentscheid. Munich Re zeigte sich mit +1.96 % fester, während Infineon um 3.48 % nachgab."
+    "Trotz des breiten Marktdrucks gab es vereinzelte Gewinner. Meta Platforms profitierte mit einem Zuwachs von 3,98 % von der positiven Einschätzung seiner KI-Agenten-Strategie. Auch Disney legte um 2,24 % zu und erreichte ein Vier-Jahres-Hoch, unterstützt von einer Dividendenanhebung um 33 %.",
+    "Im Telekommunikationsbereich stachen Charter und Comcast positiv hervor, während Microsoft (+1,90 %) den Technologiesektor stützte. Im DAX behaupteten sich Munich Re (+1,96 %) und BASF (+0,94 %) im Plus."
    ]
   }
  ],
  "calendar": [
   {
    "d": "Di, 8. Dez. 2026",
-   "t": "Zinsdebatte und Berichte über Exportkontrollen"
+   "t": "Debatte im Vorfeld des anstehenden US-Fed-Zinsentscheids"
   },
   {
    "d": "Wochenende",
-   "t": "Risiko eines beginnenden US-Regierungs-Shutdowns"
+   "t": "Möglicher Beginn eines US-Regierungs-Shutdowns"
   }
  ],
  "videos": [
@@ -348,36 +348,36 @@
  "sectorsNote": "1-Tages-Veränderung der S&P-500-Sektor-ETFs zum Stand 7. Dezember 2026 aus den bereitgestellten Daten.",
  "de": {
   "updated": "7. Dezember 2026",
-  "summary": "Der DAX driftete am 7. Dezember 2026 ins Minus und schloss bei 25799.36 Punkten (-0.45 %). Schwache Konjunkturdaten und der in den USA anstehende Zinsentscheid hielten Anleger zurück. Die deutsche Chemieindustrie und der Maschinenbau verzeichnen ein schwieriges Jahr, und die Zahl der Insolvenzen steigt deutlich.",
+  "summary": "Der DAX schloss am 7. Dezember 2026 bei 25799,36 Punkten (-0,45 %). Zurückhaltung vor dem US-Zinsentscheid und schwache heimische Konjunkturdaten belasteten das Marktgeschehen. In Deutschland steigen die Insolvenzen branchenübergreifend an, während die Chemiebranche das vierte schwere Jahr erlebt.",
   "winners": [
    {
     "n": "Munich Re",
     "p": 1.96,
-    "why": "Kursgewinn im DAX-Korb.",
+    "why": "Gewinne vor dem Ausblick 2027 trotz Schlagzeilen über Cyberattacken.",
     "s": "XETR:MUV2"
    },
    {
     "n": "BASF",
     "p": 0.94,
-    "why": "Kursgewinn im DAX-Korb.",
+    "why": "Erholung im DAX-Korb trotz schwieriger Lage der Chemiebranche.",
     "s": "XETR:BAS"
    },
    {
     "n": "Allianz",
     "p": 0.88,
-    "why": "Kursgewinn im DAX-Korb.",
+    "why": "Kursplus im DAX-Korb.",
     "s": "XETR:ALV"
    },
    {
     "n": "Dt. Bank",
     "p": 0.61,
-    "why": "Kursgewinn im DAX-Korb.",
+    "why": "Leichter Zuwachs bei Bankenwerten.",
     "s": "XETR:DBK"
    },
    {
     "n": "BMW",
     "p": 0.42,
-    "why": "Kursgewinn im DAX-Korb.",
+    "why": "Leichter Kursgewinn im DAX.",
     "s": "XETR:BMW"
    }
   ],
@@ -385,7 +385,7 @@
    {
     "n": "Infineon",
     "p": -3.48,
-    "why": "Kursrückgang im DAX-Korb.",
+    "why": "Druck auf Chipaktien durch Engpässe bei KI-Mikrochips.",
     "s": "XETR:IFX"
    },
    {
@@ -397,94 +397,103 @@
    {
     "n": "Airbus",
     "p": -1.24,
-    "why": "Kursrückgang im DAX-Korb.",
+    "why": "Kursverlust im Industriesegment.",
     "s": "XETR:AIR"
    },
    {
     "n": "Siemens",
     "p": -1.03,
-    "why": "Kursrückgang im DAX-Korb.",
+    "why": "Rückgang im Industriebereich.",
     "s": "XETR:SIE"
    },
    {
     "n": "SAP",
     "p": -0.96,
-    "why": "Kursrückgang im DAX-Korb.",
+    "why": "Abgaben im Einklang mit der internationalen Tech-Schwäche.",
     "s": "XETR:SAP"
    }
   ]
  },
  "news": {
   "updated": "8. Dezember 2026",
-  "note": "Zusammengestellt aus den Berichten von CNBC, MarketWatch und Tagesschau.",
+  "note": "Zusammengestellt aus den Berichten von MarketWatch, CNBC und Tagesschau.",
   "items": [
    {
-    "h": "DOJ charges Chinese executive working on Megaspeed’s behalf of diverting Nvidia chips",
+    "h": "US-Justizministerium klagt Personen wegen Schmuggel von Nvidia-Chips an",
     "reg": "USA / China",
     "dir": "Regulierung",
-    "what": "Das US-Justizministerium hat einen chinesischen Manager wegen der Umleitung von Nvidia-Chips angeklagt.",
-    "up": "Sicherheitsbehörden",
-    "down": "Betroffene Technologie- und Chipwerte",
+    "what": "Das DOJ klagte drei Personen an, die Nvidia-Halbleiter im Auftrag von Megaspeed nach China umgeleitet haben sollen.",
+    "up": "Sicherheitsbehörden / Aufsicht",
+    "down": "Betroffene Halbleiteraktien",
     "tk": [
      "NASDAQ:NVDA"
     ]
    },
    {
-    "h": "Risks for a government shutdown rise in Washington",
+    "h": "Tesla-Aktie stürzt nach Abbruch der SpaceX-Fusionsgespräche ab",
+    "reg": "USA",
+    "dir": "M&A / Unternehmen",
+    "what": "Die Verhandlungen über eine Fusion von Tesla und SpaceX wurden wegen Preisdiskrepanzen beendet.",
+    "up": "nicht belegt",
+    "down": "Tesla",
+    "tk": [
+     "NASDAQ:TSLA"
+    ]
+   },
+   {
+    "h": "Steigende Wahrscheinlichkeit für US-Regierungs-Shutdown",
     "reg": "USA",
     "dir": "Politik",
-    "what": "Die Wahrscheinlichkeit eines Regierungs-Shutdowns am Wochenende steigt, was zu Reisedrahtseilakten und Behördenschließungen führen kann.",
+    "what": "Das Risiko eines Shutdowns ab diesem Wochenende steigt in Washington, was zu Behörden- und Reisebehinderungen führen könnte.",
     "up": "nicht belegt",
-    "down": "Reise- und Tourismuswerte",
+    "down": "Breiter Markt / Reisebranche",
     "tk": [
-     "AMEX:SPY"
+     "FOREXCOM:SPXUSD"
     ]
    },
    {
-    "h": "Deutlicher Anstieg bei Insolvenzen in Deutschland",
+    "h": "Engpässe bei KI-Chips bremsen Elektroindustrie und Insolvenzen steigen in Deutschland",
     "reg": "Deutschland",
     "dir": "Wirtschaft",
-    "what": "Die Zahl der Unternehmensinsolvenzen in Deutschland steigt rapide und betrifft fast alle Branchen.",
+    "what": "Immer mehr deutsche Unternehmen werden durch Chip-Engpässe gehemmt, während die Insolvenzzahlen steigen.",
     "up": "nicht belegt",
-    "down": "Deutsche Industrie und heimische Unternehmen",
+    "down": "Deutsche Industrieaktien",
     "tk": [
-     "XETR:DAX"
-    ]
-   },
-   {
-    "h": "Chemieindustrie und Audi-Standortentscheidung",
-    "reg": "Deutschland",
-    "dir": "Industrie",
-    "what": "Die deutsche Chemieindustrie steckt im vierten schwierigen Jahr mit sinkender Produktion. Audi sichert den Standort Neckarsulm unter Kostensenkungsauflagen, während Betriebsräte Jobabbausorgen äußern.",
-    "up": "nicht belegt",
-    "down": "Chemie- und Automobilwerte",
-    "tk": [
-     "XETR:BAS",
-     "XETR:MBG"
+     "XETR:DAX",
+     "XETR:IFX"
     ]
    }
   ]
  },
  "feed": {
   "updated": "8. Dezember 2026",
-  "note": "Quellen: CNBC, MarketWatch, Tagesschau.",
+  "note": "Quellen: MarketWatch, CNBC, Tagesschau.",
   "items": [
    {
     "t": "8. Dec 2026",
     "src": "MarketWatch",
-    "h": "Fed likely to forge ahead with rate hikes despite Wall Street warnings",
-    "sum": "Die US-Zentralbank kämpft weiter gegen hartnäckige Inflation und steuert auf Zinserhöhungen zu.",
+    "h": "DOJ charges 3 people with smuggling Nvidia chips into China",
+    "sum": "US-Behörden greifen bei Verstößen gegen Halbleiter-Exportkontrollen durch.",
     "mood": "neg",
     "tk": [
-     "AMEX:SPY",
-     "NASDAQ:QQQ"
+     "NASDAQ:NVDA"
     ]
    },
    {
     "t": "8. Dec 2026",
     "src": "MarketWatch",
-    "h": "Charter and Comcast lead S&P 500 gainers",
-    "sum": "Nach AT&T-Breitbandproblemen verzeichnen Charter und Comcast kräftige Kursgewinne.",
+    "h": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+    "sum": "Die US-Zentralbank hält am Zinserhöhungskurs fest, um die Inflation auf 2 % zu senken.",
+    "mood": "neg",
+    "tk": [
+     "FOREXCOM:SPXUSD"
+    ]
+   },
+   {
+    "t": "8. Dec 2026",
+    "src": "MarketWatch",
+    "h": "Charter's stock is leading S&P 500 gainers, and Comcast's isn't far behind",
+    "sum": "Stolpersteine bei AT&T im Breitbandbereich lassen Aktien von Charter und Comcast steigen.",
     "mood": "pos",
     "tk": [
      "NASDAQ:CHTR",
@@ -494,38 +503,28 @@
    {
     "t": "8. Dec 2026",
     "src": "MarketWatch",
-    "h": "DOJ charges Chinese executive over diverted Nvidia chips",
-    "sum": "Das Justizministerium geht gegen die Umleitung von Halbleitern an China vor.",
+    "h": "Why the risks for a government shutdown this week are rising in Washington",
+    "sum": "Drohender Regierungs-Shutdown könnte zu Unterbrechungen bei Reisen und Ämtern führen.",
     "mood": "neg",
     "tk": [
-     "NASDAQ:NVDA"
-    ]
-   },
-   {
-    "t": "8. Dec 2026",
-    "src": "CNBC",
-    "h": "Kalshi and Wall Street build sports indexes",
-    "sum": "Finanzmärkte expandieren in Richtung Sport-Indizes und Event-Kontrakte, begleitet von regulatorischen Diskussionen.",
-    "mood": "neu",
-    "tk": [
-     "AMEX:SPY"
+     "FOREXCOM:SPXUSD"
     ]
    },
    {
     "t": "8. Dec 2026",
     "src": "Tagesschau",
-    "h": "Deutlicher Anstieg bei Insolvenzen in Deutschland",
-    "sum": "Die wirtschaftliche Schieflage erfasst fast alle Branchen in Deutschland.",
+    "h": "Der Elektroindustrie gehen die Chips für Künstliche Intelligenz aus",
+    "sum": "Engpässe bei KI-Mikrochips bremsen das Wachstum in der deutschen Elektroindustrie.",
     "mood": "neg",
     "tk": [
-     "XETR:DAX"
+     "XETR:IFX"
     ]
    },
    {
     "t": "8. Dec 2026",
     "src": "Tagesschau",
-    "h": "Rückversicherer Munich Re Ziel von Hackerangriffen",
-    "sum": "Munich Re wurde das Ziel von Cyberattacken, während auch Nestlé Vorfälle prüft.",
+    "h": "Erneut Hackerangriffe auf große Unternehmen",
+    "sum": "Munich Re und Nestlé geraten ins Visier von Cyberattacken.",
     "mood": "neg",
     "tk": [
      "XETR:MUV2"
@@ -534,32 +533,32 @@
   ],
   "ideas": [
    {
-    "sym": "CHTR",
-    "tv": "NASDAQ:CHTR",
-    "call": "Beobachten",
-    "why": "Führt die Gewinner im S&P 500 nach Breitband-Stumbles von Mitbewerbern an.",
-    "risk": "Telekommunikations- und Wettbewerbsrisiken."
+    "sym": "META",
+    "tv": "NASDAQ:META",
+    "call": "Kaufidee prüfen",
+    "why": "Zeigt Kursstärke (+3,98 %) durch positive Dynamik bei KI-Agenten.",
+    "risk": "Regulierung und allgemeine Marktvolatilität."
    },
    {
-    "sym": "MSFT",
-    "tv": "NASDAQ:MSFT",
-    "call": "Kaufidee prüfen",
-    "why": "Solides Plus von 1.90 % im US-Handel als Teil des Technologie-Segments.",
-    "risk": "Hohe Bewertung und Tech-Volatilität."
+    "sym": "DIS",
+    "tv": "NYSE:DIS",
+    "call": "Beobachten",
+    "why": "Vier-Jahres-Hoch nach einer Anhebung der Dividende um 33 %.",
+    "risk": "Drohender Streik der Disneyland-Hotelbeschäftigten."
    },
    {
     "sym": "NVDA",
     "tv": "NASDAQ:NVDA",
-    "call": "Beobachten",
-    "why": "Belastet durch Ermittlungen, Kongressfragen und Exportkontroll-Vorwürfe des DOJ.",
-    "risk": "Hohes regulatorisches und geopolitisches Risiko."
+    "call": "Eher meiden",
+    "why": "Kurseinbruch nach Anklagen wegen Chip-Schmuggels und Kongress-Befragung.",
+    "risk": "Verschärfte Exportkontrollen und politischer Druck."
    },
    {
-    "sym": "MUV2",
-    "tv": "XETR:MUV2",
-    "call": "Beobachten",
-    "why": "Wurde Ziel von Hackerangriffen, zeigt sich im DAX aber robust.",
-    "risk": "Cyber-Risiken und Schadensereignisse."
+    "sym": "TSLA",
+    "tv": "NASDAQ:TSLA",
+    "call": "Eher meiden",
+    "why": "Zusammenbruch der Fusionsverhandlungen mit SpaceX führt zu starkem Kursrutsch.",
+    "risk": "Ungewisse Strategie und hohe Bewertungsunsicherheit."
    }
   ]
  },
@@ -731,6 +730,58 @@
     "why": "Wurde Ziel von Hackerangriffen, zeigt sich im DAX aber robust.",
     "entry": 584.0,
     "spy0": 723.444,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-08|Claude-Idee|META|Kaufidee prüfen",
+    "date": "2026-12-08",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "META",
+    "tv": "NASDAQ:META",
+    "call": "Kaufidee prüfen",
+    "why": "Zeigt Kursstärke (+3,98 %) durch positive Dynamik bei KI-Agenten.",
+    "entry": 664.84,
+    "spy0": 724.49,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-08|Claude-Idee|DIS|Beobachten",
+    "date": "2026-12-08",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "DIS",
+    "tv": "NYSE:DIS",
+    "call": "Beobachten",
+    "why": "Vier-Jahres-Hoch nach einer Anhebung der Dividende um 33 %.",
+    "entry": 133.13,
+    "spy0": 724.49,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-08|Claude-Idee|NVDA|Eher meiden",
+    "date": "2026-12-08",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "NVDA",
+    "tv": "NASDAQ:NVDA",
+    "call": "Eher meiden",
+    "why": "Kurseinbruch nach Anklagen wegen Chip-Schmuggels und Kongress-Befragung.",
+    "entry": 131.36,
+    "spy0": 724.49,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-08|Claude-Idee|TSLA|Eher meiden",
+    "date": "2026-12-08",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "TSLA",
+    "tv": "NASDAQ:TSLA",
+    "call": "Eher meiden",
+    "why": "Zusammenbruch der Fusionsverhandlungen mit SpaceX führt zu starkem Kursrutsch.",
+    "entry": 361.66,
+    "spy0": 724.49,
     "verdict": "offen"
    }
   ]
@@ -1086,5 +1137,11 @@
     }
    ]
   }
- ]
+ ],
+ "meta": {
+  "engine": "gemini",
+  "model": "gemini-3.5-flash",
+  "search": false,
+  "run": "2026-12-08T19:08Z"
+ }
 }
