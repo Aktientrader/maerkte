@@ -213,23 +213,36 @@ def push(sub, title, msg, prio=3, tags=None):
     except Exception as e:
         print("Mitteilung fehlgeschlagen:", sub, str(e)[:80])
 
+_SKIP = re.compile(r"(embed|image|imagen|tts|audio|live|veo|robotics|computer-use|aqa|vision|learnlm|gemma|native|dialog)")
+
+def _rank(n):
+    m = re.search(r"gemini-(\d+(?:\.\d+)?)", n)
+    return ("pro" in n, -(float(m.group(1)) if m else 0), "latest" in n, n)
+
 def gemini_models():
-    """Reihenfolge der Modelle: Wunschliste, dann weitere verfügbare Flash-Modelle (überlebt abgeschaltete Namen)."""
-    pref = [m.strip() for m in os.environ.get("GEMINI_MODELS", os.environ.get("GEMINI_MODEL", "") + ",gemini-3.5-flash,gemini-3.5-flash-lite,gemini-3.8-flash,gemini-2.5-flash,gemini-2.5-flash-lite").split(",") if m.strip()]
+    """Alle Gemini-Textmodelle, die der Key nutzen darf: erst die Wunschliste, dann alle übrigen (neueste Version zuerst, Pro zuletzt)."""
+    pref = [m.strip() for m in os.environ.get("GEMINI_MODELS", os.environ.get("GEMINI_MODEL", "") + ",gemini-3.5-flash,gemini-3.5-flash-lite,gemini-3.8-flash,gemini-flash-latest,gemini-flash-lite-latest").split(",") if m.strip()]
     pref = [m for i, m in enumerate(pref) if m not in pref[:i]]
     try:
-        rq = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", headers={"x-goog-api-key": GEMINI})
-        with urllib.request.urlopen(rq, timeout=60) as r:
-            ms = json.load(r).get("models", [])
-        avail = {m["name"].split("/")[-1] for m in ms if "generateContent" in m.get("supportedGenerationMethods", [])}
+        avail, tok = set(), ""
+        for _ in range(5):
+            rq = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200" + (f"&pageToken={tok}" if tok else ""), headers={"x-goog-api-key": GEMINI})
+            with urllib.request.urlopen(rq, timeout=60) as r:
+                d = json.load(r)
+            avail |= {m["name"].split("/")[-1] for m in d.get("models", []) if "generateContent" in m.get("supportedGenerationMethods", [])}
+            tok = d.get("nextPageToken", "")
+            if not tok: break
         ordered = [m for m in pref if m in avail]
-        extra = sorted((m for m in avail if re.fullmatch(r"gemini-[0-9.]+-flash(-lite)?", m) and m not in ordered), reverse=True)
-        return (ordered + extra) or pref
+        extra = sorted((m for m in avail if m.startswith("gemini") and not _SKIP.search(m) and m not in ordered), key=_rank)
+        out = ordered + extra
+        print(f"Gemini-Modelle verfügbar: {len(out)}")
+        return out or pref
     except Exception as e:
         print("Modellliste nicht abrufbar, nutze Standardliste:", str(e)[:80])
         return pref
 
 USED = {}
+_s429 = [0]
 
 def llm(prompt, maxtok=12000, ctx=False):
     global NOSEARCH
@@ -238,7 +251,7 @@ def llm(prompt, maxtok=12000, ctx=False):
         last = None
         if NOSEARCH and ctx:
             prompt = NS_NOTE + context() + "\n\n=====\n\n" + prompt
-        for gm in gemini_models():
+        for mi, gm in enumerate(gemini_models()):
             body = json.dumps({
                 "contents": [{"role": "user", "parts": [{"text": prompt}]}],
                 **({} if NOSEARCH else {"tools": [{"google_search": {}}]}),
@@ -266,10 +279,12 @@ def llm(prompt, maxtok=12000, ctx=False):
                     if e.code in (401, 403):
                         raise SystemExit("Gemini-Key ungültig oder gesperrt: " + last)
                     if e.code == 429 and not NOSEARCH:
-                        NOSEARCH = True  # Google-Suche hat kein Kontingent: weiter mit abgerufenem Material
-                        print("Google-Suche ohne Kontingent. Wechsel auf Material aus offenen Quellen.")
-                        return llm(prompt, maxtok, ctx)
-                    if e.code in (500, 503) and attempt == 0:
+                        _s429[0] += 1
+                        if _s429[0] >= 3:  # drei Modelle nacheinander ohne Kontingent mit Suche: Suche ist gesperrt
+                            NOSEARCH = True
+                            print("Google-Suche ohne Kontingent. Wechsel auf Material aus offenen Quellen.")
+                            return llm(prompt, maxtok, ctx)
+                    if e.code in (500, 503) and attempt == 0 and mi < 3:
                         time.sleep(20); continue
                     break  # 429 (Limit leer), 404 (Modell weg), 400: nächstes Modell
                 except Exception as e:
