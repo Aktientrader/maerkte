@@ -35,6 +35,7 @@ GEMINI = os.environ.get("GEMINI_API_KEY", "").strip()
 import html as _html, xml.etree.ElementTree as ET, concurrent.futures as _cf, csv, io
 NOSEARCH = os.environ.get("GEMINI_SEARCH", "auto").lower() in ("off", "0", "no", "aus")
 _CTX = None
+_PCT = {}
 UA = {"User-Agent": "Mozilla/5.0 (compatible; maerkte-update)"}
 
 def _get(u, to=25):
@@ -71,6 +72,7 @@ def _quote(item):
             rows = fn(s)
             if len(rows) >= 2:
                 (d1, c1), (d0, c0) = rows[-1], rows[-2]
+                _PCT[name] = (c1 / c0 - 1) * 100
                 return f"{name}: {c1:.2f} ({(c1/c0-1)*100:+.2f} % ggü. {d0}), Stand {d1}"
         except Exception:
             continue
@@ -126,13 +128,43 @@ def context():
     print(f"Material: {n_idx}/5 Indizes, {sum(1 for r in res for x in r if x)} Kurse, {sum(len(l) for _, l in feeds)} Schlagzeilen")
     if n_idx < 3:
         raise SystemExit("Keine Kursdaten abrufbar (Yahoo und Stooq blockiert?). Abbruch, damit nichts erfunden wird.")
-    _CTX = "\n\n".join(parts)[:30000]
+    mv = sorted(((p, n) for n, p in _PCT.items() if n in {x[0] for x in Q_US + Q_DE}), reverse=True)
+    pick = [n for _, n in mv[:4] + mv[-4:]]
+    de_names = {x[0] for x in Q_DE}
+    hb = heads_block([(n, n, n in de_names) for n in pick])
+    if hb:
+        parts.append("## URSACHEN: gezielt gesuchte Schlagzeilen zu den größten Gewinnern und Verlierern (nutze sie für das Feld why)\n" + hb)
+    _CTX = "\n\n".join(parts)[:34000]
     return _CTX
 
 NS_NOTE = ("WICHTIG: In diesem Lauf gibt es keine Websuche. Die Daten unten wurden heute automatisch aus offenen Quellen abgerufen "
            "und sind deine einzige Faktenbasis. Ersetze jedes 'Recherchiere per Websuche' durch dieses Material. Nenne nur Zahlen und Ereignisse, "
            "die dort stehen. Was nicht belegt ist, lässt du weg oder markierst du als 'nicht belegt'. Experten, Videos und Podcasts: nur übernehmen, "
            "was aus den Schlagzeilen hervorgeht, sonst die Vorlage unverändert lassen. Gewinner und Verlierer wählst du aus den Körben. Das Feld date ist der Handelstag aus dem Wert 'Stand' der Indizes (mit Wochentag, z. B. 'Montag, 7. Dezember 2026'), nicht das heutige Datum.\n\n")
+
+
+TAVILY = os.environ.get("TAVILY_API_KEY", "").strip()
+
+def news_for(term, de=False, days=3, n=5):
+    """Schlagzeilen zu einer Aktie: Tavily (wenn Key da), sonst Google News RSS. Fehler geben eine leere Liste."""
+    try:
+        if TAVILY:
+            rq = urllib.request.Request("https://api.tavily.com/search", headers={"content-type": "application/json", "authorization": "Bearer " + TAVILY},
+                data=json.dumps({"query": term + (" Aktie" if de else " stock"), "topic": "news", "days": days, "max_results": n}).encode())
+            with urllib.request.urlopen(rq, timeout=30) as r:
+                return [f"- {x.get('title','')} | {' '.join((x.get('content') or '').split())[:240]}" for x in json.load(r).get("results", [])][:n]
+        q = urllib.parse.quote(f'{term} {"Aktie" if de else "stock"} when:{days}d')
+        loc = "hl=de&gl=DE&ceid=DE:de" if de else "hl=en-US&gl=US&ceid=US:en"
+        root = ET.fromstring(_get(f"https://news.google.com/rss/search?q={q}&{loc}"))
+        return [f"- {(it.findtext('title') or '').strip()} ({(it.findtext('pubDate') or '')[:16]})" for it in root.iter("item")][:n]
+    except Exception as e:
+        print("Nachrichtensuche fehlgeschlagen:", term, str(e)[:60]); return []
+
+def heads_block(items):
+    """items: Liste von (Anzeigename, Suchbegriff, de)."""
+    with _cf.ThreadPoolExecutor(6) as ex:
+        res = list(ex.map(lambda t: news_for(t[1], t[2]), items))
+    return "\n".join(f"### {nm}\n" + "\n".join(r) for (nm, _, _), r in zip(items, res) if r)
 
 def gemini_models():
     """Reihenfolge der Modelle: Wunschliste, dann weitere verfügbare Flash-Modelle (überlebt abgeschaltete Namen)."""
@@ -318,6 +350,9 @@ if fresh:
          "{id, why, lesson} (lesson leer bei Treffern). Einträge:\n" + json.dumps(
              [{k: i.get(k) for k in ("id", "who", "sym", "call", "why", "date", "entry", "now", "perf", "spy", "verdict")} for i in fresh],
              ensure_ascii=False))
+    if NOSEARCH:
+        hb = heads_block([(i["sym"], i["sym"], i["tv"].startswith("XETR")) for i in fresh])
+        q = q.replace("Recherchiere per Websuche, was", "Nutze die unten gelieferten Schlagzeilen (keine eigene Suche), was") + ("\n\nSchlagzeilen zu den Aktien (Quelle: Nachrichtensuche, letzte Tage):\n" + hb if hb else "\n\nEs liegen keine Schlagzeilen vor: sag bei der Ursache offen, dass sie nicht belegt ist.")
     try:
         res = jsonof(llm(q, 8000), "[") or []
     except Exception as e:
