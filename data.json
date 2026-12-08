@@ -29,19 +29,19 @@
   "close": 26454.18,
   "recordDate": "nicht belegt"
  },
- "summary": "Die US-Indizes gaben am Handelstag vom 7. Dezember 2026 nach. Belastet von Kursverlusten bei großen Halbleiter- und Technologieaktien sowie Fusionsabsagen fiel der S&P 500 um 1,02 %, der Nasdaq Composite um 1,49 %, der Dow Jones um 0,67 % und der Nasdaq 100 um 1,64 %. Der Volatilitätsindex VIX kletterte um 7,34 % auf 23.26.",
+ "summary": "Die US-Indizes gaben am Handelstag vom 7. Dezember 2026 nach. Belastet von Kursverlusten bei großen Halbleiter- und Technologieaktien sowie geplatzten Fusionsgesprächen fiel der S&P 500 um 1,02 %, der Nasdaq Composite um 1,49 %, der Dow Jones um 0,67 % und der Nasdaq 100 um 1,64 %. Der Volatilitätsindex VIX kletterte um 7,34 % auf 23.26.",
  "movers": [
   {
    "s": "NASDAQ:META",
    "n": "Meta Platforms",
    "p": 3.98,
-   "why": "Gewinne dank positiver Dynamik im Bereich KI-Agenten und relativer Stärke gegenüber anderen Big-Tech-Konzernen."
+   "why": "Gewinne dank positiver Dynamik im Bereich KI und relativer Stärke im Kommunikationssektor."
   },
   {
    "s": "NYSE:DIS",
    "n": "Disney",
    "p": 2.24,
-   "why": "Erreichte ein Vier-Jahres-Hoch nach einer Dividendenanhebung um 33 %."
+   "why": "Erreichte ein neues 52-Wochen-Hoch beziehungsweise ein Vier-Jahres-Hoch nach anhaltender Kursstärke."
   },
   {
    "s": "NASDAQ:MSFT",
@@ -59,35 +59,35 @@
    "s": "NASDAQ:TSLA",
    "n": "Tesla",
    "p": -10.36,
-   "why": "Einbruch um über 10 % nach dem Scheitern der Fusionsgespräche mit SpaceX aufgrund von Preisdiskrepanzen."
+   "why": "Einbruch um über 10 % nach dem Scheitern der Fusionsgespräche mit SpaceX aufgrund von Bewertungskonflikten."
   },
   {
    "s": "NASDAQ:NVDA",
    "n": "Nvidia",
    "p": -5.72,
-   "why": "Unter Druck nach DOJ-Anklagen wegen Halbleiter-Smuggels nach China und Bohren in der Kongressanhörung von CEO Jensen Huang."
+   "why": "Unter Druck nach DOJ-Anklagen wegen Halbleiter-Schmuggels nach China und Bohren in der Kongressanhörung von CEO Jensen Huang."
   },
   {
    "s": "NASDAQ:AMD",
    "n": "AMD",
    "p": -4.98,
-   "why": "Abgaben im Zuge des Ausverkaufs im Halbleiterbereich und Sorgen über KI-Kapitalströme."
+   "why": "Abgaben im Zuge des Ausverkaufs im Halbleiterbereich und Sorgen bezüglich Exportkontrollen."
   },
   {
    "s": "NASDAQ:INTC",
    "n": "Intel",
    "p": -4.91,
-   "why": "Belastet durch die Sektorschwäche bei Halbleitern und Berichte über Engpässe bei KI-Mikrochips."
+   "why": "Belastet durch die Sektorschwäche bei Halbleitern trotz der Vorstellung neuer Grafikprozessoren."
   }
  ],
  "scenarios": [
   {
    "t": "Fortgesetzter Druck auf den Technologiesektor",
-   "x": "Anhaltende Ermittlungen bezüglich Exportkontrollen, Schwäche im Halbleiterbereich und Sorgen über KI-Kapitalallokationen könnten Big-Tech-Aktien weiter belasten."
+   "x": "Anhaltende Ermittlungen bezüglich Exportkontrollen, Schwäche im Halbleiterbereich und Verzögerungen bei Finanzberichten könnten Big-Tech-Aktien weiter belasten."
   },
   {
    "t": "Zinsentscheid und Rhetorik der Fed",
-   "x": "Die Federal Reserve steht vor Zinserhöhungen zur Bekämpfung der Inflation, während politischer Druck von US-Präsident Trump auf Zinsentscheidungen trifft."
+   "x": "Die Federal Reserve steht vor Zinserhöhungen zur Bekämpfung der hartnäckigen Inflation, während politischer Druck von US-Präsident Trump auf Zinsentscheidungen trifft."
   },
   {
    "t": "Fiskalpolitische Unsicherheiten in Washington",
@@ -153,7 +153,7 @@
    "s": "NASDAQ:TSLA",
    "n": "Tesla",
    "th": "Starker Kursverlust (-10,36 %) nach Abbruch der Fusionsgespräche mit SpaceX.",
-   "src": "Electrek, MarketWatch, 7.-8. Dez. 2026",
+   "src": "MarketWatch, Barron's, 7.-8. Dez. 2026",
    "r": "Hohe Volatilität und Bewertungsrisiken."
   },
   {
@@ -166,22 +166,22 @@
   {
    "s": "NASDAQ:META",
    "n": "Meta Platforms",
-   "th": "Plus von 3,98 % durch Stärke bei KI-Agenten und Kommunikation.",
-   "src": "Barron's, Yahoo Finance, 8. Dez. 2026",
+   "th": "Plus von 3,98 % durch Stärke bei KI-Agenten und Anhebung der Analystenziele.",
+   "src": "Yahoo Finance, Scotiabank, 8. Dez. 2026",
    "r": "Allgemeine Markt- und Regulierungsrisiken."
   },
   {
    "s": "NYSE:DIS",
    "n": "Disney",
-   "th": "Erreichte ein Vier-Jahres-Hoch nach Dividendensteigerung um 33 %.",
-   "src": "TipRanks, 24/7 Wall St., 8. Dez. 2026",
-   "r": "Streikandrohung im Disneyland Hotel."
+   "th": "Erreichte ein 52-Wochen-Hoch beziehungsweise Vier-Jahres-Hoch.",
+   "src": "TipRanks, 8. Dez. 2026",
+   "r": "Marktschwankungen und Konsumklima."
   },
   {
    "s": "XETR:MUV2",
    "n": "Munich Re",
    "th": "Plus von 1,96 % im DAX trotz gemeldeter Cyberattacken.",
-   "src": "Tagesschau, AktienCheck, 8. Dez. 2026",
+   "src": "Tagesschau, 8. Dez. 2026",
    "r": "Cyber-Risiken und Schadensabwicklungen."
   }
  ],
@@ -242,7 +242,7 @@
   {
    "h": "Die Marktlage",
    "p": [
-    "Die US-Aktienmärkte verzeichneten am 7. Dezember 2026 deutliche Kursverluste, vor allem getrieben von Abgaben in den Sektoren Technologie (XLK -2.23 %), zyklischer Konsum (XLY -2.18 %) und Industrie (XLI -2.19 %). Der S&P 500 schloss bei 7222,54 Punkten (-1,02 %), der Nasdaq Composite bei 23826,04 Punkten (-1,49 %) und der Dow Jones bei 50420,61 Punkten (-0,67 %). Der Nasdaq 100 gab um 1,64 % auf 26454,18 Punkte nach.",
+    "Die US-Aktienmärkte verzeichneten am 7. Dezember 2026 deutliche Kursverluste, vor allem getrieben von Abgaben in den Sektoren Technologie (XLK -2,23 %), zyklischer Konsum (XLY -2,18 %) und Industrie (XLI -2,19 %). Der S&P 500 schloss bei 7222,54 Punkten (-1,02 %), der Nasdaq Composite bei 23826,04 Punkten (-1,49 %) und der Dow Jones bei 50420,61 Punkten (-0,67 %). Der Nasdaq 100 gab um 1,64 % auf 26454,18 Punkte nach.",
     "Der Volatilitätsindex VIX legte um 7,34 % auf 23,26 Punkte zu. Einzig der Kommunikationssektor (XLC) konnte sich mit einem Plus von 1,74 % gegen den negativen Trend behaupten, getragen von Gewinnen bei Meta Platforms (+3,98 %) und Disney (+2,24 %)."
    ]
   },
@@ -270,8 +270,8 @@
   {
    "h": "Lichtblicke und Sektor-Gewinner",
    "p": [
-    "Trotz des breiten Marktdrucks gab es vereinzelte Gewinner. Meta Platforms profitierte mit einem Zuwachs von 3,98 % von der positiven Einschätzung seiner KI-Agenten-Strategie. Auch Disney legte um 2,24 % zu und erreichte ein Vier-Jahres-Hoch, unterstützt von einer Dividendenanhebung um 33 %.",
-    "Im Telekommunikationsbereich stachen Charter und Comcast positiv hervor, während Microsoft (+1,90 %) den Technologiesektor stützte. Im DAX behaupteten sich Munich Re (+1,96 %) und BASF (+0,94 %) im Plus."
+    "Trotz des breiten Marktdrucks gab es vereinzelte Gewinner. Meta Platforms profitierte mit einem Zuwachs von 3,98 % von der positiven Einschätzung seiner KI-Strategie und Hochstufungen von Analysten. Auch Disney legte um 2,24 % zu und erreichte ein Vier-Jahres-Hoch.",
+    "Im DAX behaupteten sich Munich Re (+1,96 %) und BASF (+0,94 %) im Plus, ungeachtet von Meldungen über Cyberangriffe auf den Rückversicherer."
    ]
   }
  ],
@@ -353,7 +353,7 @@
    {
     "n": "Munich Re",
     "p": 1.96,
-    "why": "Gewinne vor dem Ausblick 2027 trotz Schlagzeilen über Cyberattacken.",
+    "why": "Gewinne trotz Schlagzeilen über Cyberattacken.",
     "s": "XETR:MUV2"
    },
    {
@@ -441,12 +441,12 @@
     ]
    },
    {
-    "h": "Steigende Wahrscheinlichkeit für US-Regierungs-Shutdown",
+    "h": "Fed steuert trotz Kritik auf Zinserhöhung zu",
     "reg": "USA",
-    "dir": "Politik",
-    "what": "Das Risiko eines Shutdowns ab diesem Wochenende steigt in Washington, was zu Behörden- und Reisebehinderungen führen könnte.",
+    "dir": "Geldpolitik",
+    "what": "Die US-Notenbank bereitet sich auf eine Anhebung der Leitzinsen vor, ungeachtet gegenteiliger Forderungen von Präsident Trump.",
     "up": "nicht belegt",
-    "down": "Breiter Markt / Reisebranche",
+    "down": "US-Aktienmärkte",
     "tk": [
      "FOREXCOM:SPXUSD"
     ]
@@ -467,7 +467,7 @@
  },
  "feed": {
   "updated": "8. Dezember 2026",
-  "note": "Quellen: MarketWatch, CNBC, Tagesschau.",
+  "note": "Quellen: MarketWatch, CNBC, Tagesschau, Yahoo Finance.",
   "items": [
    {
     "t": "8. Dec 2026",
@@ -492,22 +492,11 @@
    {
     "t": "8. Dec 2026",
     "src": "MarketWatch",
-    "h": "Charter's stock is leading S&P 500 gainers, and Comcast's isn't far behind",
-    "sum": "Stolpersteine bei AT&T im Breitbandbereich lassen Aktien von Charter und Comcast steigen.",
-    "mood": "pos",
+    "h": "A new batch of SpaceX shares will soon hit the market",
+    "sum": "Freigabe von SpaceX-Aktien nach gescheiterten Fusionsgesprächen mit Tesla steht bevor.",
+    "mood": "neu",
     "tk": [
-     "NASDAQ:CHTR",
-     "NASDAQ:CMCSA"
-    ]
-   },
-   {
-    "t": "8. Dec 2026",
-    "src": "MarketWatch",
-    "h": "Why the risks for a government shutdown this week are rising in Washington",
-    "sum": "Drohender Regierungs-Shutdown könnte zu Unterbrechungen bei Reisen und Ämtern führen.",
-    "mood": "neg",
-    "tk": [
-     "FOREXCOM:SPXUSD"
+     "NASDAQ:TSLA"
     ]
    },
    {
@@ -529,6 +518,16 @@
     "tk": [
      "XETR:MUV2"
     ]
+   },
+   {
+    "t": "8. Dec 2026",
+    "src": "Yahoo Finance",
+    "h": "Scotiabank Upgrades Meta and Raises Target to $750",
+    "sum": "Analysten verweisen auf starkes Werbeumsatzwachstum von 26 % im vergangenen Quartal.",
+    "mood": "pos",
+    "tk": [
+     "NASDAQ:META"
+    ]
    }
   ],
   "ideas": [
@@ -536,36 +535,79 @@
     "sym": "META",
     "tv": "NASDAQ:META",
     "call": "Kaufidee prüfen",
-    "why": "Zeigt Kursstärke (+3,98 %) durch positive Dynamik bei KI-Agenten.",
-    "risk": "Regulierung und allgemeine Marktvolatilität."
+    "why": "Scotiabank stufte die Aktie auf Sector Outperform hoch und hob das Kursziel auf 750 USD an.",
+    "risk": "Regulierung und allgemeine Volatilität im Tech-Sektor."
    },
    {
-    "sym": "DIS",
-    "tv": "NYSE:DIS",
-    "call": "Beobachten",
-    "why": "Vier-Jahres-Hoch nach einer Anhebung der Dividende um 33 %.",
-    "risk": "Drohender Streik der Disneyland-Hotelbeschäftigten."
+    "sym": "CX",
+    "tv": "NYSE:CX",
+    "call": "Kaufidee prüfen",
+    "why": "HSBC stufte Cemex von Hold auf Buy hoch mit erhöhtem Kursziel von 13,30 USD.",
+    "risk": "Konjunkturelle Eintrübung der Baubranche."
    },
    {
     "sym": "NVDA",
     "tv": "NASDAQ:NVDA",
     "call": "Eher meiden",
-    "why": "Kurseinbruch nach Anklagen wegen Chip-Schmuggels und Kongress-Befragung.",
-    "risk": "Verschärfte Exportkontrollen und politischer Druck."
+    "why": "Kurseinbruch nach DOJ-Anklagen bezüglich Chip-Schmuggels nach China und politischer Befragung von CEO Huang.",
+    "risk": "Verschärfte Exportkontrollen und Governance-Diskussionen."
    },
    {
     "sym": "TSLA",
     "tv": "NASDAQ:TSLA",
     "call": "Eher meiden",
-    "why": "Zusammenbruch der Fusionsverhandlungen mit SpaceX führt zu starkem Kursrutsch.",
-    "risk": "Ungewisse Strategie und hohe Bewertungsunsicherheit."
+    "why": "Abbruch der Fusionsverhandlungen mit SpaceX führt zu starkem Kursrutsch von über 10 %.",
+    "risk": "Ungewisse Ausrichtung und hohe Bewertungsunsicherheit."
    }
   ]
  },
  "experts": {
-  "note": "Aus den aktuellen Schlagzeilen und Artikeln vom 8. Dezember 2026.",
+  "note": "Aus den aktuellen Schlagzeilen und Marktanalysen vom 7. und 8. Dezember 2026.",
   "updated": "8. Dezember 2026",
-  "items": []
+  "items": [
+   {
+    "who": "Scotiabank",
+    "kind": "Analyst",
+    "sym": "META",
+    "tv": "NASDAQ:META",
+    "stance": "Kauf",
+    "t": 750.0,
+    "date": "8. Dezember 2026",
+    "why": "Heraufstufung auf Sector Outperform und Erhöhung des Kursziels von 650 USD auf 750 USD nach starkem Werbeumsatzwachstum von 26 %.",
+    "src": "Yahoo Finance",
+    "url": "https://finance.yahoo.com"
+   },
+   {
+    "who": "Morgan Stanley (Andrew Percoco)",
+    "kind": "Analyst",
+    "sym": "TSLA",
+    "tv": "NASDAQ:TSLA",
+    "stance": "Neutral",
+    "t": 440.0,
+    "date": "8. Dezember 2026",
+    "why": "Beibehaltung der Einstufung Hold und Anhebung des Kursziels von 410 USD auf 440 USD.",
+    "src": "Moomoo / TipRanks",
+    "url": "https://moomoo.com"
+   },
+   {
+    "who": "Cantor Fitzgerald (Ryan Tunis)",
+    "kind": "Analyst",
+    "sym": "ALL",
+    "tv": "NYSE:ALL",
+    "stance": "Kauf",
+    "t": 286.0,
+    "date": "7. Dezember 2026",
+    "why": "Heraufstufung von Neutral auf Overweight und Anhebung des Kursziels von 242 USD auf 286 USD.",
+    "src": "GuruFocus",
+    "url": "https://gurufocus.com"
+   }
+  ]
+ },
+ "meta": {
+  "engine": "gemini",
+  "model": "gemini-3.5-flash",
+  "search": false,
+  "run": "2026-12-08T19:20Z"
  },
  "track": {
   "updated": "8. Dezember 2026",
@@ -782,6 +824,58 @@
     "why": "Zusammenbruch der Fusionsverhandlungen mit SpaceX führt zu starkem Kursrutsch.",
     "entry": 361.66,
     "spy0": 724.49,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-08|Claude-Idee|CX|Kaufidee prüfen",
+    "date": "2026-12-08",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "CX",
+    "tv": "NYSE:CX",
+    "call": "Kaufidee prüfen",
+    "why": "HSBC stufte Cemex von Hold auf Buy hoch mit erhöhtem Kursziel von 13,30 USD.",
+    "entry": 9.813,
+    "spy0": 724.82,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-08|Scotiabank|META|Kauf",
+    "date": "2026-12-08",
+    "src": "Experte",
+    "who": "Scotiabank",
+    "sym": "META",
+    "tv": "NASDAQ:META",
+    "call": "Kauf",
+    "why": "Heraufstufung auf Sector Outperform und Erhöhung des Kursziels von 650 USD auf 750 USD nach starkem Werbeumsatzwachstum von 26 %.",
+    "entry": 664.31,
+    "spy0": 724.82,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-08|Morgan Stanley (Andrew Percoco)|TSLA|Neutral",
+    "date": "2026-12-08",
+    "src": "Experte",
+    "who": "Morgan Stanley (Andrew Percoco)",
+    "sym": "TSLA",
+    "tv": "NASDAQ:TSLA",
+    "call": "Neutral",
+    "why": "Beibehaltung der Einstufung Hold und Anhebung des Kursziels von 410 USD auf 440 USD.",
+    "entry": 361.73,
+    "spy0": 724.82,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-08|Cantor Fitzgerald (Ryan Tunis)|ALL|Kauf",
+    "date": "2026-12-08",
+    "src": "Experte",
+    "who": "Cantor Fitzgerald (Ryan Tunis)",
+    "sym": "ALL",
+    "tv": "NYSE:ALL",
+    "call": "Kauf",
+    "why": "Heraufstufung von Neutral auf Overweight und Anhebung des Kursziels von 242 USD auf 286 USD.",
+    "entry": 264.74,
+    "spy0": 724.82,
     "verdict": "offen"
    }
   ]
@@ -1137,11 +1231,5 @@
     }
    ]
   }
- ],
- "meta": {
-  "engine": "gemini",
-  "model": "gemini-3.5-flash",
-  "search": false,
-  "run": "2026-12-08T19:08Z"
- }
+ ]
 }
