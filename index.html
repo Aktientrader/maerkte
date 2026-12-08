@@ -229,7 +229,11 @@ body::after{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-
 </section>
 
 <section data-tab="radar">
-  <h2 style="margin-top:0">Wenig beachtet</h2><div class="grid g2" id="rd"></div>
+  <h2 style="margin-top:0">Jede Aktie analysieren</h2>
+  <div class="card"><div style="display:flex;gap:.5rem"><input id="rd-q" placeholder="Firma oder Symbol, z. B. Tesla, SAP, AAPL" autocomplete="off" style="flex:1"><button class="fill" id="rd-go">Analysieren</button></div>
+  <p class="k" style="margin:.5rem 0 0">Kurs, Schwankung, Termine und eine KI-Einschätzung mit Für und Wider. Die KI braucht euren Gemini-Key (die Einrichtung erscheint unter dem Ergebnis).</p></div>
+  <div id="rd-out"></div>
+  <h2>Wenig beachtet</h2><div class="grid g2" id="rd"></div>
   <p class="k">Ideen aus öffentlichen Quellen, nicht geprüft. Totalverlust ist möglich.</p>
 </section>
 
@@ -1543,7 +1547,7 @@ if(tc)tc.parentNode.insertBefore(t,tc.nextSibling);t.querySelectorAll('[data-go]
 function chipsFor(a){return '<div class="chips">'+a.map(function(t){return '<button data-s="'+t+'">'+t.split(':')[1]+'</button>'}).join('')+'</div>'}
 $('lt').innerHTML=(D.longterm||[]).map(function(s){return '<div class="card"><b>'+esc(s.t)+'</b><p style="margin:.3rem 0">'+esc(s.x)+'</p><div class="k">Risiko: '+esc(s.r)+'</div>'+chipsFor(s.tk)+'</div>'}).join('');
 $('rk').innerHTML=(D.risks||[]).map(function(r){return '<li>'+esc(r)+'</li>'}).join('');
-$('rd').innerHTML=(D.radar||[]).map(function(r){return '<div class="card"><b>'+esc(r.n)+'</b> <span class="k">'+r.s.split(':')[1]+'</span><p style="margin:.3rem 0">'+esc(r.th)+'</p><div class="k">Quelle: '+esc(r.src)+'</div><div class="k">Risiko: '+esc(r.r)+'</div>'+chipsFor([r.s])+'</div>'}).join('');
+$('rd').innerHTML=(D.radar||[]).map(function(r){return '<div class="card"><b>'+esc(r.n)+'</b> <span class="k">'+r.s.split(':')[1]+'</span><p style="margin:.3rem 0">'+esc(r.th)+'</p><div class="k">Quelle: '+esc(r.src)+'</div><div class="k">Risiko: '+esc(r.r)+'</div>'+chipsFor([r.s])+'<div class="chips"><button class="fill" data-rd="'+esc(r.s.split(':')[1])+'">Analyse</button></div></div>'}).join('');
 function lnk(u,q){return '<a class="btn" target="_blank" rel="noopener" href="'+u+encodeURIComponent(q[1])+'">'+esc(q[0])+'</a>'}
 var M=D.media||{yt:[],sp:[]};
 $('yt').innerHTML=M.yt.map(function(q){return lnk('https://www.youtube.com/results?search_query=',q)}).join('');
@@ -1930,22 +1934,33 @@ $('ck-go').onclick=function(){var q=$('ck-q').value.trim();if(q){$('ck-sug').hid
 $('ck-q').onkeydown=function(e){if(e.key==='Enter')$('ck-go').onclick()};
 /* ===== KI-Einschätzung mit Gemini (Key bleibt nur in diesem Browser) ===== */
 function gkey(){try{return localStorage.getItem((window.PFX||'')+'gemkey')||''}catch(e){return ''}}
-function gmodel(){try{return localStorage.getItem((window.PFX||'')+'gemmodel')||'gemini-2.5-flash'}catch(e){return 'gemini-2.5-flash'}}
+function gmodel(){try{return localStorage.getItem((window.PFX||'')+'gemmodel')||'gemini-3.5-flash'}catch(e){return 'gemini-3.5-flash'}}
 function gprompt(sym,q){var today=new Date().toLocaleDateString('de-DE',{day:'numeric',month:'long',year:'numeric'});
 return 'Du bist ein nüchterner Aktienanalyst und schreibst für Privatanleger auf Deutsch (keine langen Gedankenstriche). Heute ist der '+today+'. Analysiere die Aktie '+sym+(ckName(sym)?' ('+ckName(sym)+')':'')+(q?', aktueller Kurs etwa '+q.c+' USD':'')+'. Recherchiere aktuelle Informationen im Internet (Nachrichten, Quartalszahlen, Analystenurteile, Termine). Erfinde nichts: Wenn du etwas nicht belegen kannst, lass es weg. '
 +'Antworte NUR mit einem JSON-Objekt ohne Markdown mit diesen Feldern: {"summary":"3 bis 4 Sätze: Lage der Firma und was den Kurs gerade bewegt","events":[{"d":"Datum oder Zeitraum","t":"wichtiger kommender oder gerade vergangener Termin (Zahlen, Konferenzen, Produktstarts, Entscheidungen)"}],"pro":["4 bis 6 Argumente, die dafür sprechen, jeweils mit Zahl oder Beleg"],"contra":["4 bis 6 Argumente, die dagegen sprechen, jeweils mit Zahl oder Beleg"],"analysts":"Wie Analysten und Experten die Aktie sehen, mit Kurszielen und Namen, wenn belegt","verdict":"Kaufidee prüfen oder Beobachten oder Eher meiden","reason":"3 bis 5 Sätze Begründung des Urteils, inklusive für wen die Aktie passt und für wen nicht","range":"Realistische Kursspanne für die nächsten 3 bis 12 Monate als Szenarien (gut, mittel, schlecht) mit kurzer Begründung, klar als Einschätzung gekennzeichnet","risks":["3 bis 5 größte Risiken"]}';}
-var GCHAIN=['gemini-2.5-flash','gemini-2.5-flash-lite','gemini-2.5-pro','gemini-2.0-flash'];
+var GCHAIN=['gemini-3.5-flash','gemini-3.5-flash-lite','gemini-3.8-flash','gemini-flash-latest','gemini-flash-lite-latest'];
+function tkey(){try{return localStorage.getItem((window.PFX||'')+'tavkey')||''}catch(e){return ''}}
+async function material(sym){var k=tkey();if(!k)return{txt:'',src:[],tav:false};
+try{var nm=ckName(sym)||sym,qs=[nm+' stock news',nm+' analyst rating price target',nm+' earnings results'],all=[],src=[];
+var rs=await Promise.all(qs.map(function(q,i){return fetch('https://api.tavily.com/search',{method:'POST',headers:{'content-type':'application/json','authorization':'Bearer '+k},body:JSON.stringify({query:q,topic:i===1?'general':'news',days:i===1?30:14,max_results:6})}).then(function(r){return r.ok?r.json():{results:[]}}).catch(function(){return{results:[]}})}));
+rs.forEach(function(j){(j.results||[]).forEach(function(x){all.push('- '+(x.title||'')+' | '+String(x.content||'').replace(/\s+/g,' ').slice(0,300)+' ('+String(x.url||'').split('/')[2]+')');if(x.url)src.push({t:x.title||x.url,u:x.url})})});
+return{txt:all.join('\n'),src:src.slice(0,6),tav:true}}catch(e){return{txt:'',src:[],tav:true}}}
 async function gemini(sym,q){var k=gkey();if(!k)throw new Error('Kein Gemini-Key hinterlegt.');
-var list=[gmodel()].concat(GCHAIN).filter(function(m,i,a){return m&&a.indexOf(m)===i}),last=null;
-for(var mi=0;mi<list.length;mi++){try{var d=await gemini1(sym,q,k,list[mi]);if(mi>0)say('Modell gewechselt zu '+list[mi]);return d}catch(e){last=e;if(!e.next)throw e}}
+var list=[gmodel()].concat(GCHAIN).filter(function(m,i,a){return m&&a.indexOf(m)===i}),last=null,mat=null;
+for(var mi=0;mi<list.length;mi++){try{var d=await gemini1(sym,q,k,list[mi],mat);if(mi>0)say('Modell gewechselt zu '+list[mi]);return d}
+catch(e){last=e;if(e.status===429&&!mat){mat=await material(sym);mi--;continue}if(!e.next)throw e}}
 throw last||new Error('Alle Modelle ausgefallen.')}
-async function gemini1(sym,q,k,model){
-var ac=new AbortController(),tm=setTimeout(function(){ac.abort()},90000);
-try{var r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(model)+':generateContent',{method:'POST',signal:ac.signal,headers:{'x-goog-api-key':k,'content-type':'application/json'},body:JSON.stringify({contents:[{role:'user',parts:[{text:gprompt(sym,q)}]}],tools:[{google_search:{}}],generationConfig:{temperature:0.3,maxOutputTokens:8000}})});
- var j=await r.json();if(!r.ok){var er=new Error((j.error&&j.error.message)||('Fehler '+r.status)+' ('+model+')');er.next=[400,404,429,500,503,504].indexOf(r.status)>=0;throw er}
+async function gemini1(sym,q,k,model,mat){
+var ac=new AbortController(),tm=setTimeout(function(){ac.abort()},90000),pr=gprompt(sym,q);
+if(mat)pr=pr.replace(/Recherchiere aktuelle Informationen im Internet \([^)]*\)\./,'Du hast keine Internetsuche. Nutze nur das MATERIAL unten und gesichertes Grundwissen. Was nicht belegt ist, lass weg oder schreibe "nicht belegt".')+'\n\nMATERIAL (heute abgerufen: Nachrichten und Analystenurteile):\n'+(mat.txt||'(keine Nachrichten abrufbar: stütze dich nur auf gesichertes Grundwissen, nenne keine aktuellen Zahlen und keine Termine, die du nicht sicher kennst)');
+try{var body={contents:[{role:'user',parts:[{text:pr}]}],generationConfig:{temperature:0.3,maxOutputTokens:8000}};if(mat)body.generationConfig.responseMimeType='application/json';else body.tools=[{google_search:{}}];
+ var r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+encodeURIComponent(model)+':generateContent',{method:'POST',signal:ac.signal,headers:{'x-goog-api-key':k,'content-type':'application/json'},body:JSON.stringify(body)});
+ var j=await r.json();if(!r.ok){var er=new Error((j.error&&j.error.message)||('Fehler '+r.status)+' ('+model+')');er.status=r.status;er.next=[400,404,429,500,503,504].indexOf(r.status)>=0;throw er}
  var c=(j.candidates||[])[0]||{},t=((c.content||{}).parts||[]).map(function(p){return p.text||''}).join(''),m=t.match(/\{[\s\S]*\}/);if(!m)throw new Error('Keine auswertbare Antwort.');
- var d=JSON.parse(m[0]);d.src=(((c.groundingMetadata||{}).groundingChunks)||[]).map(function(x){return x.web}).filter(function(w){return w&&w.uri}).slice(0,6).map(function(w){return{t:w.title||w.uri,u:w.uri}});return d}
+ var d=JSON.parse(m[0]);d.mode=mat?(mat.txt?'material':'ohne'):'search';
+ d.src=mat?mat.src:(((c.groundingMetadata||{}).groundingChunks)||[]).map(function(x){return x.web}).filter(function(w){return w&&w.uri}).slice(0,6).map(function(w){return{t:w.title||w.uri,u:w.uri}});return d}
 finally{clearTimeout(tm)}}
+function aiMode(d){return d.mode==='material'?'Von einer KI aus abgerufenen Nachrichten erstellt (die Google-Suche war gesperrt)':d.mode==='ohne'?'Von einer KI OHNE Internetsuche und ohne Nachrichten erstellt (Google-Suche gesperrt, kein Tavily-Key). Aktuelle Zahlen und Termine können fehlen oder veraltet sein':'Von einer KI mit Internetsuche erstellt'}
 function aiHtml(d,when){function ul(a){return '<ul style="margin:.4rem 0 0;padding-left:1.1rem">'+(a||[]).map(function(t){return '<li>'+esc(t)+'</li>'}).join('')+'</ul>'}
 var v=d.verdict||'',c=/meiden/i.test(v)?'var(--red)':(/Kauf/i.test(v)?'var(--green)':'var(--muted)');
 return '<h2>KI-Einschätzung (Gemini)</h2><div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:.5rem"><b>Urteil</b><span class="pill" style="background:'+c+'">'+esc(v||'offen')+'</span></div><p style="margin:.6rem 0">'+esc(d.summary||'')+'</p>'+(d.reason?'<p style="margin:.6rem 0">'+esc(d.reason)+'</p>':'')+'</div>'
@@ -1955,13 +1970,13 @@ return '<h2>KI-Einschätzung (Gemini)</h2><div class="card"><div style="display:
 +(d.range?'<div class="card sec"><b>Mögliche Kursspanne</b><p style="margin:.4rem 0 0">'+esc(d.range)+'</p></div>':'')
 +((d.risks||[]).length?'<div class="card sec"><b>Größte Risiken</b>'+ul(d.risks)+'</div>':'')
 +((d.src||[]).length?'<div class="card sec"><b>Quellen</b><div class="k" style="margin-top:.3rem">'+d.src.map(function(x){return '<a href="'+esc(x.u)+'" target="_blank" rel="noopener" style="color:var(--accent)">'+esc(x.t)+'</a>'}).join('<br>')+'</div></div>':'')
-+'<p class="k">Von einer KI mit Internetsuche erstellt'+(when?' am '+esc(when.split('-').reverse().join('.')):'')+'. Sie kann sich irren oder Quellen falsch deuten. Keine Anlageberatung, prüfe wichtige Zahlen selbst.</p>'}
++'<p class="k">'+aiMode(d)+(when?' am '+esc(when.split('-').reverse().join('.')):'')+'. Sie kann sich irren oder Quellen falsch deuten. Keine Anlageberatung, prüfe wichtige Zahlen selbst.</p>'}
 async function aiBlock(sym,q,box,force){var ck=(window.PFX||'')+'ai_'+sym,today=new Date().toISOString().slice(0,10),cached=null;
 try{cached=JSON.parse(localStorage.getItem(ck)||'null')}catch(e){}
-var setup='<details class="card sec"'+(gkey()?'':' open')+'><summary><b>Gemini einrichten</b> <span class="k">'+(gkey()?'Key gespeichert':'Key fehlt')+'</span></summary><p class="k">Den Key bekommst du kostenlos in Google AI Studio. Er wird nur in diesem Browser gespeichert, nie auf die Seite geschrieben. Gib ihn niemals im Chat weiter.</p><div style="display:flex;gap:.5rem;flex-wrap:wrap"><input id="gk" type="password" placeholder="Gemini API-Key" autocomplete="off" style="flex:1 1 60%"><input id="gm" placeholder="Modell" value="'+esc(gmodel())+'" style="flex:1 1 30%"></div><div style="display:flex;gap:.5rem;margin-top:.5rem"><button class="fill" id="gks">Speichern</button><button id="gkd">Key löschen</button></div></details>';
+var setup='<details class="card sec"'+(gkey()?'':' open')+'><summary><b>Gemini einrichten</b> <span class="k">'+(gkey()?'Key gespeichert':'Key fehlt')+'</span></summary><p class="k">Den Key bekommst du kostenlos in Google AI Studio. Er wird nur in diesem Browser gespeichert, nie auf die Seite geschrieben. Gib ihn niemals im Chat weiter.</p><div style="display:flex;gap:.5rem;flex-wrap:wrap"><input id="gk" type="password" placeholder="Gemini API-Key" autocomplete="off" style="flex:1 1 60%"><input id="gm" placeholder="Modell" value="'+esc(gmodel())+'" style="flex:1 1 30%"></div><input id="gt" type="password" placeholder="Tavily-Key (optional, liefert Nachrichten, wenn die Google-Suche gesperrt ist)" autocomplete="off" style="width:100%;margin-top:.5rem"><div style="display:flex;gap:.5rem;margin-top:.5rem"><button class="fill" id="gks">Speichern</button><button id="gkd">Key löschen</button></div></details>';
 box.innerHTML=setup;
-box.querySelector('#gks').onclick=function(){var v=box.querySelector('#gk').value.trim();try{if(v)localStorage.setItem((window.PFX||'')+'gemkey',v);localStorage.setItem((window.PFX||'')+'gemmodel',box.querySelector('#gm').value.trim()||'gemini-2.5-flash')}catch(e){}say('Gespeichert.');aiBlock(sym,q,box)};
-box.querySelector('#gkd').onclick=function(){try{localStorage.removeItem((window.PFX||'')+'gemkey')}catch(e){}aiBlock(sym,q,box)};
+box.querySelector('#gks').onclick=function(){var v=box.querySelector('#gk').value.trim();try{if(v)localStorage.setItem((window.PFX||'')+'gemkey',v);localStorage.setItem((window.PFX||'')+'gemmodel',box.querySelector('#gm').value.trim()||'gemini-3.5-flash');var tv=box.querySelector('#gt').value.trim();if(tv)localStorage.setItem((window.PFX||'')+'tavkey',tv)}catch(e){}say('Gespeichert.');aiBlock(sym,q,box)};
+box.querySelector('#gkd').onclick=function(){try{localStorage.removeItem((window.PFX||'')+'gemkey');localStorage.removeItem((window.PFX||'')+'tavkey')}catch(e){}aiBlock(sym,q,box)};
 if(!gkey())return;
 if(cached&&cached.d===today&&!force){box.insertAdjacentHTML('beforeend',aiHtml(cached.data,cached.d)+'<div class="chips"><button id="gre">Neu erstellen</button></div>');box.querySelector('#gre').onclick=function(){aiBlock(sym,q,box,true)};return}
 box.insertAdjacentHTML('beforeend','<div class="card sec" id="gst"><div class="k">Gemini recherchiert zu '+esc(sym)+' im Internet, das dauert etwa 20 bis 60 Sekunden ...</div></div>');
@@ -1969,7 +1984,7 @@ try{var d=await gemini(sym,q);try{localStorage.setItem(ck,JSON.stringify({d:toda
  box.querySelector('#gst').outerHTML=aiHtml(d,today)+'<div class="chips"><button id="gre">Neu erstellen</button></div>';box.querySelector('#gre').onclick=function(){aiBlock(sym,q,box,true)}}
 catch(e){box.querySelector('#gst').innerHTML='<div class="dn"><b>KI-Einschätzung fehlgeschlagen (alle Modelle versucht):</b></div><div class="k">'+esc(e.name==='AbortError'?'Zeitüberschreitung':e.message)+'</div><div class="k" style="margin-top:.4rem">Typische Gründe: falscher Key, Modellname nicht vorhanden (ändere ihn oben), Limit erreicht, oder die Seite läuft in einer Vorschau, die Internetzugriffe blockiert. Öffne die installierte App.</div><div class="chips" style="margin-top:.5rem"><button id="gre">Nochmal versuchen</button></div>';box.querySelector('#gre').onclick=function(){aiBlock(sym,q,box,true)}}}
 async function runCheck(sym){
-  var out=$('ck-out'),info=(D.stockinfo||{})[sym]||null,errs=[];
+  var out=window.__ckOut||$('ck-out'),info=(D.stockinfo||{})[sym]||null,errs=[];
   out.innerHTML='<div class="card sec"><div class="k">Prüfe '+esc(sym)+' ...</div></div>';
   var q=null,h=null,ed=null;
   try{q=await quote(sym)}catch(e){errs.push('Kurs: '+e.message)}
@@ -2001,7 +2016,7 @@ async function runCheck(sym){
   if(ex.length){var k=ex.filter(function(x){return x.stance==='Kauf'}).length,sk=ex.filter(function(x){return x.stance==='Skeptisch'}).length;html+='<div class="card sec"><b>Experten in der Liste:</b> '+k+' Kauf, '+(ex.length-k-sk)+' Neutral, '+sk+' Skeptisch <a href="#" data-go="experts" style="color:var(--accent)">Zum Experten-Tab</a></div>'}
   else if(!info)html+='<div class="card sec k">Zu dieser Aktie habe ich keine Termin- und Expertendaten gespeichert. Frag mich im Chat danach, dann recherchiere ich sie.</div>';
   html+='<div class="chips" style="margin-top:.8rem"><button class="fill" data-ckt="'+esc(sym)+'">Im Planspiel handeln</button><button data-s="'+esc(sym)+'">Chart</button></div><p class="k">Keine Anlageberatung. Ich bin kein Finanzberater. Prüfe Termine und Zahlen bei der Firma oder deinem Broker.</p>';
-  out.innerHTML=html+'<div id="ck-ai"></div>';aiBlock(sym,q,$('ck-ai'));
+  out.innerHTML=html+'<div id="ck-ai"></div>';aiBlock(sym,q,out.querySelector('#ck-ai'));
   out.querySelectorAll('[data-ckt]').forEach(function(b){b.onclick=function(){tradeFor(b.dataset.ckt)}});
   out.querySelectorAll('[data-go]').forEach(function(a){a.onclick=function(e){e.preventDefault();go(a.dataset.go)}})}
 /* Profil */
@@ -2101,6 +2116,11 @@ document.addEventListener('click',function(e){var b=e.target.closest&&e.target.c
  fetch('https://ntfy.sh/',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({topic:v+'-tag',title:'Märkte: Test',message:'Mitteilungen funktionieren.',click:location.href.split('#')[0]})}).then(function(r){m.textContent=r.ok?'Gesendet. Kommt sie an, passt alles (Thema Tagesüberblick abonniert?).':'Fehler '+r.status}).catch(function(){m.textContent='Nicht möglich (kein Internet oder hier gesperrt). Auf der echten Seite testen.'})});
 var _g=window.go;window.go=function(t){_g(t);if(t==='alerts')draw()};
 })();
+/* ===== Entdecken: jede Aktie analysieren ===== */
+(function(){function rdCheck(sym){var o=document.getElementById('rd-out');window.__ckOut=o;var p=runCheck(sym);window.__ckOut=null;try{o.scrollIntoView({behavior:'smooth',block:'start'})}catch(e){}return p}
+function go2(){var q=document.getElementById('rd-q').value.trim();if(q)rdCheck(ckResolve(q))}
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('#rd-go,[data-rd]');if(!b)return;if(b.id==='rd-go')go2();else{document.getElementById('rd-q').value=b.dataset.rd;rdCheck(ckResolve(b.dataset.rd))}});
+document.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target&&e.target.id==='rd-q')go2()})})();
 window.addEventListener('load',function(){go((location.hash||'#home').slice(1))});
 draw();refresh(true);
 var lastR=Date.now();setInterval(function(){if(document.hidden)return;if(demo()||Date.now()-lastR>=(EVERY[prov()]||60000)){lastR=Date.now();refresh()}},5000);
