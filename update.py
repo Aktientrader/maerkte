@@ -242,7 +242,7 @@ def llm(prompt, maxtok=12000, ctx=False):
             body = json.dumps({
                 "contents": [{"role": "user", "parts": [{"text": prompt}]}],
                 **({} if NOSEARCH else {"tools": [{"google_search": {}}]}),
-                "generationConfig": {"maxOutputTokens": 32000, "temperature": 0.3},
+                "generationConfig": {"maxOutputTokens": 32000, "temperature": 0.3, **({"responseMimeType": "application/json"} if NOSEARCH and ctx else {})},
             }).encode()
             req = urllib.request.Request(
                 f"https://generativelanguage.googleapis.com/v1beta/models/{gm}:generateContent", data=body,
@@ -316,8 +316,15 @@ lessons = [l["text"] for l in track.get("lessons", [])][-12:]
 if lessons:
     prompt += "\n\nLehren aus eigenen früheren Fehlern (beachte sie bei feed.ideas und stance, wiederhole sie nicht):\n- " + "\n- ".join(lessons)
 
-text = llm(prompt, ctx=True)
-new = jsonof(text)
+new, text = None, ""
+for _try in range(3):
+    text = llm(prompt, ctx=True)
+    try:
+        new = jsonof(text)
+    except Exception as e:
+        print(f"JSON ungültig (Versuch {_try + 1}/3):", str(e)[:90]); new = None
+    if new:
+        break
 if not new:
     sys.exit("Keine JSON-Antwort erhalten:\n" + text[:500])
 if NOSEARCH and _CTX:
