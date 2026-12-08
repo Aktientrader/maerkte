@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Märkte</title>
-<!--PWA--><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><meta name="theme-color" content="#000000"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Märkte"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><!--/PWA-->
+<!--PWA--><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Märkte"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><!--/PWA-->
 <style>
 :root{--bg:#f2f2f7;--card:#fff;--text:#1c1c1e;--muted:#8e8e93;--line:rgba(60,60,67,.14);--red:#ff3b30;--green:#28a745;--accent:#007aff;--glass:rgba(242,242,247,.74);--sh:0 1px 2px rgba(0,0,0,.05),0 8px 24px rgba(0,0,0,.06);--ease:cubic-bezier(.2,.9,.25,1)}
 :root[data-theme=dark]{--bg:#000;--card:#1c1c1e;--text:#fff;--line:rgba(84,84,88,.5);--red:#ff453a;--green:#30d158;--accent:#0a84ff;--glass:rgba(0,0,0,.6);--sh:none;color-scheme:dark}
@@ -196,14 +196,62 @@ body::after{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-
 }
 @media (prefers-reduced-transparency:reduce){.sheet,.tabbar,.nav,.toast{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--bg)}body::after{display:none}}
 @media (prefers-contrast:more){.card,.tabbar,.nav,.sheet,.toast{background:var(--card);-webkit-backdrop-filter:none;backdrop-filter:none;border:1px solid var(--text)}.k,.tile span{color:var(--text)}}
+/* ===== Apple Design v4: Liquid Glass, neutral statt Blau ===== */
+:root{--on:#fff;--a2:var(--accent)}
+:root[data-accent=graphit]{--accent:#1d1d1f;--on:#fff}
+:root[data-theme=dark][data-accent=graphit]{--accent:#f5f5f7;--on:#000}
+:root[data-accent=indigo]{--accent:#5856d6}:root[data-theme=dark][data-accent=indigo]{--accent:#5e5ce6}
+:root[data-accent=lila]{--accent:#af52de}:root[data-theme=dark][data-accent=lila]{--accent:#bf5af2}
+:root[data-accent=orange]{--accent:#c93400}:root[data-theme=dark][data-accent=orange]{--accent:#ff9f0a;--on:#000}
+:root[data-accent=mint]{--accent:#0c817b}:root[data-theme=dark][data-accent=mint]{--accent:#63e6e2;--on:#000}
+:root[data-accent=blau]{--accent:#007aff}:root[data-theme=dark][data-accent=blau]{--accent:#0a84ff}
+:root{--bg:#f5f5f7;--edge:rgba(255,255,255,.8);--hi:rgba(255,255,255,.9);--sh2:0 1px 1px rgba(0,0,0,.03),0 12px 32px -12px rgba(0,0,0,.14)}
+:root[data-theme=dark]{--bg:#000;--edge:rgba(255,255,255,.1);--hi:rgba(255,255,255,.14);--sh2:0 12px 32px -12px rgba(0,0,0,.8)}
+body::before{background:radial-gradient(60% 40% at 50% -5%,rgba(255,255,255,.9),transparent 70%),linear-gradient(180deg,#ececf0,var(--bg) 40%)!important;filter:none;inset:0}
+:root[data-theme=dark] body::before{background:radial-gradient(60% 40% at 50% -5%,rgba(255,255,255,.07),transparent 70%),linear-gradient(180deg,#0d0d0f,#000 45%)!important}
+.top h1{background:none;color:var(--text);-webkit-text-fill-color:currentColor}
+.lead{background:none;color:var(--text);-webkit-text-fill-color:currentColor}
+.hero,#todaycard{background:color-mix(in srgb,var(--card) 78%,transparent)}
+.card,.tabbar,.nav,.toast,.tile{box-shadow:var(--sh2),inset 0 1px 0 var(--hi),inset 0 0 0 .5px var(--edge)}
+.card{border-color:transparent}
+button.fill,.nav button.on,.tabbar button.on{transition:background-color .25s,color .25s,transform .38s var(--bounce)}
+button.fill{color:var(--on);background:var(--accent);box-shadow:0 6px 16px -8px color-mix(in srgb,var(--accent) 70%,transparent),inset 0 1px 0 rgba(255,255,255,.25)}
+.nav{border-radius:999px;padding:.3rem .35rem;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav button{border-radius:999px}
+.nav button.on,.tabbar button.on{background:color-mix(in srgb,var(--text) 9%,transparent);color:var(--accent)}
+.rfg{filter:none}
+.tint.tu{background:linear-gradient(155deg,color-mix(in srgb,var(--green) 16%,transparent),transparent 60%),color-mix(in srgb,var(--card) 80%,transparent)}
+.tint.td{background:linear-gradient(155deg,color-mix(in srgb,var(--red) 16%,transparent),transparent 60%),color-mix(in srgb,var(--card) 80%,transparent)}
+/* Verbindungen */
+.nav button[data-go=status]{margin-left:auto;position:relative}
+.dot{position:absolute;top:6px;right:16px;width:8px;height:8px;border-radius:50%;background:var(--muted);box-shadow:0 0 0 2px var(--card)}
+.dot.ok,.sd.ok{background:var(--green)}.dot.warn,.sd.warn{background:#ff9f0a}.dot.bad,.sd.bad{background:var(--red)}
+.sd{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--muted);flex:none;margin-top:.45rem}
+.srow{display:flex;gap:.75rem;align-items:flex-start;padding:.85rem 0;border-bottom:.5px solid var(--line)}
+.srow:last-child{border:0}.srow>div{flex:1;min-width:0}.srow b{font-weight:600}
+.srow .k{display:block;overflow-wrap:anywhere}
+.srow button{min-height:34px;padding:.35rem .8rem;font-size:.85rem;flex:none}
+.flow{display:grid;gap:.5rem;counter-reset:f}
+.flow div{display:flex;gap:.7rem;align-items:flex-start}
+.flow div::before{counter-increment:f;content:counter(f);flex:none;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:.8rem;font-weight:700;background:color-mix(in srgb,var(--text) 8%,transparent)}
+.sw{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.6rem}
+.sw button{width:38px;height:38px;min-height:0;padding:0;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 .5px rgba(0,0,0,.15)}
+.sw button.on{box-shadow:0 0 0 2px var(--bg),0 0 0 4px var(--c)}
+code.kk{font:500 .82rem ui-monospace,SFMono-Regular,Menlo,monospace;background:color-mix(in srgb,var(--text) 7%,transparent);padding:.1rem .4rem;border-radius:6px}
+/* Podcasts */
+.pc-ep{display:flex;justify-content:space-between;gap:.8rem;align-items:center;padding:.7rem 0;border-bottom:.5px solid var(--line)}.pc-ep:last-child{border:0}
+.pc-ep a{flex:none}.pc-th{border-left:3px solid var(--muted);padding-left:.8rem}.pc-th.neg{border-color:var(--red)}.pc-th.pos{border-color:var(--green)}
+.pc-th ul,.pc-c ul{margin:.4rem 0 0;padding-left:1.1rem}.pc-th li,.pc-c li{margin:.25rem 0}
 </style>
+<script>try{document.documentElement.dataset.accent=localStorage.getItem('accent')||'graphit'}catch(e){document.documentElement.dataset.accent='graphit'}</script>
 </head>
 <body>
 <div id="ptr" aria-hidden="true">Ziehen zum Aktualisieren</div>
 <div class="wrap" style="padding-bottom:0">
 <div class="top"><div><h1>Märkte</h1><div class="k" id="date"></div></div><div style="display:flex;gap:.4rem;flex-wrap:nowrap;justify-content:flex-end;flex:none"><button id="srch" aria-label="Suchen" title="Suchen (Taste /)"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button><button id="who"></button><button id="theme">Hell / Dunkel</button></div></div>
 </div>
-<nav class="nav" id="nav"><button data-go="home"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-5 4 4 9-10"/><path d="M16 6h5v5"/></svg><span>Markt</span></button><button data-go="analyse"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h6"/></svg><span>Analyse</span></button><button data-go="experts"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg><span>Experten</span></button><button data-go="radar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg><span>Entdecken</span></button><button data-go="check"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>Check</span></button><button data-go="game"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9h-9z"/><path d="M14 3.2A9 9 0 0 1 20.8 10H14z"/></svg><span>Planspiel</span></button><button data-go="charts"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg><span>Charts</span></button><button data-go="media"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg><span>Videos</span></button><button data-go="quiz"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 1-1 1.7M12 17v.5"/></svg><span>Quiz</span></button><button data-go="archive"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v4H4z"/><path d="M5 11v9h14v-9M10 15h4"/></svg><span>Archiv</span></button></nav>
+<nav class="nav" id="nav"><button data-go="home"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-5 4 4 9-10"/><path d="M16 6h5v5"/></svg><span>Markt</span></button><button data-go="analyse"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h6"/></svg><span>Analyse</span></button><button data-go="experts"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg><span>Experten</span></button><button data-go="radar"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg><span>Entdecken</span></button><button data-go="check"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><span>Check</span></button><button data-go="game"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9h-9z"/><path d="M14 3.2A9 9 0 0 1 20.8 10H14z"/></svg><span>Planspiel</span></button><button data-go="charts"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg><span>Charts</span></button><button data-go="media"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg><span>Videos</span></button><button data-go="quiz"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 1-1 1.7M12 17v.5"/></svg><span>Quiz</span></button><button data-go="archive"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v4H4z"/><path d="M5 11v9h14v-9M10 15h4"/></svg><span>Archiv</span></button><button data-go="podcasts"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><span>Podcasts</span></button><button data-go="status" aria-label="Verbindungen"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 15l6-6"/><path d="M11 6l1.5-1.5a4 4 0 0 1 5.7 5.7L16.7 11.7"/><path d="M13 18l-1.5 1.5a4 4 0 0 1-5.7-5.7L7.3 12.3"/></svg><span>Verbindungen</span><i class="dot" id="sdot"></i></button></nav>
 <div class="wrap" style="padding-top:1rem">
 
 <section data-tab="home">
@@ -219,7 +267,7 @@ body::after{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-
 </section>
 
 <section data-tab="analyse">
-  <div class="card"><div class="k">Auf einen Blick</div><p class="lead" id="glance"></p><button id="shareimg" style="margin-top:.8rem">Als Bild teilen</button></div>
+  <div class="card sec" id="pc-teaser" hidden style="margin-bottom:.8rem"></div><div class="card"><div class="k">Auf einen Blick</div><p class="lead" id="glance"></p><button id="shareimg" style="margin-top:.8rem">Als Bild teilen</button></div>
   <h2>Marktbericht</h2><div id="rep"></div>
   <h2>Weltlage</h2><div id="wn"></div><h2>Deutschland</h2><div class="card" id="de"></div>
   <h2>Ausblick</h2><div class="grid g3" id="sc"></div>
@@ -335,13 +383,35 @@ body::after{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-
   <details class="card acc sec"><summary>Mehr suchen (YouTube und Spotify)</summary><h2>YouTube</h2><div class="chips" id="yt"></div><h2>Spotify</h2><div class="chips" id="sp"></div></details>
 </section>
 
+<section data-tab="podcasts">
+  <h2 style="margin-top:0">Podcast-Stimmen</h2>
+  <div id="pc"></div>
+</section>
+
+<section data-tab="status">
+  <h2 style="margin-top:0">Verbindungen</h2>
+  <p class="k">Was mit der App verbunden ist, ob es läuft und wie die Daten fließen. Keys werden nur maskiert angezeigt.</p>
+  <div class="card sec"><h2>Status</h2><div id="st-list"></div><div class="chips"><button class="fill" id="st-test">Alles testen</button><button data-go="game">Kurs-Key ändern</button><button data-go="check">Gemini-Key ändern</button><button data-go="alerts">Mitteilungen einrichten</button></div></div>
+  <div class="card sec"><h2>Tägliches Update auf GitHub</h2><div id="st-gh"><p class="k">Lade Läufe ...</p></div></div>
+  <div class="card sec"><h2>So läuft es</h2><div class="flow">
+   <div><span><b>GitHub Actions</b> startet Dienstag bis Samstag um 05:30 UTC das Skript <code class="kk">update.py</code>.</span></div>
+   <div><span>Das Skript sucht Nachrichten pro Aktie über <b>Tavily</b> (optional, <code class="kk">TAVILY_API_KEY</code>) und Kurse bei Yahoo Finance ohne Key.</span></div>
+   <div><span>Daraus schreibt <b>Gemini</b> (<code class="kk">GEMINI_API_KEY</code>) oder ersatzweise <b>Claude</b> (<code class="kk">ANTHROPIC_API_KEY</code>) die Analyse.</span></div>
+   <div><span>Das Ergebnis landet als <code class="kk">data.json</code> im Repository, GitHub Pages veröffentlicht es. Danach schickt <b>ntfy</b> Mitteilungen aufs iPad (<code class="kk">NTFY_TOPIC</code>).</span></div>
+   <div><span>Die App lädt <code class="kk">data.json</code> beim Öffnen. Offline zeigt sie die letzte Fassung aus dem Speicher.</span></div>
+   <div><span><b>Live im Browser:</b> Kurse über deinen Kurs-Key, KI-Einschätzung über deinen Gemini-Key, Euro-Kurs über Frankfurter, Charts über TradingView.</span></div>
+   <div><span><b>Podcasts:</b> Claude schreibt Folgen im Chat mit <b>Scriptivox</b> ab und trägt die Auswertung in <code class="kk">data.json</code> ein. Das läuft nicht automatisch.</span></div>
+  </div><p class="k">Die GitHub-Secrets kann die App nicht lesen, das ist Absicht. Was zuletzt lief, schreibt das Update in die Daten, das steht im Status oben.</p></div>
+  <div class="card sec"><h2>Akzentfarbe</h2><p class="k">Graphit ist neutral wie bei Apple. Gewinne bleiben grün, Verluste rot.</p><div class="sw" id="st-acc"></div></div>
+</section>
+
 <p class="k" style="margin-top:2rem">Aktualisiert: <span id="upd"></span>. Quellen: AP, Yahoo Finance, Morningstar, Investrade. Einige Tageswerte sind Zwischenstände.</p>
 </div>
 
 <div class="tabbar" id="tabbar"><button data-go="home"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-5 4 4 9-10"/><path d="M16 6h5v5"/></svg><span>Markt</span></button><button data-go="analyse"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h6"/></svg><span>Analyse</span></button><button data-go="game"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9h-9z"/><path d="M14 3.2A9 9 0 0 1 20.8 10H14z"/></svg><span>Planspiel</span></button><button data-go="charts"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg><span>Charts</span></button><button data-more="1"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="12" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="18" cy="12" r="1.2"/></svg><span>Mehr</span></button></div>
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 <div class="scrim" id="scrim"></div>
-<div class="sheet" id="more"><div style="display:flex;justify-content:space-between;align-items:center"><h2 style="margin:0">Mehr</h2><button id="more-x">Schließen</button></div><div class="grid" style="grid-template-columns:repeat(2,1fr);margin-top:.8rem"><button data-go="news">News<small>Meldungen und Ideen</small></button><button data-go="track">Trefferquote<small>Lagen wir richtig?</small></button><button data-go="experts">Experten<small>Analysten, Videos, Podcasts</small></button><button data-go="check">Aktien-Check<small>Termine und Risiko</small></button><button data-go="radar">Entdecken<small>Aktien abseits des Trubels</small></button><button data-go="media">Videos<small>Videos und Podcasts</small></button><button data-go="quiz">Quiz<small>Wissen testen</small></button><button data-go="archive">Archiv<small>Frühere Analysen</small></button><button data-go="alerts">Mitteilungen<small>Empfehlungen aufs iPad</small></button></div></div>
+<div class="sheet" id="more"><div style="display:flex;justify-content:space-between;align-items:center"><h2 style="margin:0">Mehr</h2><button id="more-x">Schließen</button></div><div class="grid" style="grid-template-columns:repeat(2,1fr);margin-top:.8rem"><button data-go="news">News<small>Meldungen und Ideen</small></button><button data-go="track">Trefferquote<small>Lagen wir richtig?</small></button><button data-go="experts">Experten<small>Analysten, Videos, Podcasts</small></button><button data-go="check">Aktien-Check<small>Termine und Risiko</small></button><button data-go="radar">Entdecken<small>Aktien abseits des Trubels</small></button><button data-go="media">Videos<small>Videos und Podcasts</small></button><button data-go="quiz">Quiz<small>Wissen testen</small></button><button data-go="archive">Archiv<small>Frühere Analysen</small></button><button data-go="podcasts">Podcasts<small>Was Finanzpodcasts sagen</small></button><button data-go="status">Verbindungen<small>API-Keys und Status</small></button><button data-go="alerts">Mitteilungen<small>Empfehlungen aufs iPad</small></button></div></div>
 <div class="sheet" id="cmd"><input id="cmd-q" placeholder="Aktie, Firma oder Bereich suchen" autocomplete="off" style="width:100%"><div id="cmd-r" style="margin-top:.6rem;max-height:50vh;overflow:auto"></div></div>
 
 <div class="sheet" id="sheet">
@@ -1835,7 +1905,7 @@ $('shareimg').onclick=function(){var W=1080,H=1350,c=document.createElement('can
     if(navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f]}).catch(function(){});return}
     var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='maerkte-tagesanalyse.png';document.body.appendChild(a);a.click();a.remove()})};
 /* ===== Schnellsuche, Startseite, Tabs ===== */
-var TABS=[['home','Markt'],['analyse','Analyse'],['radar','Entdecken'],['news','News'],['track','Trefferquote'],['experts','Experten'],['check','Aktien-Check'],['game','Planspiel'],['charts','Charts'],['media','Videos'],['quiz','Quiz'],['archive','Archiv'],['alerts','Mitteilungen']];
+var TABS=[['home','Markt'],['analyse','Analyse'],['radar','Entdecken'],['news','News'],['track','Trefferquote'],['experts','Experten'],['check','Aktien-Check'],['game','Planspiel'],['charts','Charts'],['media','Videos'],['quiz','Quiz'],['archive','Archiv'],['alerts','Mitteilungen'],['podcasts','Podcasts'],['status','Verbindungen']];
 document.querySelectorAll('#tabbar [data-go],#more [data-go]').forEach(function(b){b.onclick=function(){go(b.dataset.go)}});
 document.querySelector('#tabbar [data-more]').onclick=function(){document.body.classList.add('openm')};
 $('more-x').onclick=closeSheet;
@@ -2129,6 +2199,77 @@ var _g=window.go;window.go=function(t){_g(t);if(t==='alerts')draw()};
 function go2(){var q=document.getElementById('rd-q').value.trim();if(q)rdCheck(ckResolve(q))}
 document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('#rd-go,[data-rd]');if(!b)return;if(b.id==='rd-go')go2();else{document.getElementById('rd-q').value=b.dataset.rd;rdCheck(ckResolve(b.dataset.rd))}});
 document.addEventListener('keydown',function(e){if(e.key==='Enter'&&e.target&&e.target.id==='rd-q')go2()})})();
+/* ===== Verbindungen ===== */
+(function(){
+var ACC=[['graphit','Graphit','#1d1d1f'],['indigo','Indigo','#5856d6'],['lila','Lila','#af52de'],['orange','Orange','#ff9500'],['mint','Mint','#00c7be'],['blau','Blau','#007aff']];
+function curAcc(){return root.dataset.accent||'graphit'}
+function drawAcc(){var el=$('st-acc');if(!el)return;el.innerHTML=ACC.map(function(a){return '<button data-acc="'+a[0]+'" style="--c:'+a[2]+'" aria-label="'+a[1]+'" title="'+a[1]+'" class="'+(curAcc()===a[0]?'on':'')+'"></button>'}).join('');
+ el.querySelectorAll('button').forEach(function(b){b.onclick=function(){root.dataset.accent=b.dataset.acc;try{localStorage.setItem('accent',b.dataset.acc)}catch(e){}drawAcc();try{draw()}catch(e){}}})}
+function mask(k){k=String(k||'');return k?'•••• '+esc(k.slice(-4)):''}
+var R={};
+function row(id,state,title,detail,btn){R[id]=[state,title,detail,btn]}
+function paint(){var h='';Object.keys(R).forEach(function(id){var r=R[id];h+='<div class="srow"><i class="sd '+r[0]+'"></i><div><b>'+r[1]+'</b><span class="k">'+r[2]+'</span></div>'+(r[3]?'<button data-st="'+id+'">'+r[3]+'</button>':'')+'</div>'});
+ var el=$('st-list');if(el){el.innerHTML=h;el.querySelectorAll('[data-st]').forEach(function(b){b.onclick=function(){T[b.dataset.st]&&T[b.dataset.st]()}})}
+ var bad=0,warn=0;Object.keys(R).forEach(function(id){if(R[id][0]==='bad')bad++;if(R[id][0]==='warn')warn++});
+ var d=$('sdot');if(d)d.className='dot '+(bad?'bad':warn?'warn':'ok')}
+function ageDays(){var M={januar:0,februar:1,märz:2,april:3,mai:4,juni:5,juli:6,august:7,september:8,oktober:9,november:10,dezember:11},m=String(D.updated||'').match(/(\d+)\.\s*([A-Za-zä]+)\s+(\d{4})/);if(!m||M[m[2].toLowerCase()]===undefined)return null;return Math.floor((Date.now()-new Date(+m[3],M[m[2].toLowerCase()],+m[1]))/864e5)}
+function base(){
+ var meta=D.meta||{},a=ageDays(),eng=meta.engine==='gemini'?'Gemini':meta.engine==='claude'?'Claude':null;
+ row('data',a===null?'warn':a<=3?'ok':'warn','Tagesanalyse (data.json)','Stand '+esc(D.updated||'unbekannt')+(a!==null?' ('+(a===0?'heute':a===1?'gestern':'vor '+a+' Tagen')+')':'')+(eng?'. Erstellt mit '+eng+(meta.model?' ('+esc(meta.model)+')':'')+(meta.search===false?', ohne Websuche':', mit Websuche'):'. Dienst unbekannt, erscheint nach dem nächsten Lauf.'),'Prüfen');
+ var k=key(),p=prov();
+ row('quote',k?'':'warn','Kurs-API'+(k?' ('+esc(PN[p]||'automatisch erkennen')+')':''),k?'Key '+mask(k)+'. Abruf alle '+Math.round((EVERY[p]||60000)/60000)+' Min.':'Kein Key: Planspiel läuft mit simulierten Demo-Kursen. Unterstützt: Finnhub, Twelve Data, Alpha Vantage, Financial Modeling Prep.',k?'Testen':'');
+ var g=gkey();
+ row('gem',g?'':'warn','Gemini im Aktien-Check',g?'Key '+mask(g)+', Modell '+esc(gmodel())+'.':'Kein Key: Die KI-Einschätzung im Aktien-Check ist aus.',g?'Testen':'');
+ row('eur','','Euro-Kurs (Frankfurter)','Ohne Key. '+(store('eurrate')?'Gespeichert: 1 USD = '+esc(store('eurrate'))+' EUR.':'Noch nicht geladen.'),'Testen');
+ row('tv','ok','Charts (TradingView)','Ohne Key, wird als Widget eingebunden.','');
+ var inst=(window.navigator.standalone||matchMedia('(display-mode: standalone)').matches),swc=!!(navigator.serviceWorker&&navigator.serviceWorker.controller);
+ row('app',LS?'ok':'bad','Gerät und Speicher',(window.PROFILE?'Profil '+esc(window.PROFILE.name)+'. ':'')+(LS?'Speichern möglich. ':'Speichern blockiert, Daten gehen verloren. ')+(inst?'Als App installiert. ':'Im Browser geöffnet. ')+(swc?'Offline bereit.':'Offline-Speicher noch nicht aktiv.'),'');
+ var mt=D.meta||{},nt='';try{nt=localStorage.getItem((window.PFX||'u_none_')+'nt')||''}catch(e){}
+ row('tav',mt.tavily===true?'ok':mt.tavily===false?'warn':'','Nachrichtensuche (Tavily)',mt.tavily===true?'Im letzten Update genutzt.':mt.tavily===false?'Optional, Secret TAVILY_API_KEY fehlt. Ohne Tavily sucht nur das Modell selbst.':'Unbekannt, erscheint nach dem nächsten Lauf.','');
+ row('ntfy',mt.ntfy===true&&nt?'ok':(mt.ntfy===false||!nt)?'warn':'','Mitteilungen (ntfy)',(mt.ntfy===true?'Server sendet. ':mt.ntfy===false?'Server: Secret NTFY_TOPIC fehlt. ':'Server: unbekannt. ')+(nt?'Auf diesem Gerät eingerichtet ('+esc(nt.slice(0,3))+'...).':'Auf diesem Gerät nicht eingerichtet.'),'Einrichten');
+ var pc=D.podcasts;row('pod',pc?'ok':'warn','Podcasts (Scriptivox)',pc?'Auswertung vom '+esc(pc.updated||'')+', '+((pc.episodes||[]).length)+' Folgen. Neue Auswertung über Claude im Chat.':'Noch keine Auswertung.','Ansehen');
+ paint()}
+function set(id,st,msg){if(!R[id])return;R[id][0]=st;R[id][2]=msg;paint()}
+var T={
+ ntfy:function(){go('alerts')},pod:function(){go('podcasts')},
+ data:async function(){set('data','',R.data[2]+' Prüfe ...');try{var r=await fetch('data.json?'+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);var j=await r.json();var lm=r.headers.get('last-modified');base();set('data',R.data[0],R.data[2]+' Erreichbar'+(lm?', Datei vom '+new Date(lm).toLocaleString('de-DE'):'')+(j.updated!==D.updated?'. Neuere Fassung online, App neu laden.':'.'))}catch(e){base();set('data','bad','Nicht erreichbar: '+esc(e.message)+'. Offline oder lokal geöffnet.')}},
+ quote:async function(){if(!key())return;var t=R.quote[2];set('quote','',t+' Teste ...');try{var q=await liveQuote('AAPL');base();set('quote','ok',R.quote[2]+' Verbindung ok: AAPL '+money(q.c)+'.')}catch(e){base();set('quote','bad',R.quote[2]+' Fehler: '+esc(e.message))}},
+ gem:async function(){var k=gkey();if(!k)return;set('gem','',R.gem[2]+' Teste ...');try{var r=await getJ2('https://generativelanguage.googleapis.com/v1beta/models?pageSize=100',{'x-goog-api-key':k});var n=(r.models||[]).filter(function(m){return /flash|pro/.test(m.name)}).length;base();set('gem','ok',R.gem[2]+' Key gültig, '+n+' Modelle verfügbar.')}catch(e){base();set('gem','bad',R.gem[2]+' Fehler: '+esc(e.message))}},
+ eur:async function(){set('eur','',R.eur[2]+' Teste ...');try{var j=await getJ('https://api.frankfurter.dev/v1/latest?base=USD&symbols=EUR');var r=j.rates&&j.rates.EUR;if(!r)throw new Error('keine Daten');store('eurrate',String(r));base();set('eur','ok','Ohne Key. Aktuell: 1 USD = '+r+' EUR.')}catch(e){base();set('eur','bad','Nicht erreichbar: '+esc(e.message))}}};
+async function getJ2(u,h){var c=new AbortController(),t=setTimeout(function(){c.abort()},TMO);try{var r=await fetch(u,{headers:h,signal:c.signal}),j=await r.json();if(!r.ok)throw new Error((j.error&&j.error.message)||('HTTP '+r.status));return j}finally{clearTimeout(t)}}
+function repo(){var h=location.hostname,m=h.match(/^([^.]+)\.github\.io$/i),seg=location.pathname.split('/').filter(Boolean)[0];return m&&seg&&!/\.html$/.test(seg)?m[1]+'/'+seg:'Aktientrader/maerkte'}
+var ghDone=false;
+async function gh(){if(ghDone)return;ghDone=true;var el=$('st-gh'),rp=repo(),link='https://github.com/'+rp+'/actions';
+ var next=(function(){var n=new Date();for(var i=0;i<8;i++){var d=new Date(Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),n.getUTCDate()+i,5,30));if(d>n&&d.getUTCDay()>=2&&d.getUTCDay()<=6)return d}return null})();
+ var nx=next?'<p class="k">Nächster geplanter Lauf: '+next.toLocaleString('de-DE',{weekday:'long',day:'numeric',month:'long',hour:'2-digit',minute:'2-digit'})+' Uhr.</p>':'';
+ try{var j=await getJ('https://api.github.com/repos/'+rp+'/actions/runs?per_page=5');var runs=j.workflow_runs||[];
+  if(!runs.length)throw new Error('keine Läufe');
+  var L={success:['ok','Erfolgreich'],failure:['bad','Fehlgeschlagen'],cancelled:['warn','Abgebrochen'],skipped:['warn','Übersprungen']};
+  el.innerHTML=runs.map(function(r){var s=r.status!=='completed'?['warn','Läuft gerade']:(L[r.conclusion]||['warn',r.conclusion||'unbekannt']);
+   return '<div class="srow"><i class="sd '+s[0]+'"></i><div><b>'+esc(s[1])+'</b><span class="k">'+esc(r.name||'')+', '+new Date(r.created_at).toLocaleString('de-DE')+(r.event==='workflow_dispatch'?', von Hand gestartet':'')+'</span></div><a class="btn" style="min-height:34px;padding:.35rem .8rem;font-size:.85rem" href="'+esc(r.html_url)+'" target="_blank" rel="noopener">Protokoll</a></div>'}).join('')+nx+'<a class="btn" href="'+link+'" target="_blank" rel="noopener">Alle Läufe auf GitHub</a>';
+  if(runs[0].status==='completed'&&runs[0].conclusion==='failure'){R.gha=['bad','GitHub Actions','Letzter Lauf fehlgeschlagen. Grund steht im Protokoll.',''];paint()}
+  else{R.gha=['ok','GitHub Actions','Letzter Lauf: '+new Date(runs[0].created_at).toLocaleDateString('de-DE')+'.',''];paint()}}
+ catch(e){el.innerHTML='<p class="k">Läufe nicht abrufbar ('+esc(e.message)+'). Ohne Internet oder GitHub-Limit erreicht.</p>'+nx+'<a class="btn" href="'+link+'" target="_blank" rel="noopener">Auf GitHub ansehen</a>'}}
+$('st-test').onclick=function(){['data','quote','gem','eur'].forEach(function(k){T[k]()});ghDone=false;gh()};
+var _g=window.go;window.go=function(t){_g(t);if(t==='status'){base();drawAcc();gh()}};
+document.querySelectorAll('[data-tab=status] [data-go]').forEach(function(b){b.onclick=function(){go(b.dataset.go)}});
+base();
+})();
+/* ===== Podcasts ===== */
+(function(){var P=D.podcasts,el=$('pc');if(!el)return;
+ if(!P){el.innerHTML='<div class="card k">Noch keine Podcast-Auswertung vorhanden.</div>';return}
+ var h='<p class="k">Stand '+esc(P.updated||'')+'. '+esc(P.how||'')+'</p>';
+ if(P.take)h+='<div class="card sec"><div class="k">Fazit</div><p class="lead" style="font-size:1.1rem">'+esc(P.take)+'</p></div>';
+ h+='<div class="grid g2 sec">'+(P.themes||[]).map(function(t){return '<div class="card"><div class="pc-th '+esc(t.tone||'')+'"><b>'+esc(t.t)+'</b><ul>'+(t.pts||[]).map(function(x){return '<li>'+esc(x)+'</li>'}).join('')+'</ul></div></div>'}).join('')+'</div>';
+ if((P.watch||[]).length)h+='<h2>Termine aus den Podcasts</h2><div class="card">'+P.watch.map(function(w){return '<div class="row" style="cursor:default"><b>'+esc(w.d)+'</b><span class="k" style="text-align:right">'+esc(w.t)+'</span></div>'}).join('')+'</div>';
+ if((P.ideas||[]).length)h+='<h2>Ideen</h2><div class="grid g2">'+P.ideas.map(function(i){return '<div class="card"><b>'+esc(i.name)+(i.sym?' <span class="k">'+esc(i.sym)+'</span>':'')+'</b><p style="margin:.4rem 0">'+esc(i.text)+'</p><p class="k" style="margin:0"><b>Dagegen:</b> '+esc(i.contra||'')+'</p>'+(i.sym?'<button style="margin-top:.6rem" data-pck="'+esc(i.sym)+'">Aktien-Check</button>':'')+'</div>'}).join('')+'</div>';
+ if((P.conflicts||[]).length)h+='<div class="card sec pc-c"><b>Widersprüche zwischen den Quellen</b><ul>'+P.conflicts.map(function(c){return '<li>'+esc(c)+'</li>'}).join('')+'</ul></div>';
+ h+='<h2>Ausgewertete Folgen</h2><div class="card">'+(P.episodes||[]).map(function(e){return '<div class="pc-ep"><div><b>'+esc(e.title)+'</b><span class="k" style="display:block">'+esc(e.show)+', '+esc(e.date)+', '+esc(e.dur)+'</span></div>'+(e.url?'<a class="btn" style="min-height:34px;padding:.35rem .8rem;font-size:.85rem" href="'+esc(e.url)+'" target="_blank" rel="noopener">Anhören</a>':'')+'</div>'}).join('')+'</div>';
+ h+='<p class="k">Neue Auswertung: Im Chat mit Claude „Podcasts auswerten" sagen. Keine Anlageberatung.</p>';
+ el.innerHTML=h;
+ el.querySelectorAll('[data-pck]').forEach(function(b){b.onclick=function(){go('check');setTimeout(function(){var q=$('ck-q');if(q){q.value=b.dataset.pck;var g=$('ck-go');if(g)g.click()}},80)}});
+ var tz=$('pc-teaser');if(tz&&P.take)tz.innerHTML='<div class="k">Aus den Finanzpodcasts ('+esc(P.updated||'')+')</div><p style="margin:.3rem 0 .6rem">'+esc(P.take)+'</p><button data-go="podcasts">Zur Auswertung</button>',tz.hidden=false,tz.querySelector('button').onclick=function(){go('podcasts')};
+})();
 window.addEventListener('load',function(){go((location.hash||'#home').slice(1))});
 draw();refresh(true);
 var lastR=Date.now();setInterval(function(){if(document.hidden)return;if(demo()||Date.now()-lastR>=(EVERY[prov()]||60000)){lastR=Date.now();refresh()}},5000);
