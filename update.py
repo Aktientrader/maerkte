@@ -32,7 +32,7 @@ GEMINI = os.environ.get("GEMINI_API_KEY", "").strip()
 
 def gemini_models():
     """Reihenfolge der Modelle: Wunschliste, dann weitere verfügbare Flash-Modelle (überlebt abgeschaltete Namen)."""
-    pref = [m.strip() for m in os.environ.get("GEMINI_MODELS", os.environ.get("GEMINI_MODEL", "") + ",gemini-2.5-flash,gemini-2.5-flash-lite,gemini-2.5-pro,gemini-2.0-flash").split(",") if m.strip()]
+    pref = [m.strip() for m in os.environ.get("GEMINI_MODELS", os.environ.get("GEMINI_MODEL", "") + ",gemini-3.5-flash,gemini-3.5-flash-lite,gemini-3.8-flash,gemini-2.5-flash,gemini-2.5-flash-lite").split(",") if m.strip()]
     pref = [m for i, m in enumerate(pref) if m not in pref[:i]]
     try:
         rq = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", headers={"x-goog-api-key": GEMINI})
@@ -71,7 +71,7 @@ def llm(prompt, maxtok=12000):
                     last = f"{gm}: leere Antwort"
                     break
                 except urllib.error.HTTPError as e:
-                    detail = e.read().decode("utf-8", "ignore")[:200]
+                    detail = " ".join(e.read().decode("utf-8", "ignore").split())[:700]
                     last = f"{gm}: HTTP {e.code} {detail}"
                     print("Modell fällt aus:", last)
                     if e.code in (401, 403):
