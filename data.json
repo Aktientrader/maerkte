@@ -1,5 +1,5 @@
 {
- "date": "Dienstag, 8. Dezember 2026",
+ "date": "Montag, 7. Dezember 2026",
  "updated": "8. Dezember 2026",
  "indices": [
   {
@@ -987,6 +987,102 @@
     {
      "t": "Neuer Abverkauf",
      "x": "Neue Meldungen zu den Ermittlungen oder eine Anhebung um 0,5 Punkte treffen auf hohe Bewertungen. Dann wären weitere deutliche Verluste bei KI- und Chipwerten möglich."
+    }
+   ]
+  },
+  {
+   "date": "Dienstag, 8. Dezember 2026",
+   "tl": "Die US-Börsen gaben nach, während die Wall Street mit der bevorstehenden Zinsentscheidung der Fed und regulatorischen Themen ringt.",
+   "summary": "Die US-Indizes gaben am jüngsten Handelstag nach, während die Anleger auf den anstehenden Zinsentscheid der Fed blickten. Der S&P 500 sank um 1,02 %, der Nasdaq Composite um 1,49 %, der Dow Jones um 0,67 % und der Nasdaq 100 um 1,64 %. Der VIX stieg um 7,34 % auf 23.26.",
+   "indices": [
+    {
+     "n": "S&P 500",
+     "v": "7222.54",
+     "p": -1.02
+    },
+    {
+     "n": "Nasdaq Composite",
+     "v": "23826.04",
+     "p": -1.49
+    },
+    {
+     "n": "Dow Jones",
+     "v": "50420.61",
+     "p": -0.67
+    },
+    {
+     "n": "Nasdaq 100",
+     "v": "26454.18",
+     "p": -1.64
+    }
+   ],
+   "today": [
+    {
+     "h": "Rückgänge an der Wall Street",
+     "x": "Die US-Indizes gaben nach: S&P 500 -1,02 % auf 7222.54 Punkte, Nasdaq Composite -1,49 %, Dow Jones -0,67% und Nasdaq 100 -1,64 %."
+    },
+    {
+     "h": "Fed-Zinserhöhung im Fokus",
+     "x": "Die Federal Reserve bereitet sich auf eine erwartete Zinserhöhung vor, während die Debatte über das Tempo für 2027 zunimmt und US-Präsident Trump Zinssenkungen fordert."
+    },
+    {
+     "h": "Justiz und Exportkontrollen im Fokus",
+     "x": "Das US-Justizministerium hat einen chinesischen Manager im Auftrag von Megaspeed wegen der Umleitung von Nvidia-Chips angeklagt, was die Aufmerksamkeit auf Exportkontrollregeln lenkt."
+    },
+    {
+     "h": "Risiko eines Regierungs-Shutdowns",
+     "x": "Die Risiken für einen Regierungs-Shutdown in Washington steigen zum Ende der Woche, was zu möglichen Reise- und Behördenunterbrechungen führen könnte."
+    }
+   ],
+   "report": [
+    {
+     "h": "Die Marktlage",
+     "p": [
+      "Die US-Märkte verzeichneten Rückgänge, belastet durch ein schweres Umfeld für Technologieunternehmen (WSJ, MarketWatch). Der S&P 500 schloss bei 7222.54 Punkten (-1.02 %), der Nasdaq Composite bei 23826.04 Punkten (-1.49 %), der Dow Jones bei 50420.61 Punkten (-0.67 %) und der Nasdaq 100 bei 26454.18 Punkten (-1.64 %).",
+      "Der VIX stieg um 7.34 % auf 23.26. Unter den Sektoren verzeichnete Kommunikation (XLC) mit +1.74 % den stärksten Zuwachs, während Technologie (XLK) mit -2.23 %, zyklischer Konsum (XLY) mit -2.18 % und Industrie (XLI) mit -2.19 % nachgaben."
+     ]
+    },
+    {
+     "h": "Geldpolitik und Fed-Erwartungen",
+     "p": [
+      "Die Federal Reserve wird voraussichtlich mit Zinserhöhungen voranschreiten, obwohl Warnungen aus der Wall Street laut werden und die Zentralbank seit mehreren Jahren darum kämpft, die Inflation auf ihr 2-Prozent-Ziel zurückzubringen (MarketWatch).",
+      "Während die Fed vor einer erwarteten Zinserhöhung steht, sorgt der Druck von US-Präsident Trump für anhaltende Diskussionen, der stattdessen Zinssenkungen und eine Lockerung fordert."
+     ]
+    },
+    {
+     "h": "Regulierung und geopolitische Spannungen",
+     "p": [
+      "Das US-Justizministerium hat einen chinesischen Manager, der für Megaspeed tätig war, wegen der Umleitung von Nvidia-Chips angeklagt, zusammen mit zwei weiteren Personen (MarketWatch). Dies geschieht vor dem Hintergrund einer intensiven Fixierung von Silicon Valley, Wall Street und Washington auf die Einhaltung von US-Exportkontrollregeln.",
+      "Zudem gerät Nvidia-Chef Jensen Huang nach einer Kongressanhörung, bei der er zu seiner Beziehung zu der ehemaligen Megaspeed-Führungskraft Alice Huang befragt wurde, weiter unter Druck, wobei auch Spenden für einen geplanten Ballsaal im Weißen Haus und Differenzen mit dem Nvidia-Chefjurist thematisiert wurden (CNBC, Tagesschau)."
+     ]
+    },
+    {
+     "h": "Wirtschaftsrisiken und politische Lage in Washington",
+     "p": [
+      "Die Chancen für einen Regierungs-Shutdown ab diesem Wochenende steigen in Washington, was bei einem Eintritt zu Reise- und Parkschließungen sowie Verzögerungen bei staatlichen Leistungen führen könnte (MarketWatch).",
+      "In Deutschland zeigt der Bericht der Tagesschau, dass die Chemie- und Pharmaindustrie im vierten schwierigen Jahr in Folge steckt, die Produktion gesunken ist und die Insolvenzen in Deutschland einen deutlichen Anstieg verzeichnen."
+     ]
+    },
+    {
+     "h": "Sektor- und Aktienentwicklungen",
+     "p": [
+      "Im S&P 500 führten Charter und Comcast die Gewinnerliste an, begünstigt durch einen Stolperstein bei AT&T im Breitbandbereich (MarketWatch). Im großen US-Korb stachen Meta (+3.98 %) und Microsoft (+1.90 %) hervor, während Tesla (-10.36 %), Nvidia (-5.72 %) und AMD (-4.98 %) nachgaben.",
+      "Im DAX schloss der Index bei 25799.36 Punkten (-0.45 %), belastet durch schwache Konjunkturdaten und den anstehenden US-Zinsentscheid. Munich Re zeigte sich mit +1.96 % fester, während Infineon um 3.48 % nachgab."
+     ]
+    }
+   ],
+   "scenarios": [
+    {
+     "t": "Fortsetzung des Abwärtsdrucks",
+     "x": "Die Aktienmärkte leiden unter dem Gewicht großer Technologiewerte und anhaltenden Zinsängsten."
+    },
+    {
+     "t": "Zinsangst und Geldpolitik",
+     "x": "Die von der Federal Reserve erwarteten Zinserhöhungen und Diskussionen über das Tempo für 2027 belasten das Marktgeschehen."
+    },
+    {
+     "t": "Politischer und regulatorischer Druck",
+     "x": "Untersuchungen, Exportkontrollfragen (wie im Fall Nvidia und Megaspeed) sowie Risiken eines Regierungs-Shutdowns belasten die Märkte."
     }
    ]
   }
