@@ -1,97 +1,98 @@
 {
- "date": "Montag, 23. November 2026",
- "updated": "24. November 2026",
+ "date": "Dienstag, 8. Dezember 2026",
+ "updated": "8. Dezember 2026",
  "indices": [
   {
    "n": "S&P 500",
-   "v": "7.237,17",
-   "p": 4.7
+   "v": "7246,56",
+   "p": 0.33
   },
   {
    "n": "Nasdaq Composite",
-   "v": "24.089,56",
-   "p": 6.5
+   "v": "23988,28",
+   "p": 0.68
   },
   {
    "n": "Dow Jones",
-   "v": "49.595,31",
-   "p": 3
+   "v": "50583,02",
+   "p": 0.32
   },
   {
    "n": "Nasdaq 100",
-   "v": "26.746,10",
-   "p": 6.9
+   "v": "26651,78",
+   "p": 0.75
   }
  ],
  "drawdown": {
   "name": "Nasdaq 100",
   "record": 31224.47,
-  "close": 26746.1,
-  "recordDate": "6. Oktober"
+  "close": 26651.78,
+  "recordDate": "nicht belegt"
  },
- "summary": "Der S&P 500 sprang am Montag um 4,7 % und holte gut die Hälfte der Verluste der Vorwoche auf. Auslöser war die Rückkehr von Jensen Huang als Nvidia-Chef. Die Nervosität bleibt hoch: Am Dienstag deuten die Terminkontrakte schon wieder nach unten.",
+ "summary": "Die US-Indizes zeigten am Dienstag einen tentativen Rebound, während die Anleger auf den anstehenden Zinsentscheid der Fed blickten. Der S&P 500 stieg um 0,33 %, der Nasdaq Composite um 0,68 %, der Dow Jones um 0,32 % und der Nasdaq 100 um 0,75 %. Der VIX sank um 5,76 % auf 21,92.",
  "movers": [
   {
-   "s": "NASDAQ:NBIS",
-   "n": "Nebius (Mo.)",
-   "p": 20.3,
-   "why": "KI-Rechenzentrumswerte zogen mit Nvidia mit."
+   "s": "NASDAQ:PLTR",
+   "n": "Palantir",
+   "p": 3.36,
+   "why": "Kursgewinn im US-Handel laut Korb."
   },
   {
-   "s": "",
-   "n": "Speicher-ETF DRAM (Mo.)",
-   "p": 19,
-   "why": "Roundhill Memory ETF, bester Tag seit Auflegung im April 2026."
+   "s": "NASDAQ:MSFT",
+   "n": "Microsoft",
+   "p": 3.19,
+   "why": "Kursgewinn im US-Handel laut Korb."
   },
   {
-   "s": "NASDAQ:ZS",
-   "n": "Zscaler (Mo.)",
-   "p": 17.7,
-   "why": "CrowdStrike will Zscaler für rund 43,9 Mrd. $ in Aktien übernehmen (1,135 CrowdStrike-Aktien je Zscaler-Aktie)."
+   "s": "NASDAQ:META",
+   "n": "Meta Platforms",
+   "p": 2.36,
+   "why": "Kursgewinn im US-Handel laut Korb."
   },
   {
-   "s": "NASDAQ:NVDA",
-   "n": "Nvidia (Mo.)",
-   "p": 31,
-   "why": "Huang wieder Chef, drittbester Tag der Firmengeschichte laut CNN. Quellen nennen 31 bis 34 %."
+   "s": "NASDAQ:UBER",
+   "n": "Uber",
+   "p": -2.98,
+   "why": "Kursrückgang im US-Handel laut Korb."
   },
   {
-   "s": "",
-   "n": "Anthropic (Fr.)",
-   "p": -9,
-   "why": "Fiel nach dem Börsengang zeitweise um bis zu 14 % (Investrade). Hinweis: Anthropic stellt Claude her, also auch mich. Ich bin hier nicht neutral, prüfe die Quellen selbst."
+   "s": "NASDAQ:TSLA",
+   "n": "Tesla",
+   "p": -2.52,
+   "why": "Kursrückgang im US-Handel laut Korb."
   },
   {
-   "s": "",
-   "n": "Chipindex SOX (Fr.)",
-   "p": -11,
-   "why": "Breiter Rückzug aus Risiko, nachdem der Nvidia-Konzern in den Fokus von Ermittlern geriet."
+   "s": "NASDAQ:AMD",
+   "n": "AMD",
+   "p": -1.93,
+   "why": "Kursrückgang im US-Handel laut Korb."
   },
   {
-   "s": "NASDAQ:NVDA",
-   "n": "Nvidia (Fr.)",
-   "p": -14,
-   "why": "Reuters meldete, die US-Börsenaufsicht SEC prüfe die Bilanzierung."
+   "s": "NYSE:JPM",
+   "n": "JPMorgan Chase",
+   "p": -1.63,
+   "why": "Kursrückgang im US-Handel laut Korb."
   },
   {
-   "s": "NASDAQ:NVDA",
-   "n": "Nvidia (Woche bis Fr.)",
-   "p": -23,
-   "why": "Wochenverlust nach Rücktritt des Chefs und neuen Untersuchungen."
-  }
+   "s": "XETR:MBG",
+   "n": "Mercedes-Benz",
+   "p": -1.52,
+   "why": "Kursrückgang im DAX-Korb."
+  },
+  "nicht belegt"
  ],
  "scenarios": [
   {
-   "t": "Erholung hält",
-   "x": "Die Lage um Nvidia beruhigt sich, die Fed erhöht wie erwartet um 0,25 Punkte. Dann könnte der Markt weitere Verluste der Vorwoche aufholen."
+   "t": "Fortsetzung des Rebounds",
+   "x": "Die Aktienmärkte stabilisieren sich nach den jüngsten Verwerfungen weiter, getragen von Technologiewerten wie Microsoft und Meta."
   },
   {
-   "t": "Seitwärts mit Rücksetzern",
-   "x": "Die Terminkontrakte am Dienstag zeigen schon einen Teil der Rallye als Rückgabe. Der Markt pendelt nervös, bis Klarheit zu Untersuchungen und Zinsen da ist."
+   "t": "Zinsangst belastet",
+   "x": "Die erwarteten Zinserhöhungen der Federal Reserve und Warnungen aus Wall Street führen zu anhaltender Volatilität und Wacklern bei großen Technologiewerten."
   },
   {
-   "t": "Neuer Abverkauf",
-   "x": "Neue Meldungen zu den Ermittlungen oder eine Anhebung um 0,5 Punkte treffen auf hohe Bewertungen. Dann wären weitere deutliche Verluste bei KI- und Chipwerten möglich."
+   "t": "Politischer und regulatorischer Druck",
+   "x": "Untersuchungen, Exportkontrollfragen (wie im Fall Nvidia und Megaspeed) sowie Risiken eines Regierungs-Shutdowns belasten das Marktgeschehen."
   }
  ],
  "ticker": [
@@ -106,82 +107,83 @@
  ],
  "longterm": [
   {
-   "t": "KI-Infrastruktur und Strom",
-   "x": "Rechenzentren brauchen Chips und Energie. Caterpillar meldete laut Simply Wall St 72 % mehr Verkäufe an Nutzer von Stromerzeugung für Rechenzentren, Aufträge für große Motoren und Turbinen reichen bis 2029 und 2030.",
+   "t": "Technologie und Software",
+   "x": "Große Technologie- und Softwareunternehmen bleiben trotz kurzfristiger Schwankungen im Fokus, wie Kursgewinne bei Microsoft und Adobe zeigen.",
    "tk": [
-    "NYSE:CAT",
-    "NASDAQ:NVDA"
+    "NASDAQ:MSFT",
+    "NASDAQ:ADBE"
    ],
-   "r": "Hohes Risiko durch die aktuelle Skepsis gegenüber KI-Ausgaben."
+   "r": "Hohe Bewertungen und regulatorische Risiken."
   },
   {
-   "t": "Speicherchips",
-   "x": "Laut WallStreetZen raten 16 von 24 Analysten bei Micron zu Strong Buy, das durchschnittliche Kursziel liegt rund 80 % über dem Kurs.",
+   "t": "Künstliche Intelligenz und Chips",
+   "x": "Der weltweite KI-Boom treibt die Nachfrage nach Mikrochips und Infrastruktur, auch wenn Engpässe und politische Untersuchungen die Branche belasten.",
    "tk": [
-    "NASDAQ:MU"
+    "NASDAQ:NVDA",
+    "NASDAQ:AMD"
    ],
-   "r": "Speicherchips sind stark zyklisch, Kursziele von Analysten liegen oft daneben."
+   "r": "Exportbeschränkungen und geopolitische Spannungen."
   },
   {
-   "t": "Biotech und Gesundheit",
-   "x": "Biotech lag bis Mai 2026 rund 11 % im Plus und schlug den S&P 500 (Insider Monkey). Diese Werte gelten als weniger vom KI-Thema abhängig.",
+   "t": "Gesundheit und Pharma",
+   "x": "Defensive Bereiche wie Gesundheit bieten eine relative Stabilität in unruhigen Marktphasen.",
    "tk": [
-    "NASDAQ:AXSM",
-    "NASDAQ:EXEL"
+    "NYSE:UNH",
+    "NYSE:JNJ"
    ],
-   "r": "Zulassungen, Studien und Patentstreit können einen Kurs über Nacht halbieren."
+   "r": "Regulatorische Eingriffe und Patentabläufe."
   },
   {
-   "t": "Verteidigung und Raumfahrt",
-   "x": "Analysten sehen Karman gut aufgestellt im Verteidigungs- und Weltraummarkt. Bei SpaceX hob ein Analyst laut CNBC wegen starkem KI-Umsatzwachstum die Schätzungen an.",
+   "t": "Finanzen und Versicherungen",
+   "x": "Banken und Versicherer reagieren sensibel auf Zinsentscheidungen der Notenbanken.",
    "tk": [
-    "NYSE:KRMN"
+    "NYSE:JPM",
+    "XETR:ALV"
    ],
-   "r": "Kleine Firmen mit Integrationskosten, politisch abhängig."
+   "r": "Zinsänderungsrisiken und Konjunkturabkühlung."
   }
  ],
  "risks": [
-  "Untersuchungen gegen Nvidia (SEC, Justizministerium) und Unsicherheit um die Führung.",
-  "Fed-Zinserhöhung am 9. Dezember, möglicherweise um 0,5 Punkte.",
-  "Zweifel an den KI-Ausgaben und hohe Bewertungen.",
-  "Extreme Schwankungen: Tagesbewegungen von 4 bis 6 % in beide Richtungen.",
-  "Dünner Handel rund um Thanksgiving kann Kurse verzerren."
+  "Looming interest rate increases by the Federal Reserve and debate over the 2027 pace.",
+  "Risiken eines US-Regierungs-Shutdowns ab diesem Wochenende.",
+  "Untersuchungen und Exportkontroll-Vorwürfe im Zusammenhang mit Nvidia und Megaspeed.",
+  "Schwierige Marktbedingungen in der europäischen Industrie und steigende Insolvenzen in Deutschland."
  ],
  "radar": [
   {
-   "s": "NYSE:KRMN",
-   "n": "Karman Holdings",
-   "th": "Verteidigung und Raumfahrt, Übernahme abgeschlossen, Rekordumsatz.",
-   "src": "Insider Monkey, Mai 2026",
-   "r": "KeyBanc senkte das Ziel wegen Integrationskosten."
+   "s": "NASDAQ:PLTR",
+   "n": "Palantir",
+   "th": "Starke Kursentwicklung im S&P-500-Korb (+3,36 %).",
+   "src": "Marktdaten, 8. Dez. 2026",
+   "r": "Hohe Bewertung und Marktschwankungen."
   },
   {
-   "s": "NASDAQ:AXSM",
-   "n": "Axsome Therapeutics",
-   "th": "Auvelity-Umsatz im 2. Quartal +51 % auf 180,3 Mio. $, Gesamtumsatz +46 %.",
-   "src": "Motley Fool, 16. Okt. 2026",
-   "r": "Patentprozess startet im November."
+   "s": "NASDAQ:MSFT",
+   "n": "Microsoft",
+   "th": "Führende Rolle im Technologiesektor mit einem Plus von 3,19 %.",
+   "src": "Marktdaten, 8. Dez. 2026",
+   "r": "Technologie- und Sektor-Volatilität."
   },
   {
-   "s": "NASDAQ:EXEL",
-   "n": "Exelixis",
-   "th": "Wenig beachtet, laut Autor trotzdem aussichtsreich für Langfristanleger.",
-   "src": "Motley Fool, 16. Okt. 2026",
-   "r": "Biotech: Studien- und Patentrisiko."
+   "s": "NASDAQ:META",
+   "n": "Meta Platforms",
+   "th": "Solider Kursgewinn von 2,36 %.",
+   "src": "Marktdaten, 8. Dez. 2026",
+   "r": "Regulatorischer Druck auf Social-Media-Konzerne."
   },
   {
-   "s": "NASDAQ:CRSP",
-   "n": "CRISPR Therapeutics",
-   "th": "Casgevy stärkt den Ausblick, 14 von 26 Analysten bullish, Konsens-Aufwärtspotenzial ca. 52 %.",
-   "src": "Insider Monkey, Mai 2026",
-   "r": "Stark schwankend, Gewinne noch nicht gesichert."
+   "s": "XETR:IFX",
+   "n": "Infineon",
+   "th": "Leichter Kursgewinn im DAX (+0,82 %) trotz branchenweiter Chip-Engpässe.",
+   "src": "Marktdaten, 8. Dez. 2026",
+   "r": "Engpässe bei Mikrochips und zyklische Risiken."
   },
   {
-   "s": "NASDAQ:CBRS",
-   "n": "Cerebras Systems",
-   "th": "KI-Chips. Morgan Stanley: Overweight, Ziel 250 $, Weg zu etwa 6 Mrd. $ Umsatz 2028.",
-   "src": "Insider Monkey, 2026",
-   "r": "Junges Unternehmen, hohe Bewertung, KI-Sorgen."
+   "s": "XETR:DBK",
+   "n": "Deutsche Bank",
+   "th": "Leichtes Plus von 0,13 % im DAX.",
+   "src": "Marktdaten, 8. Dez. 2026",
+   "r": "Bankensektor- und Zinsrisiken."
   }
  ],
  "media": {
@@ -218,97 +220,538 @@
    ]
   ]
  },
- "tl": "Nach der schlimmsten Woche seit Langem kam die größte Erholung seit April 2025, getragen von Nvidia.",
+ "tl": "Die US-Börsen zeigten einen tentativen Rebound, während die Wall Street mit der bevorstehenden Zinsentscheidung der Fed und regulatorischen Themen ringt.",
  "today": [
   {
-   "h": "Größte Erholung seit April 2025",
-   "x": "S&P 500 +4,7 % auf 7.237 Punkte, Nasdaq +6,5 %, Dow +3,0 %. Damit ist gut die Hälfte der Verluste der Vorwoche aufgeholt, als alle drei Indizes um 8 % oder mehr fielen."
+   "h": "Tentativer Rebound an der Wall Street",
+   "x": "Die US-Indizes erholten sich leicht: S&P 500 +0,33 % auf 7.246,56 Punkte, Nasdaq Composite +0,68 %, Dow Jones +0,32 % und Nasdaq 100 +0,75 %, nachdem sie zuvor unter dem Gewicht großer Technologiewerte gewobbelt hatten."
   },
   {
-   "h": "Nvidia holt den Chef zurück",
-   "x": "Der Verwaltungsrat setzte Jensen Huang am Montag wieder als Vorstandschef ein. Die Aktie stieg um etwa 31 % (je nach Quelle bis 34 %). Mehrere Untersuchungen laufen weiter."
+   "h": "Fed-Zinserhöhung im Fokus",
+   "x": "Die Federal Reserve bereitet sich auf eine erwartete Zinserhöhung vor, während die Debatte über das Tempo für 2027 zunimmt und US-Präsident Trump Zinssenkungen fordert."
   },
   {
-   "h": "Fed: Zinserhöhung im Dezember, vielleicht größer",
-   "x": "Laut Protokoll neigen einige Mitglieder im Dezember zu einer Anhebung um 0,5 Punkte statt 0,25. Entscheid am 9. Dezember."
+   "h": "Justiz und Exportkontrollen im Fokus",
+   "x": "Das US-Justizministerium hat einen chinesischen Manager im Auftrag von Megaspeed wegen der Umleitung von Nvidia-Chips angeklagt, was die Aufmerksamkeit auf Exportkontrollregeln lenkt."
   },
   {
-   "h": "Heute im Blick",
-   "x": "Die Terminkontrakte geben am Morgen nach: Nasdaq-100 etwa -2 %, S&P 500 etwa -1 %. Am Donnerstag ist Thanksgiving, die US-Börsen sind geschlossen."
+   "h": "Risiko eines Regierungs-Shutdowns",
+   "x": "Die Risiken für einen Regierungs-Shutdown in Washington steigen zum Ende der Woche, was zu möglichen Reise- und Behördenunterbrechungen führen könnte."
   }
  ],
  "report": [
   {
-   "h": "Die Lage in einem Satz",
+   "h": "Die Marktlage am Dienstag",
    "p": [
-    "Auf die schlimmste Woche seit Langem folgte am Montag die größte Erholung seit April 2025, doch nichts von dem, was die Kurse bewegt hat, ist gelöst."
+    "Die US-Märkte verzeichneten am Dienstag einen tentativen Rebound, nachdem sie zuvor unter dem Gewicht großer Technologieunternehmen nach einem zweitägigen Ausverkauf gewobbelt hatten (WSJ, MarketWatch). Der S&P 500 schloss bei 7.246,56 Punkten (+0,33 %), der Nasdaq Composite bei 23.988,28 Punkten (+0,68 %), der Dow Jones bei 50.583,02 Punkten (+0,32 %) und der Nasdaq 100 bei 26.651,78 Punkten (+0,75 %).",
+    "Der VIX sank um 5,76 % auf 21,92. Unter den Sektoren verzeichnete Kommunikation (XLC) mit +1,79 % und Technologie (XLK) mit +1,22 % die stärksten Zuwächse, während Rohstoffe (XLB) mit -1,22 % und Versorger (XLU) mit -1,00 % nachgaben."
    ]
   },
   {
-   "h": "Die Vorwoche: Korrektur auf breiter Front",
+   "h": "Geldpolitik und Fed-Erwartungen",
    "p": [
-    "Alle drei großen US-Indizes verloren in der Woche bis Freitag jeweils 8 % oder mehr (CNN). Der S&P 500 und der Dow schlossen am Freitag in der Korrektur, also mehr als 10 % unter ihrem Hoch, der Nasdaq machte seinen Gewinn für 2026 komplett zunichte. Der S&P 500 hatte sieben Verlusttage in Folge.",
-    "Am Freitag fiel der Dow um 949,73 Punkte (-1,93 %) auf 48.147,33, der Nasdaq Composite um 5,28 % auf 22.617,73. Nvidia verlor allein am Freitag etwa 14 % und in der Woche rund 23 %, nachdem Reuters gemeldet hatte, dass die Börsenaufsicht SEC die Bilanzierung prüft. Der Chipindex SOX fiel um etwa 11 %."
+    "Die Federal Reserve wird voraussichtlich mit Zinserhöhungen voranschreiten, obwohl Warnungen aus der Wall Street laut werden und die Zentralbank seit mehreren Jahren darum kämpft, die Inflation auf ihr 2-Prozent-Ziel zurückzubringen (MarketWatch).",
+    "Während die Fed vor einer erwarteten Zinserhöhung steht, sorgt der Druck von US-Präsident Trump für anhaltende Diskussionen, der stattdessen Zinssenkungen und eine Lockerung fordert."
    ]
   },
   {
-   "h": "Montag: die Erholung",
+   "h": "Regulierung und geopolitische Spannungen",
    "p": [
-    "Der S&P 500 stieg um 4,73 % auf 7.237,17 Punkte, der Nasdaq Composite um 6,51 % auf 24.089,56, der Nasdaq 100 um 6,86 % auf 26.746,10 und der Dow um 3,01 % auf 49.595,31. Der Russell 2000 gewann 3,4 %. Für S&P 500 und Nasdaq war es der beste Tag seit dem 9. April 2025.",
-    "Technologie führte, nur Energie und Basiskonsum schlossen im Minus. Rund um Nvidia sprangen Chip-, Speicher- und Rechenzentrumswerte (Nebius +20 %, Speicher-ETF +19 %). Zugleich übernimmt CrowdStrike den Softwareanbieter Zscaler für etwa 43,9 Mrd. Dollar in Aktien.",
-    "Auch nach dem Sprung liegen S&P 500 und Nasdaq 7,4 % und 12,7 % unter ihrem Hoch vom 6. Oktober. Seit Jahresbeginn steht der S&P 500 bei plus 5,7 %."
+    "Das US-Justizministerium hat einen chinesischen Manager, der für Megaspeed tätig war, wegen der Umleitung von Nvidia-Chips angeklagt, zusammen mit zwei weiteren Personen (MarketWatch). Dies geschieht vor dem Hintergrund einer intensiven Fixierung von Silicon Valley, Wall Street und Washington auf die Einhaltung von US-Exportkontrollregeln.",
+    "Zudem gerät Nvidia-Chef Jensen Huang nach einer Kongressanhörung, bei der er zu seiner Beziehung zu der ehemaligen Megaspeed-Führungskraft Alice Huang befragt wurde, weiter unter Druck, wobei auch Spenden für einen geplanten Ballsaal im Weißen Haus und Differenzen mit dem Nvidia-Chefjuristen thematisiert wurden (CNBC, Tagesschau)."
    ]
   },
   {
-   "h": "Hintergrund Nvidia",
+   "h": "Wirtschaftsrisiken und politische Lage in Washington",
    "p": [
-    "Jensen Huang war Anfang November nach Medienberichten, die auch Fragen der nationalen Sicherheit im Zusammenhang mit China aufwarfen, als Nvidia-Chef zurückgetreten. Der Verwaltungsrat lehnte eine Rückkehr zunächst ab. Nach Druck von Präsident Trump und von Investoren setzte er ihn am 23. November als Präsident, Vorstandschef und Verwaltungsrat wieder ein.",
-    "Die Rückkehr löst die Probleme nicht: Laut Berichten laufen weiter Untersuchungen der SEC und des Justizministeriums, unter anderem zur Bilanzierung und zu mutmaßlichen Chip-Lieferungen nach China. Am Dienstag gab die Aktie im vorbörslichen Handel schon wieder um etwa 3 % nach."
+    "Die Chancen für einen Regierungs-Shutdown ab diesem Wochenende steigen in Washington, was bei einem Eintritt zu Reise- und Parkschließungen sowie Verzögerungen bei staatlichen Leistungen führen könnte (MarketWatch).",
+    "In Deutschland zeigt der Bericht der Tagesschau, dass die Chemie- und Pharmaindustrie im vierten schwierigen Jahr in Folge steckt, die Produktion gesunken ist und die Insolvenzen in Deutschland einen deutlichen Anstieg verzeichnen."
    ]
   },
   {
-   "h": "Zinsen und Fed",
+   "h": "Sektor- und Aktienentwicklungen",
    "p": [
-    "Die Fed hat die Zinsen im Oktober unverändert gelassen. Das Protokoll vom 18. November zeigt, dass einige Mitglieder im Dezember zu einer größeren Anhebung um 0,5 Prozentpunkte neigen. Vor dem Protokoll haben die Märkte zu etwa 98 % eine Anhebung um 0,25 Punkte erwartet und nur zu 2 % um 0,5 Punkte, danach stiegen die Erwartungen für die größere Anhebung (LSEG, Morningstar).",
-    "Die Rendite der zehnjährigen US-Anleihe fiel am Freitag um 12 Basispunkte auf 4,93 %. Der nächste Entscheid ist am 9. Dezember."
-   ]
-  },
-  {
-   "h": "Öl und Wirtschaft",
-   "p": [
-    "Der Ölpreis liegt nahe einem Dreimonatstief: Brent bei rund 89 Dollar, WTI bei etwa 80 Dollar, weil ein Überangebot im Blick bleibt (CNBC). Der Einkaufsmanagerindex von S&P Global zeigte für November weiter Wachstum, aber das langsamste seit mehreren Monaten."
-   ]
-  },
-  {
-   "h": "Meine Einordnung",
-   "p": [
-    "Gesichert sind die Kurse und Meldungen. Meine Lesart: Eine einzelne Personalmeldung hat den Markt um fast 5 % bewegt. Das zeigt, wie nervös er ist, und es spricht eher gegen eine stabile Wende. Die Terminkontrakte am Dienstag und die dünnen Umsätze in der Thanksgiving-Woche stützen diese Vorsicht.",
-    "Ungelöst bleiben Untersuchungen gegen Nvidia, die erwartete Zinserhöhung, die Zweifel an den KI-Ausgaben und die Bewertungen. Tagesausschläge von 4 bis 6 % in beide Richtungen sind kein Normalzustand. Wer langfristig investiert, achtet auf Streuung statt auf einzelne Tage. Das ist keine Anlageberatung, und ich bin kein Finanzberater."
+    "Im S&P 500 führten Charter und Comcast die Gewinnerliste an, begünstigt durch einen Stolperstein bei AT&T im Breitbandbereich (MarketWatch). Im großen US-Korb stachen Palantir (+3,36 %), Microsoft (+3,19 %) und Meta (+2,36 %) hervor, während Uber (-2,98 %) und Tesla (-2,52 %) nachgaben.",
+    "Im DAX schloss der Index bei 25.758,99 Punkten (-0,16 %), belastet durch schwache Konjunkturdaten und den anstehenden US-Zinsentscheid. SAP zeigte sich mit +0,91 % fester, während Mercedes-Benz um 1,52 % nachgab."
    ]
   }
  ],
  "calendar": [
   {
-   "d": "Di, 24. Nov.",
-   "t": "Handel nach dem Rekord-Rebound, Terminkontrakte im Minus"
+   "d": "Di, 8. Dez. 2026",
+   "t": "Märkte im tentativen Rebound, Zinsdebatte und Berichte über Exportkontrollen"
   },
   {
-   "d": "Do, 26. Nov.",
-   "t": "Thanksgiving: US-Börsen geschlossen"
-  },
-  {
-   "d": "Fr, 27. Nov.",
-   "t": "US-Börsen nur bis 13 Uhr Ortszeit"
-  },
-  {
-   "d": "Fr, 4. Dez.",
-   "t": "US-Arbeitsmarktbericht für November"
-  },
-  {
-   "d": "Mi, 9. Dez.",
-   "t": "Fed-Zinsentscheid (0,25 oder 0,5 Punkte im Gespräch)"
+   "d": "Wochenende",
+   "t": "Risiko eines beginnenden US-Regierungs-Shutdowns"
   }
  ],
+ "videos": [
+  {
+   "n": "CNBC",
+   "ch": "UCrp_UI8XtuYfpiqluWLD7Lw"
+  },
+  {
+   "n": "Bloomberg",
+   "ch": "UCIALMKvObZNtJ6AmdCLP7Lg"
+  },
+  {
+   "n": "Yahoo Finance",
+   "ch": "UCEAZeUIeJs0IjQiqTCdVSIg"
+  }
+ ],
+ "sectors": [
+  {
+   "n": "Technologie XLK",
+   "p": 1.22
+  },
+  {
+   "n": "Finanzen XLF",
+   "p": -0.19
+  },
+  {
+   "n": "Gesundheit XLV",
+   "p": 0.08
+  },
+  {
+   "n": "Energie XLE",
+   "p": 0.22
+  },
+  {
+   "n": "Zyklischer Konsum XLY",
+   "p": -0.44
+  },
+  {
+   "n": "Basiskonsum XLP",
+   "p": -0.45
+  },
+  {
+   "n": "Industrie XLI",
+   "p": -0.47
+  },
+  {
+   "n": "Versorger XLU",
+   "p": -1.0
+  },
+  {
+   "n": "Immobilien XLRE",
+   "p": -0.46
+  },
+  {
+   "n": "Rohstoffe XLB",
+   "p": -1.22
+  },
+  {
+   "n": "Kommunikation XLC",
+   "p": 1.79
+  }
+ ],
+ "sectorsNote": "1-Tages-Veränderung der S&P-500-Sektor-ETFs zum Stand 8. Dezember 2026 aus den bereitgestellten Daten.",
+ "de": {
+  "updated": "8. Dezember 2026",
+  "summary": "Der DAX driftete am 8. Dezember 2026 erneut ins Minus und schloss bei 25.758,99 Punkten (-0,16 %). Schwache Konjunkturdaten und der in den USA anstehende Zinsentscheid hielten Anleger zurück. Die deutsche Chemieindustrie und der Maschinenbau verzeichnen ein schwieriges Jahr, und die Zahl der Insolvenzen steigt deutlich.",
+  "winners": [
+   {
+    "n": "SAP",
+    "p": 0.91,
+    "why": "Kursgewinn im DAX-Korb am 8. Dezember 2026.",
+    "s": "XETR:SAP"
+   },
+   {
+    "n": "Infineon",
+    "p": 0.82,
+    "why": "Kursgewinn im DAX-Korb am 8. Dezember 2026.",
+    "s": "XETR:IFX"
+   },
+   {
+    "n": "BASF",
+    "p": 0.31,
+    "why": "Kursgewinn im DAX-Korb am 8. Dezember 2026.",
+    "s": "XETR:BAS"
+   },
+   {
+    "n": "Munich Re",
+    "p": 0.24,
+    "why": "Kursgewinn im DAX-Korb am 8. Dezember 2026.",
+    "s": "XETR:MUV2"
+   },
+   {
+    "n": "Dt. Bank",
+    "p": 0.13,
+    "why": "Kursgewinn im DAX-Korb am 8. Dezember 2026.",
+    "s": "XETR:DBK"
+   }
+  ],
+  "losers": [
+   {
+    "n": "Mercedes",
+    "p": -1.52,
+    "why": "Kursrückgang im DAX-Korb am 8. Dezember 2026.",
+    "s": "XETR:MBG"
+   },
+   {
+    "n": "BMW",
+    "p": -1.39,
+    "why": "Kursrückgang im DAX-Korb am 8. Dezember 2026.",
+    "s": "XETR:BMW"
+   },
+   {
+    "n": "Dt. Telekom",
+    "p": -1.06,
+    "why": "Kursrückgang im DAX-Korb am 8. Dezember 2026.",
+    "s": "XETR:DTE"
+   },
+   {
+    "n": "Adidas",
+    "p": -0.99,
+    "why": "Kursrückgang im DAX-Korb am 8. Dezember 2026.",
+    "s": "XETR:ADS"
+   },
+   {
+    "n": "Rheinmetall",
+    "p": -0.91,
+    "why": "Kursrückgang im DAX-Korb am 8. Dezember 2026.",
+    "s": "XETR:RHM"
+   }
+  ]
+ },
+ "news": {
+  "updated": "8. Dezember 2026",
+  "note": "Zusammengestellt aus den Berichten von CNBC, MarketWatch und Tagesschau.",
+  "items": [
+   {
+    "h": "DOJ charges Chinese executive working on Megaspeed’s behalf of diverting Nvidia chips",
+    "reg": "USA / China",
+    "dir": "Regulierung",
+    "what": "Das US-Justizministerium hat einen chinesischen Manager wegen der Umleitung von Nvidia-Chips angeklagt.",
+    "up": "Sicherheitsbehörden",
+    "down": "Betroffene Technologie- und Chipwerte",
+    "tk": [
+     "NASDAQ:NVDA"
+    ]
+   },
+   {
+    "h": "Risks for a government shutdown rise in Washington",
+    "reg": "USA",
+    "dir": "Politik",
+    "what": "Die Wahrscheinlichkeit eines Regierungs-Shutdowns am Wochenende steigt, was zu Reisedrahtseilakten und Behördenschließungen führen kann.",
+    "up": "nicht belegt",
+    "down": "Reise- und Tourismuswerte",
+    "tk": [
+     "AMEX:SPY"
+    ]
+   },
+   {
+    "h": "Deutlicher Anstieg bei Insolvenzen in Deutschland",
+    "reg": "Deutschland",
+    "dir": "Wirtschaft",
+    "what": "Die Zahl der Unternehmensinsolvenzen in Deutschland steigt rapide und betrifft fast alle Branchen.",
+    "up": "nicht belegt",
+    "down": "Deutsche Industrie und heimische Unternehmen",
+    "tk": [
+     "XETR:DAX"
+    ]
+   },
+   {
+    "h": "Chemieindustrie und Audi-Standortentscheidung",
+    "reg": "Deutschland",
+    "dir": "Industrie",
+    "what": "Die deutsche Chemieindustrie steckt im vierten schwierigen Jahr mit sinkender Produktion. Audi sichert den Standort Neckarsulm unter Kostensenkungsauflagen, während Betriebsräte Jobabbausorgen äußern.",
+    "up": "nicht belegt",
+    "down": "Chemie- und Automobilwerte",
+    "tk": [
+     "XETR:BASF",
+     "XETR:MBG"
+    ]
+   }
+  ]
+ },
+ "feed": {
+  "updated": "8. Dezember 2026",
+  "note": "Quellen: CNBC, MarketWatch, Tagesschau.",
+  "items": [
+   {
+    "t": "8. Dec 2026",
+    "src": "MarketWatch",
+    "h": "Fed likely to forge ahead with rate hikes despite Wall Street warnings",
+    "sum": "Die US-Zentralbank kämpft weiter gegen hartnäckige Inflation und steuert auf Zinserhöhungen zu.",
+    "mood": "neg",
+    "tk": [
+     "AMEX:SPY",
+     "NASDAQ:QQQ"
+    ]
+   },
+   {
+    "t": "8. Dec 2026",
+    "src": "MarketWatch",
+    "h": "Charter and Comcast lead S&P 500 gainers",
+    "sum": "Nach AT&T-Breitbandproblemen verzeichnen Charter und Comcast kräftige Kursgewinne.",
+    "mood": "pos",
+    "tk": [
+     "NASDAQ:CHTR",
+     "NASDAQ:CMCSA"
+    ]
+   },
+   {
+    "t": "8. Dec 2026",
+    "src": "MarketWatch",
+    "h": "DOJ charges Chinese executive over diverted Nvidia chips",
+    "sum": "Das Justizministerium geht gegen die Umleitung von Halbleitern an China vor.",
+    "mood": "neg",
+    "tk": [
+     "NASDAQ:NVDA"
+    ]
+   },
+   {
+    "t": "8. Dec 2026",
+    "src": "CNBC",
+    "h": "Kalshi and Wall Street build sports indexes",
+    "sum": "Finanzmärkte expandieren in Richtung Sport-Indizes und Event-Kontrakte, begleitet von regulatorischen Diskussionen.",
+    "mood": "neu",
+    "tk": [
+     "AMEX:SPY"
+    ]
+   },
+   {
+    "t": "8. Dec 2026",
+    "src": "Tagesschau",
+    "h": "Deutlicher Anstieg bei Insolvenzen in Deutschland",
+    "sum": "Die wirtschaftliche Schieflage erfasst fast alle Branchen in Deutschland.",
+    "mood": "neg",
+    "tk": [
+     "XETR:DAX"
+    ]
+   },
+   {
+    "t": "8. Dec 2026",
+    "src": "Tagesschau",
+    "h": "Rückversicherer Munich Re Ziel von Hackerangriffen",
+    "sum": "Munich Re wurde das Ziel von Cyberattacken, während auch Nestlé Vorfälle prüft.",
+    "mood": "neg",
+    "tk": [
+     "XETR:MUV2"
+    ]
+   }
+  ],
+  "ideas": [
+   {
+    "sym": "CHTR",
+    "tv": "NASDAQ:CHTR",
+    "call": "Beobachten",
+    "why": "Führt die Gewinner im S&P 500 nach Breitband-Stumbles von Mitbewerbern an.",
+    "risk": "Telekommunikations- und Wettbewerbsrisiken."
+   },
+   {
+    "sym": "MSFT",
+    "tv": "NASDAQ:MSFT",
+    "call": "Kaufidee prüfen",
+    "why": "Starkes Plus von 3,19 % im US-Handel als Teil des Technologie-Segments.",
+    "risk": "Hohe Bewertung und Tech-Volatilität."
+   },
+   {
+    "sym": "NVDA",
+    "tv": "NASDAQ:NVDA",
+    "call": "Beobachten",
+    "why": "Belastet durch Ermittlungen, Kongressfragen und Exportkontroll-Vorwürfe des DOJ.",
+    "risk": "Hohes regulatorisches und geopolitisches Risiko."
+   },
+   {
+    "sym": "MUV2",
+    "tv": "XETR:MUV2",
+    "call": "Beobachten",
+    "why": "Wurde Ziel von Hackerangriffen, zeigt sich im DAX aber robust.",
+    "risk": "Cyber-Risiken und Schadensereignisse."
+   }
+  ]
+ },
+ "experts": {
+  "note": "Aus den aktuellen Schlagzeilen und Artikeln vom 8. Dezember 2026.",
+  "updated": "8. Dezember 2026",
+  "items": []
+ },
+ "stockinfo": {
+  "NVDA": {
+   "events": [
+    {
+     "d": "8. Dez. 2026",
+     "t": "DOJ erhebt Anklage gegen chinesischen Manager wegen Umleitung von Chips; Jensen Huang unter Druck nach Kongressanhörung (MarketWatch, CNBC)"
+    }
+   ],
+   "pro": [
+    "Starke Marktposition bei KI-Prozessoren."
+   ],
+   "contra": [
+    "Laufende Ermittlungen, Kongressfragen und Exportkontrollvorwürfe belasten den Titel."
+   ]
+  }
+ },
+ "track": {
+  "updated": "8. Dezember 2026",
+  "days": 5,
+  "lessons": [],
+  "items": [
+   {
+    "id": "2026-12-02|Claude-Idee|NVDA|Beobachten",
+    "date": "2026-12-02",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "NVDA",
+    "tv": "NASDAQ:NVDA",
+    "call": "Beobachten",
+    "why": "Aus dem News-Tab vom 2.12.",
+    "entry": 156.67,
+    "spy0": 739.05,
+    "verdict": "nicht bewertet",
+    "now": 138.81,
+    "perf": -11.4,
+    "spy": -1.5,
+    "checked": "2026-12-07",
+    "post": "Abwarten war richtig. Am 2.12. belasteten Huangs Aussagen zu umgeleiteten Chips, am 4.12. fiel die Aktie um 7,8 %, weil Nvidia die Frist für den Quartalsbericht (10-Q) laut Bericht verpassen könnte, und wegen Zweifeln an OpenAI."
+   },
+   {
+    "id": "2026-12-02|Claude-Idee|DELL|Kaufidee prüfen",
+    "date": "2026-12-02",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "DELL",
+    "tv": "NYSE:DELL",
+    "call": "Kaufidee prüfen",
+    "why": "Aus dem News-Tab vom 2.12.",
+    "entry": 353.01,
+    "spy0": 739.05,
+    "verdict": "Treffer",
+    "now": 355.17,
+    "perf": 0.6,
+    "spy": -1.5,
+    "checked": "2026-12-07",
+    "post": "Knapp richtig. Die Aktie stieg bis 3.12. auf 376 und gab am 4.12. wieder ab. Der Vorsprung gegen den Markt ist klein, Zufall ist möglich."
+   },
+   {
+    "id": "2026-12-02|Claude-Idee|ALKS|Kaufidee prüfen",
+    "date": "2026-12-02",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "ALKS",
+    "tv": "NASDAQ:ALKS",
+    "call": "Kaufidee prüfen",
+    "why": "Aus dem News-Tab vom 2.12.",
+    "entry": 50.78,
+    "spy0": 739.05,
+    "verdict": "Treffer",
+    "now": 53.15,
+    "perf": 4.7,
+    "spy": -1.5,
+    "checked": "2026-12-07",
+    "post": "Richtig. Die Aktie stieg an vier Tagen in Folge. Die Ursache habe ich nicht recherchiert."
+   },
+   {
+    "id": "2026-12-02|Claude-Idee|LUMN|Beobachten",
+    "date": "2026-12-02",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "LUMN",
+    "tv": "NYSE:LUMN",
+    "call": "Beobachten",
+    "why": "Aus dem News-Tab vom 2.12.",
+    "entry": 4.12,
+    "spy0": 739.05,
+    "verdict": "nicht bewertet",
+    "now": 3.865,
+    "perf": -6.2,
+    "spy": -1.5,
+    "checked": "2026-12-07",
+    "post": "Die Insiderkäufe haben nicht geholfen. Ein Insiderkauf ist kein Kurssignal. Eine genaue Ursache habe ich nicht recherchiert."
+   },
+   {
+    "id": "2026-12-02|Claude-Idee|XLP|Beobachten",
+    "date": "2026-12-02",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "XLP",
+    "tv": "AMEX:XLP",
+    "call": "Beobachten",
+    "why": "Aus dem News-Tab vom 2.12.",
+    "entry": 90.52,
+    "spy0": 739.05,
+    "verdict": "nicht bewertet",
+    "now": 92.62,
+    "perf": 2.3,
+    "spy": -1.5,
+    "checked": "2026-12-07",
+    "post": "Richtig. Defensive Werte stiegen, während Tech und der breite Markt fielen."
+   },
+   {
+    "id": "2026-12-02|Claude-Idee|URBN|Eher meiden",
+    "date": "2026-12-02",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "URBN",
+    "tv": "NASDAQ:URBN",
+    "call": "Eher meiden",
+    "why": "Aus dem News-Tab vom 2.12.",
+    "entry": 72.06,
+    "spy0": 739.05,
+    "verdict": "Treffer",
+    "now": 70.26,
+    "perf": -2.5,
+    "spy": -1.5,
+    "checked": "2026-12-07",
+    "post": "Knapp richtig. Der Unterschied zum Markt beträgt nur etwa 1 Punkt und kann Zufall sein."
+   },
+   {
+    "id": "2026-12-08|Claude-Idee|CHTR|Beobachten",
+    "date": "2026-12-08",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "CHTR",
+    "tv": "NASDAQ:CHTR",
+    "call": "Beobachten",
+    "why": "Führt die Gewinner im S&P 500 nach Breitband-Stumbles von Mitbewerbern an.",
+    "entry": 179.87,
+    "spy0": 723.444,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-08|Claude-Idee|MSFT|Kaufidee prüfen",
+    "date": "2026-12-08",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "MSFT",
+    "tv": "NASDAQ:MSFT",
+    "call": "Kaufidee prüfen",
+    "why": "Starkes Plus von 3,19 % im US-Handel als Teil des Technologie-Segments.",
+    "entry": 473.17,
+    "spy0": 723.444,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-08|Claude-Idee|NVDA|Beobachten",
+    "date": "2026-12-08",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "NVDA",
+    "tv": "NASDAQ:NVDA",
+    "call": "Beobachten",
+    "why": "Belastet durch Ermittlungen, Kongressfragen und Exportkontroll-Vorwürfe des DOJ.",
+    "entry": 131.01,
+    "spy0": 723.444,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-08|Claude-Idee|MUV2|Beobachten",
+    "date": "2026-12-08",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "MUV2",
+    "tv": "XETR:MUV2",
+    "call": "Beobachten",
+    "why": "Wurde Ziel von Hackerangriffen, zeigt sich im DAX aber robust.",
+    "entry": 584.0,
+    "spy0": 723.444,
+    "verdict": "offen"
+   }
+  ]
+ },
  "history": [
   {
    "date": "Montag, 2. November 2026",
@@ -454,688 +897,115 @@
      "x": "Heiße Inflationszahlen oder neue Regulierungsdetails treffen auf hohe Bewertungen. Dann wären weitere deutliche Verluste bei KI- und Chipwerten möglich."
     }
    ]
-  }
- ],
- "videos": [
-  {
-   "n": "CNBC",
-   "ch": "UCrp_UI8XtuYfpiqluWLD7Lw"
   },
   {
-   "n": "Bloomberg",
-   "ch": "UCIALMKvObZNtJ6AmdCLP7Lg"
-  },
-  {
-   "n": "Yahoo Finance",
-   "ch": "UCEAZeUIeJs0IjQiqTCdVSIg"
-  }
- ],
- "sectors": [],
- "sectorsNote": "",
- "de": {
-  "updated": "30. November 2026",
-  "summary": "Der November war im DAX zweigeteilt: Zahlen und angehobene Prognosen trieben Baustoffe, Gesundheit und Konsum, während Rüstung, Chips und Software unter Druck standen. Rheinmetall war mit rund minus 27 % der klare Verlierer, nachdem der Konzern wegen eines verzögerten Bundeswehr-Projekts die Jahresprognose senkte. Die europäische Inflation fiel zuletzt unerwartet niedrig aus. Zahlen beruhen auf Berichten von wallstreet-online (29.11.), Prozentwerte gelten für rund 30 Tage.",
-  "winners": [
-   {
-    "n": "Heidelberg Materials",
-    "p": 21.61,
-    "why": "Starke Zahlen zum dritten Quartal, Kostensenkungen und stabilere Nachfrage.",
-    "s": "XETR:HEI"
-   },
-   {
-    "n": "Fresenius",
-    "p": 14.68,
-    "why": "Solides drittes Quartal, höherer Ausblick für das bereinigte Ergebnis je Aktie.",
-    "s": "XETR:FRE"
-   },
-   {
-    "n": "Bayer",
-    "p": 13.94,
-    "why": "Mehr Umsatz und operativer Gewinn, Pharma hebt die Jahresprognose.",
-    "s": "XETR:BAYN"
-   },
-   {
-    "n": "Henkel Vz.",
-    "p": 12.12,
-    "why": "Organisches Wachstum von 6,5 % im dritten Quartal, Prognose angehoben.",
-    "s": "XETR:HEN3"
-   },
-   {
-    "n": "Zalando",
-    "p": 8.46,
-    "why": "Umsatz plus 5,1 %, das Geschäftskundensegment wuchs fast 28 %.",
-    "s": "XETR:ZAL"
-   }
-  ],
-  "losers": [
-   {
-    "n": "Rheinmetall",
-    "p": -26.9,
-    "why": "Jahresprognose erneut gesenkt, weil ein großes Bundeswehr-Projekt sich verzögert. Kurs zuletzt etwa 744 Euro.",
-    "s": "XETR:RHM"
-   },
-   {
-    "n": "Infineon",
-    "p": -16.6,
-    "why": "Unruhe im Chipsektor und schwankende KI-Werte, trotz solider Zahlen. Kurs etwa 41 Euro (Quelle nennt auch minus 14,4 %).",
-    "s": "XETR:IFX"
-   },
-   {
-    "n": "SAP",
-    "p": -11.0,
-    "why": "Überraschender Abgang eines Vorstands und Sorge, dass KI Geschäftsmodelle von Softwareanbietern aushöhlt. Kurs etwa 190 Euro.",
-    "s": "XETR:SAP"
-   },
-   {
-    "n": "Brenntag",
-    "p": -10.5,
-    "why": "Operativ enttäuschende Zahlen, mehrere Analysten senkten ihr Urteil. Kurs etwa 56 Euro.",
-    "s": "XETR:BNR"
-   },
-   {
-    "n": "Mercedes-Benz",
-    "p": -7.4,
-    "why": "Schwache Lage in China und steigende Kosten, die Margenprognose wurde gesenkt. Kurs etwa 38 Euro.",
-    "s": "XETR:MBG"
-   }
-  ]
- },
- "news": {
-  "updated": "30. November 2026",
-  "note": "Zusammengestellt aus XTB, FinScans und TMGM (26. bis 30.11.). Die Quellen weichen teils bei Zahlen ab (z. B. Ölpreis 92 bis 95 USD). Wirkungen sind Einordnungen, keine Prognosen.",
-  "items": [
-   {
-    "h": "Nahost: Angriffe und Hormus",
-    "reg": "Naher Osten",
-    "dir": "Öl",
-    "what": "Huthi-Angriff auf Ras Tanura in Saudi-Arabien, Meldungen über Minen und einen brennenden Tanker in der Straße von Hormus. Ein Produktionsausfall ist bisher nicht bestätigt. Brent stand zuletzt bei etwa 92 bis 95 USD, hat im November aber rund 20 % verloren.",
-    "up": "Ölkonzerne, Rüstung, Tanker",
-    "down": "Airlines, Chemie, Autobauer",
-    "tk": [
-     "NYSE:XOM",
-     "NYSE:CVX",
-     "NYSE:DAL"
-    ]
-   },
-   {
-    "h": "USA schlagen neue Zölle vor",
-    "reg": "USA / EU / China",
-    "dir": "Handel",
-    "what": "Vorschlag für Zölle gegen 14 Handelspartner, EU von 10 auf 15 %, China 20 %. Wirksam erst nach einer Anhörung am 25. Januar, laut Bericht gedeckelt auf bestehende Abkommen. Die Zahlen in den Quellen sind nicht eindeutig.",
-    "up": "Heimische US-Hersteller",
-    "down": "Exportwerte (Autos, Maschinenbau), Händler mit Importware",
-    "tk": [
-     "XETR:MBG",
-     "XETR:BMW",
-     "NYSE:NKE"
-    ]
-   },
-   {
-    "h": "Zinsen: Fed, EZB und BoJ",
-    "reg": "Welt",
-    "dir": "Zinsen",
-    "what": "Der Markt rechnet bei der Fed am 9.12. mit weiteren Zinsschritten nach oben, bei der EZB mit einer Anhebung im Dezember, bei der BoJ mit etwa 75 bis 85 % Wahrscheinlichkeit auf 1,50 %. US-Kerninflation (PCE) zuletzt 3,3 %. Der Jobbericht am 4.12. gilt als wichtigster Termin der Woche.",
-    "up": "Banken, Versicherer",
-    "down": "Wachstums- und Tech-Aktien, Immobilien",
-    "tk": [
-     "NYSE:JPM",
-     "NASDAQ:QQQ",
-     "XETR:DBK"
-    ]
-   },
-   {
-    "h": "Nvidia: Anhörung und Rating",
-    "reg": "USA",
-    "dir": "KI",
-    "what": "Jensen Huang sagt diese Woche vor US-Ausschüssen aus, auch zu Chips, die nach China gelangt sein sollen. S&P stellte das AA-Rating auf CreditWatch, Moody's blieb bei Aa1 stabil. Die KI-Nachfrage zieht zugleich wieder an, der Nasdaq 100 steht vorbörslich bei plus 1,3 %.",
-    "up": "KI-Zulieferer, Hyperscaler",
-    "down": "Chipwerte bei schlechten Nachrichten",
-    "tk": [
-     "NASDAQ:NVDA",
-     "NASDAQ:AVGO",
-     "NASDAQ:MU"
-    ]
-   },
-   {
-    "h": "Asien: Erholung nach Abverkauf",
-    "reg": "Asien",
-    "dir": "Aktien",
-    "what": "Kospi rund plus 5 % nach Aufstockung des Stabilisierungsfonds um 8 Mrd. USD, Nikkei über 60.000 Punkten. MSCI World plus 4,8 % in der Vorwoche, die stärkste Woche seit 2023. Der Yen ist mit rund 160 je Dollar sehr schwach.",
-    "up": "Chips und Exporteure in Asien",
-    "down": "Wer auf weiter fallende Kurse gesetzt hat",
-    "tk": [
-     "NYSE:TSM",
-     "NASDAQ:ASML"
-    ]
-   },
-   {
-    "h": "Ukraine und Russland",
-    "reg": "Europa",
-    "dir": "Energie",
-    "what": "Angriff auf eine Ölraffinerie im Süden Russlands. Hohe russische Exporte drücken zugleich den Ölpreis. Neue Treffer an Energieanlagen können Preise kurzfristig bewegen.",
-    "up": "Rüstung, Energie",
-    "down": "Europäische Industrie bei hohen Energiepreisen",
-    "tk": [
-     "XETR:RHM"
-    ]
-   },
-   {
-    "h": "SpaceX und Tesla vor Fusion",
-    "reg": "USA",
-    "dir": "Unternehmen",
-    "what": "Laut WSJ steht eine Einigung bevor, die als größte Firmenfusion der Geschichte gelten würde. Noch nicht bestätigt.",
-    "up": "Beteiligte Aktien bei Bestätigung (offen)",
-    "down": "Unklar: Regulierung und Bewertung",
-    "tk": [
-     "NASDAQ:TSLA"
-    ]
-   }
-  ]
- },
- "feed": {
-  "updated": "2. Dezember 2026, morgens",
-  "note": "Quellen: Bloomberg-Marktbericht (Schlagzeile), Premarket Brief, XTB. X (Twitter) wird nicht ausgewertet. Die Ideen sind Denkanstöße aus Nachrichtenlage und Schätzungsänderungen, keine Kaufempfehlung. Die Stufen DELL, ALKS, URBN stammen aus Schätzungsrevisionen eines Newsletters, nicht von Brokern.",
-  "items": [
-   {
-    "t": "2.12. morgens",
-    "src": "Bloomberg",
-    "h": "KI-Rally gerät ins Stocken nach Huang-Anhörung",
-    "sum": "Nasdaq-100-Futures minus 1 %, S&P-500-Futures minus 0,4 %. US-Abgeordnete werfen Nvidia-Chef Jensen Huang nach seiner Anhörung hinter verschlossenen Türen \"willful blindness\" bei Sicherheitsbedenken zu den Chips vor. Öl steigt, Anleihen bleiben unter Druck.",
-    "mood": "neg",
-    "tk": [
-     "NASDAQ:NVDA",
-     "NASDAQ:QQQ"
-    ]
-   },
-   {
-    "t": "2.12.",
-    "src": "Premarket Brief",
-    "h": "Banken erwarten 2027 Zinserhöhung statt Senkung",
-    "sum": "Wegen hartnäckiger Inflation rechnen Großbanken nicht mehr mit Senkungen. Das belastet tendenziell Wachstumswerte und langlaufende Anleihen.",
-    "mood": "neg",
-    "tk": [
-     "AMEX:SPY",
-     "NASDAQ:QQQ",
-     "NASDAQ:TLT"
-    ]
-   },
-   {
-    "t": "30.11.",
-    "src": "Premarket Brief",
-    "h": "Targa will Kinetik für 13,3 Mrd. USD kaufen",
-    "sum": "Trotz Übernahmeangebot schloss Kinetik am 30.11. mit minus 5,66 %, obwohl ein Plus erwartet worden war. Zeigt, dass Anleger den Preis oder die Bedingungen skeptisch sehen.",
-    "mood": "neu",
-    "tk": [
-     "NYSE:TRGP",
-     "NYSE:KNTK"
-    ]
-   },
-   {
-    "t": "1 Woche",
-    "src": "Premarket Brief",
-    "h": "Geld fließt in defensive Branchen",
-    "sum": "Zuflüsse bei Kommunikation (+12,7 %), zyklischem Konsum (+8,3 %) und Basiskonsum (+8,2 %), Abflüsse bei Technologie, Energie und Industrie (relative Stärke gegen den S&P 500).",
-    "mood": "neu",
-    "tk": [
-     "AMEX:XLP",
-     "AMEX:XLY"
-    ]
-   },
-   {
-    "t": "Diese Woche",
-    "src": "XTB",
-    "h": "Termine: ADP heute, Jobbericht Freitag, Fed am 9.12.",
-    "sum": "ADP-Beschäftigung heute (Prognose plus 80.000), US-Arbeitsmarktbericht am 4.12. (Prognose plus 90.000), Nvidia-Quartalsbericht (10-Q) bis 4.12. Schwache Daten könnten Zinssorgen dämpfen, starke sie verstärken.",
-    "mood": "neu",
-    "tk": [
-     "NASDAQ:NVDA"
-    ]
-   },
-   {
-    "t": "2.12.",
-    "src": "Premarket Brief",
-    "h": "Insider kaufen bei Lumen",
-    "sum": "Drei Insiderkäufe über zusammen etwa 600.000 USD, auch vom CEO. Insiderkäufe sind ein Hinweis, aber kein Beweis für steigende Kurse.",
-    "mood": "pos",
-    "tk": [
-     "NYSE:LUMN"
-    ]
-   }
-  ],
-  "ideas": [
-   {
-    "sym": "NVDA",
-    "tv": "NASDAQ:NVDA",
-    "call": "Beobachten",
-    "why": "Politischer Druck, S&P-Beobachtung beim Rating und fallende Futures. Der Bericht (10-Q) bis 4.12. kann Klarheit bringen. Wer einsteigen will, kann auf die Reaktion warten.",
-    "risk": "Schwankt stark, Nachrichtenlage kann kippen."
-   },
-   {
-    "sym": "DELL",
-    "tv": "NYSE:DELL",
-    "call": "Kaufidee prüfen",
-    "why": "Gewinnschätzungen für das laufende Jahr stiegen in 30 Tagen um etwa 15 %. Steigende Schätzungen gelten oft als gutes Zeichen, solange die Zahlen halten.",
-    "risk": "KI-Hardware reagiert stark auf Marktstimmung, Schätzungen können wieder sinken."
-   },
-   {
-    "sym": "ALKS",
-    "tv": "NASDAQ:ALKS",
-    "call": "Kaufidee prüfen",
-    "why": "Gewinnschätzungen plus 25,6 % in 30 Tagen. Vor einem Kauf Pipeline, Bewertung und Zahlen prüfen.",
-    "risk": "Pharma ist zulassungs- und kursriskant, kleinere Firma."
-   },
-   {
-    "sym": "LUMN",
-    "tv": "NYSE:LUMN",
-    "call": "Beobachten",
-    "why": "Drei Insiderkäufe, auch vom CEO. Das ist ein Signal, aber das Unternehmen gilt als spekulativ.",
-    "risk": "Hohe Schulden, starke Schwankungen."
-   },
-   {
-    "sym": "XLP",
-    "tv": "AMEX:XLP",
-    "call": "Beobachten",
-    "why": "Geld fließt in defensive Branchen. Ein Basiskonsum-ETF streut breit und schwankt weniger. Passt, falls die KI-Rally weiter wackelt.",
-    "risk": "Verliert, wenn Tech schnell zurückkommt."
-   },
-   {
-    "sym": "URBN",
-    "tv": "NASDAQ:URBN",
-    "call": "Eher meiden",
-    "why": "Gewinnschätzungen sanken in 30 Tagen um etwa 5,7 %, die Schätzungsnote fiel von A+ auf B. Kein Kaufgrund, solange der Trend nach unten zeigt.",
-    "risk": "Kann bei guten Zahlen schnell drehen."
-   }
-  ]
- },
- "track": {
-  "updated": "7. Dezember 2026",
-  "days": 5,
-  "lessons": [],
-  "items": [
-   {
-    "id": "2026-12-02|Claude-Idee|NVDA|Beobachten",
-    "date": "2026-12-02",
-    "src": "Claude",
-    "who": "Claude-Idee",
-    "sym": "NVDA",
-    "tv": "NASDAQ:NVDA",
-    "call": "Beobachten",
-    "why": "Aus dem News-Tab vom 2.12.",
-    "entry": 156.67,
-    "spy0": 739.05,
-    "verdict": "nicht bewertet",
-    "now": 138.81,
-    "perf": -11.4,
-    "spy": -1.5,
-    "checked": "2026-12-07",
-    "post": "Abwarten war richtig. Am 2.12. belasteten Huangs Aussagen zu umgeleiteten Chips, am 4.12. fiel die Aktie um 7,8 %, weil Nvidia die Frist für den Quartalsbericht (10-Q) laut Bericht verpassen könnte, und wegen Zweifeln an OpenAI."
-   },
-   {
-    "id": "2026-12-02|Claude-Idee|DELL|Kaufidee prüfen",
-    "date": "2026-12-02",
-    "src": "Claude",
-    "who": "Claude-Idee",
-    "sym": "DELL",
-    "tv": "NYSE:DELL",
-    "call": "Kaufidee prüfen",
-    "why": "Aus dem News-Tab vom 2.12.",
-    "entry": 353.01,
-    "spy0": 739.05,
-    "verdict": "Treffer",
-    "now": 355.17,
-    "perf": 0.6,
-    "spy": -1.5,
-    "checked": "2026-12-07",
-    "post": "Knapp richtig. Die Aktie stieg bis 3.12. auf 376 und gab am 4.12. wieder ab. Der Vorsprung gegen den Markt ist klein, Zufall ist möglich."
-   },
-   {
-    "id": "2026-12-02|Claude-Idee|ALKS|Kaufidee prüfen",
-    "date": "2026-12-02",
-    "src": "Claude",
-    "who": "Claude-Idee",
-    "sym": "ALKS",
-    "tv": "NASDAQ:ALKS",
-    "call": "Kaufidee prüfen",
-    "why": "Aus dem News-Tab vom 2.12.",
-    "entry": 50.78,
-    "spy0": 739.05,
-    "verdict": "Treffer",
-    "now": 53.15,
-    "perf": 4.7,
-    "spy": -1.5,
-    "checked": "2026-12-07",
-    "post": "Richtig. Die Aktie stieg an vier Tagen in Folge. Die Ursache habe ich nicht recherchiert."
-   },
-   {
-    "id": "2026-12-02|Claude-Idee|LUMN|Beobachten",
-    "date": "2026-12-02",
-    "src": "Claude",
-    "who": "Claude-Idee",
-    "sym": "LUMN",
-    "tv": "NYSE:LUMN",
-    "call": "Beobachten",
-    "why": "Aus dem News-Tab vom 2.12.",
-    "entry": 4.12,
-    "spy0": 739.05,
-    "verdict": "nicht bewertet",
-    "now": 3.865,
-    "perf": -6.2,
-    "spy": -1.5,
-    "checked": "2026-12-07",
-    "post": "Die Insiderkäufe haben nicht geholfen. Ein Insiderkauf ist kein Kurssignal. Eine genaue Ursache habe ich nicht recherchiert."
-   },
-   {
-    "id": "2026-12-02|Claude-Idee|XLP|Beobachten",
-    "date": "2026-12-02",
-    "src": "Claude",
-    "who": "Claude-Idee",
-    "sym": "XLP",
-    "tv": "AMEX:XLP",
-    "call": "Beobachten",
-    "why": "Aus dem News-Tab vom 2.12.",
-    "entry": 90.52,
-    "spy0": 739.05,
-    "verdict": "nicht bewertet",
-    "now": 92.62,
-    "perf": 2.3,
-    "spy": -1.5,
-    "checked": "2026-12-07",
-    "post": "Richtig. Defensive Werte stiegen, während Tech und der breite Markt fielen."
-   },
-   {
-    "id": "2026-12-02|Claude-Idee|URBN|Eher meiden",
-    "date": "2026-12-02",
-    "src": "Claude",
-    "who": "Claude-Idee",
-    "sym": "URBN",
-    "tv": "NASDAQ:URBN",
-    "call": "Eher meiden",
-    "why": "Aus dem News-Tab vom 2.12.",
-    "entry": 72.06,
-    "spy0": 739.05,
-    "verdict": "Treffer",
-    "now": 70.26,
-    "perf": -2.5,
-    "spy": -1.5,
-    "checked": "2026-12-07",
-    "post": "Knapp richtig. Der Unterschied zum Markt beträgt nur etwa 1 Punkt und kann Zufall sein."
-   }
-  ]
- },
- "experts": {
-  "note": "Stand 30.11.2026: Die Podcast-Einträge von Jim Cramer habe ich selbst transkribiert (nur erste 30 Min.) und zusammengefasst. Alle anderen Einträge stammen aus Artikeln und Zusammenfassungen, die verlinkt sind. YouTube-Videos wurden noch nicht ausgewertet. Kleine Auswahl, kein Marktdurchschnitt. Moderatoren und Analysten liegen oft falsch und haben Interessenkonflikte. Keine Anlageberatung.",
-  "updated": "30. November 2026",
-  "items": [
-   {
-    "who": "Jim Cramer (Mad Money, Podcast 24.11.)",
-    "kind": "Podcast",
-    "sym": "NVDA",
-    "tv": "NASDAQ:NVDA",
-    "stance": "Neutral",
-    "date": "24. Nov. 2026",
-    "why": "Nach dem 31%-Sprung vom Vortag sei ein Minus von knapp 6% harmlos. Er warnt vor Kurssprüngen ohne Pause und erwartet weiter holprige Nachrichten wegen Untersuchungen. (selbst transkribiert, erste 30 von 49 Min.)",
-    "src": "Apple Podcasts",
-    "url": "https://podcasts.apple.com/us/podcast/nvidia-ai-volatility-agilent-and-retail-earnings/id147247199?i=1000803883264"
-   },
-   {
-    "who": "Jim Cramer (Mad Money, Podcast 24.11.)",
-    "kind": "Podcast",
-    "sym": "MU",
-    "tv": "NASDAQ:MU",
-    "stance": "Kauf",
-    "date": "24. Nov. 2026",
-    "why": "Trotz niedrigem KGV sieht er Micron durch einen erwarteten Aktienrückkauf im Vorteil. Sandisk würde er dagegen nicht besitzen. (selbst transkribiert, erste 30 von 49 Min.)",
-    "src": "Apple Podcasts",
-    "url": "https://podcasts.apple.com/us/podcast/nvidia-ai-volatility-agilent-and-retail-earnings/id147247199?i=1000803883264"
-   },
-   {
-    "who": "Jim Cramer (Mad Money, Podcast 24.11.)",
-    "kind": "Podcast",
-    "sym": "AXP",
-    "tv": "NYSE:AXP",
-    "stance": "Kauf",
-    "date": "24. Nov. 2026",
-    "why": "Kaufen auf dem aktuellen Niveau. Eine Deckelung der Kreditkartenzinsen auf 10% hält er für unwahrscheinlich. (selbst transkribiert, erste 30 von 49 Min.)",
-    "src": "Apple Podcasts",
-    "url": "https://podcasts.apple.com/us/podcast/nvidia-ai-volatility-agilent-and-retail-earnings/id147247199?i=1000803883264"
-   },
-   {
-    "who": "Jim Cramer (Mad Money, Podcast 24.11.)",
-    "kind": "Podcast",
-    "sym": "BBY",
-    "tv": "NYSE:BBY",
-    "stance": "Kauf",
-    "date": "24. Nov. 2026",
-    "why": "Beste Zahlen der Händler, Komps über 6%, Dividendenrendite 3,9%, KGV unter 15: weiterhin ein Kauf. (selbst transkribiert, erste 30 von 49 Min.)",
-    "src": "Apple Podcasts",
-    "url": "https://podcasts.apple.com/us/podcast/nvidia-ai-volatility-agilent-and-retail-earnings/id147247199?i=1000803883264"
-   },
-   {
-    "who": "Jim Cramer (Mad Money, Podcast 24.11.)",
-    "kind": "Podcast",
-    "sym": "ANF",
-    "tv": "NYSE:ANF",
-    "stance": "Kauf",
-    "date": "24. Nov. 2026",
-    "why": "Starkes Quartal, Prognose angehoben. Er sieht die Aktie noch nicht am Ende der Rally, warnt aber vor Boom-und-Bust-Verläufen. (selbst transkribiert, erste 30 von 49 Min.)",
-    "src": "Apple Podcasts",
-    "url": "https://podcasts.apple.com/us/podcast/nvidia-ai-volatility-agilent-and-retail-earnings/id147247199?i=1000803883264"
-   },
-   {
-    "who": "Bernstein (Stacy Rasgon)",
-    "kind": "Analyst",
-    "sym": "NVDA",
-    "tv": "NASDAQ:NVDA",
-    "stance": "Kauf",
-    "t": 200,
-    "date": "23. Nov. 2026",
-    "why": "Hob die Einstufung wieder auf Outperform, weil Huangs Abgang der Hauptgrund für die Abstufung war. Das Hin und Her des Verwaltungsrats nannte er scharf kritisch. Laufende Untersuchungen könnten die Bewertung vorerst bremsen.",
-    "src": "Yahoo Finance",
-    "url": "https://www.aol.com/articles/wall-street-analysts-cheer-jensen-164614000.html"
-   },
-   {
-    "who": "Yorkville (Dan Ives)",
-    "kind": "Analyst",
-    "sym": "NVDA",
-    "tv": "NASDAQ:NVDA",
-    "stance": "Kauf",
-    "t": 225,
-    "date": "23. Nov. 2026",
-    "why": "Hält mit Huang einen Wert von 300 $ für gerechtfertigt, lässt das Kursziel aber bei 225 $, bis die Untersuchung des Verwaltungsrats abgeschlossen ist.",
-    "src": "Yahoo Finance",
-    "url": "https://www.aol.com/articles/wall-street-analysts-cheer-jensen-164614000.html"
-   },
-   {
-    "who": "Citi (Atif Malik)",
-    "kind": "Analyst",
-    "sym": "NVDA",
-    "tv": "NASDAQ:NVDA",
-    "stance": "Kauf",
-    "t": 240,
-    "date": "23. Nov. 2026",
-    "why": "Die Rückkehr beseitige die größte Unsicherheit und sichere die Produktplanung. Saubere Klärung der Untersuchungen wäre ein weiterer Auslöser. Kursziel angehoben.",
-    "src": "Yahoo Finance",
-    "url": "https://www.aol.com/articles/wall-street-analysts-cheer-jensen-164614000.html"
-   },
-   {
-    "who": "Stifel (Ruben Roy)",
-    "kind": "Analyst",
-    "sym": "NVDA",
-    "tv": "NASDAQ:NVDA",
-    "stance": "Kauf",
-    "t": 205,
-    "date": "23. Nov. 2026",
-    "why": "Huangs Rückkehr nimmt das Risiko um eine einzelne Schlüsselperson, die Untersuchungen bleiben aber ein möglicher Überhang auf der Aktie.",
-    "src": "Yahoo Finance",
-    "url": "https://www.aol.com/articles/wall-street-analysts-cheer-jensen-164614000.html"
-   },
-   {
-    "who": "KeyBank (John Vinh)",
-    "kind": "Analyst",
-    "sym": "NVDA",
-    "tv": "NASDAQ:NVDA",
-    "stance": "Neutral",
-    "t": null,
-    "date": "23. Nov. 2026",
-    "why": "Nennt die Rückkehr einen deutlich positiven Schritt, bleibt aber bei Sector Weight und wartet auf Klarheit zur Untersuchung des Verwaltungsrats und zur SEC-Bilanzprüfung.",
-    "src": "Yahoo Finance",
-    "url": "https://www.aol.com/articles/wall-street-analysts-cheer-jensen-164614000.html"
-   },
-   {
-    "who": "Baird (Tristan Gerra)",
-    "kind": "Analyst",
-    "sym": "NVDA",
-    "tv": "NASDAQ:NVDA",
-    "stance": "Neutral",
-    "t": 200,
-    "date": "23. Nov. 2026",
-    "why": "Bleibt bei Neutral. Die Aktie sei zuvor übertrieben gefallen, er erwartet eine Erholung in Richtung seines Kursziels (Ziel von 200 $ laut Daten vom 11. Nov.).",
-    "src": "Yahoo Finance",
-    "url": "https://www.aol.com/articles/wall-street-analysts-cheer-jensen-164614000.html"
-   },
-   {
-    "who": "New Street Research (Antoine Chkaiban)",
-    "kind": "Video",
-    "sym": "NVDA",
-    "tv": "NASDAQ:NVDA",
-    "stance": "Kauf",
-    "t": null,
-    "date": "23. Nov. 2026",
-    "why": "Sagte in der Yahoo-Finance-Sendung Sozzi Unleashed, er sei weiter Käufer: Er rechnet für 2028 mit 25 $ Gewinn je Aktie, das KGV liege damit unter 10. Es gebe viel Aufwärtspotenzial.",
-    "src": "Yahoo Finance (Video)",
-    "url": "https://www.aol.com/articles/wall-street-analysts-cheer-jensen-164614000.html"
-   },
-   {
-    "who": "Jim Cramer (Mad Money)",
-    "kind": "Podcast",
-    "sym": "NVDA",
-    "tv": "NASDAQ:NVDA",
-    "stance": "Skeptisch",
-    "t": null,
-    "date": "9. Nov. 2026",
-    "why": "Nvidia sei weniger attraktiv als eine Woche zuvor, AMD ein zunehmend fähiger Rivale. Er will Geld in Konsum- und Restaurantwerte umschichten und rät, die Rally nicht zu jagen. Ob KI-Aktien sich erholen, hänge an der Preisfindung beim Anthropic-Börsengang. Hinweis: Anthropic stellt Claude her, also auch mich.",
-    "src": "24/7 Wall St. (Zusammenfassung der Folge)",
-    "url": "https://247wallst.com/cards/the-call-that-matters-for-anyone-long-ai-hardware-cramer-is-amd-podcast-episode-01m71syszzacafye5y3hrz3y10"
-   },
-   {
-    "who": "Jordi Visser (Video-Interview)",
-    "kind": "Video",
-    "sym": "NVDA",
-    "tv": "NASDAQ:NVDA",
-    "stance": "Neutral",
-    "t": null,
-    "date": "Mitte Nov. 2026",
-    "why": "Analysten senkten nach Huangs Rücktritt ihre Kursziele, ließen aber die Gewinnprognosen unverändert. Der Abschlag spiegle also das Führungsrisiko und nicht schwächere Geschäfte.",
-    "src": "24/7 Wall St. (Zusammenfassung)",
-    "url": "https://247wallst.com/cards/the-tell-for-nvidia-holders-is-the-gap-visser-flags-wall-st-amd-podcast-episode-01m7cz07g9dqne69mcv0sw4ahb"
-   },
-   {
-    "who": "Jim Cramer (Portfolio-Review)",
-    "kind": "Podcast",
-    "sym": "KMB",
-    "tv": "KMB",
-    "stance": "Kauf",
-    "t": null,
-    "date": "6. Nov. 2026",
-    "why": "Kimberly-Clark war laut Zusammenfassung eine von nur zwei Aktien, die er in der Review vom 6. November ausdrücklich als sofort kaufbar nannte.",
-    "src": "Insider Monkey",
-    "url": "https://www.insidermonkey.com/news/jim-cramer-is-bullish-on-these-10-stocks-amid-nvidia-nvda-controversy-1864287/?singlepage=1"
-   },
-   {
-    "who": "JPMorgan (Harlan Sur)",
-    "kind": "Analyst",
-    "sym": "NVDA",
-    "tv": "NASDAQ:NVDA",
-    "stance": "Kauf",
-    "t": 230,
-    "date": "Nov. 2026 (nach Quartalszahlen)",
-    "why": "Overweight bestätigt, Kursziel von 215 auf 230 $ angehoben. Stand vor Huangs Rückkehr.",
-    "src": "Benzinga",
-    "url": "https://www.benzinga.com/node/63406052"
-   },
-   {
-    "who": "Bank of America (Vivek Arya)",
-    "kind": "Analyst",
-    "sym": "NVDA",
-    "tv": "NASDAQ:NVDA",
-    "stance": "Kauf",
-    "t": 280,
-    "date": "Nov. 2026 (nach Quartalszahlen)",
-    "why": "Kaufempfehlung bestätigt. Stand vor Huangs Rückkehr.",
-    "src": "Benzinga",
-    "url": "https://www.benzinga.com/node/63406052"
-   },
-   {
-    "who": "Wedbush (Matt Bryson)",
-    "kind": "Analyst",
-    "sym": "NVDA",
-    "tv": "NASDAQ:NVDA",
-    "stance": "Kauf",
-    "t": 293,
-    "date": "Nov. 2026 (nach Quartalszahlen)",
-    "why": "Outperform bestätigt, Kursziel von 275 auf 293 $ angehoben. Stand vor Huangs Rückkehr.",
-    "src": "Benzinga",
-    "url": "https://www.benzinga.com/node/63406052"
-   },
-   {
-    "who": "Rosenblatt (Kevin Cassidy)",
-    "kind": "Analyst",
-    "sym": "NVDA",
-    "tv": "NASDAQ:NVDA",
-    "stance": "Kauf",
-    "t": 300,
-    "date": "Nov. 2026 (nach Quartalszahlen)",
-    "why": "Kaufempfehlung bestätigt, höchstes Ziel in dieser Liste. Stand vor Huangs Rückkehr.",
-    "src": "Benzinga",
-    "url": "https://www.benzinga.com/node/63406052"
-   },
-   {
-    "who": "Evercore ISI",
-    "kind": "Analyst",
-    "sym": "NVDA",
-    "tv": "NASDAQ:NVDA",
-    "stance": "Neutral",
-    "t": 186,
-    "date": "12. Nov. 2026",
-    "why": "Senkte nach Huangs Rücktritt von Outperform auf In-Line und das Ziel von 465 auf 186 $. Ob sich das seit der Rückkehr geändert hat, ist hier nicht belegt.",
-    "src": "Webull (Tabelle der Abstufungen)",
-    "url": "https://www.webull.com/news/15933830706414592"
-   },
-   {
-    "who": "WallStreetZen (Analystenauswertung)",
-    "kind": "Artikel",
-    "sym": "MU",
-    "tv": "NASDAQ:MU",
-    "stance": "Kauf",
-    "t": null,
-    "date": "Anfang Nov. 2026",
-    "why": "16 von 24 Analysten raten laut Auswertung zu Strong Buy, das durchschnittliche Kursziel liegt rund 80 % über dem damaligen Kurs. Stand vor dem Ausverkauf der Chipwerte.",
-    "src": "WallStreetZen",
-    "url": "https://www.wallstreetzen.com/news/4-stocks-to-buy-heavy-in-november-2026"
-   }
-  ]
- },
- "stockinfo": {
-  "NVDA": {
-   "events": [
+   "date": "Montag, 23. November 2026",
+   "tl": "Nach der schlimmsten Woche seit Langem kam die größte Erholung seit April 2025, getragen von Nvidia.",
+   "summary": "Der S&P 500 sprang am Montag um 4,7 % und holte gut die Hälfte der Verluste der Vorwoche auf. Auslöser war die Rückkehr von Jensen Huang als Nvidia-Chef. Die Nervosität bleibt hoch: Am Dienstag deuten die Terminkontrakte schon wieder nach unten.",
+   "indices": [
     {
-     "d": "offen",
-     "t": "Untersuchung des Verwaltungsrats und SEC-Anfrage zur Bilanzierung laufen weiter (Yahoo Finance, 23. Nov.)"
+     "n": "S&P 500",
+     "v": "7.237,17",
+     "p": 4.7
     },
     {
-     "d": "Datum offen",
-     "t": "Nächste Quartalszahlen (4. Quartal): Termin noch nicht bestätigt, bei Nvidia üblicherweise spät im Februar"
+     "n": "Nasdaq Composite",
+     "v": "24.089,56",
+     "p": 6.5
+    },
+    {
+     "n": "Dow Jones",
+     "v": "49.595,31",
+     "p": 3
+    },
+    {
+     "n": "Nasdaq 100",
+     "v": "26.746,10",
+     "p": 6.9
     }
    ],
-   "pro": [
-    "Mehrere Analysten (Citi, Stifel, Bernstein) sehen Huangs Rückkehr als Entlastung.",
-    "New Street Research nennt die Aktie auf Basis der Gewinnerwartung für 2028 günstig (KGV unter 10)."
+   "today": [
+    {
+     "h": "Größte Erholung seit April 2025",
+     "x": "S&P 500 +4,7 % auf 7.237 Punkte, Nasdaq +6,5 %, Dow +3,0 %. Damit ist gut die Hälfte der Verluste der Vorwoche aufgeholt, als alle drei Indizes um 8 % oder mehr fielen."
+    },
+    {
+     "h": "Nvidia holt den Chef zurück",
+     "x": "Der Verwaltungsrat setzte Jensen Huang am Montag wieder als Vorstandschef ein. Die Aktie stieg um etwa 31 % (je nach Quelle bis 34 %). Mehrere Untersuchungen laufen weiter."
+    },
+    {
+     "h": "Fed: Zinserhöhung im Dezember, vielleicht größer",
+     "x": "Laut Protokoll neigen einige Mitglieder im Dezember zu einer Anhebung um 0,5 Punkte statt 0,25. Entscheid am 9. Dezember."
+    },
+    {
+     "h": "Heute im Blick",
+     "x": "Die Terminkontrakte geben am Morgen nach: Nasdaq-100 etwa -2 %, S&P 500 etwa -1 %. Am Donnerstag ist Thanksgiving, die US-Börsen sind geschlossen."
+    }
    ],
-   "contra": [
-    "Laufende Untersuchungen können die Bewertung bremsen, KeyBank wartet auf Klarheit.",
-    "Die Aktie fiel in einer Woche um etwa 23 % und sprang an einem Tag um etwa 31 %: extrem schwankungsanfällig.",
-    "Hängt stark an den KI-Ausgaben, an denen Anleger zweifeln."
+   "report": [
+    {
+     "h": "Die Lage in einem Satz",
+     "p": [
+      "Auf die schlimmste Woche seit Langem folgte am Montag die größte Erholung seit April 2025, doch nichts von dem, was die Kurse bewegt hat, ist gelöst."
+     ]
+    },
+    {
+     "h": "Die Vorwoche: Korrektur auf breiter Front",
+     "p": [
+      "Alle drei großen US-Indizes verloren in der Woche bis Freitag jeweils 8 % oder mehr (CNN). Der S&P 500 und der Dow schlossen am Freitag in der Korrektur, also mehr als 10 % unter ihrem Hoch, der Nasdaq machte seinen Gewinn für 2026 komplett zunichte. Der S&P 500 hatte sieben Verlusttage in Folge.",
+      "Am Freitag fiel der Dow um 949,73 Punkte (-1,93 %) auf 48.147,33, der Nasdaq Composite um 5,28 % auf 22.617,73. Nvidia verlor allein am Freitag etwa 14 % und in der Woche rund 23 %, nachdem Reuters gemeldet hatte, dass die Börsenaufsicht SEC die Bilanzierung prüft. Der Chipindex SOX fiel um etwa 11 %."
+     ]
+    },
+    {
+     "h": "Montag: die Erholung",
+     "p": [
+      "Der S&P 500 stieg um 4,73 % auf 7.237,17 Punkte, der Nasdaq Composite um 6,51 % auf 24.089,56, der Nasdaq 100 um 6,86 % auf 26.746,10 und der Dow um 3,01 % auf 49.595,31. Der Russell 2000 gewann 3,4 %. Für S&P 500 und Nasdaq war es der beste Tag seit dem 9. April 2025.",
+      "Technologie führte, nur Energie und Basiskonsum schlossen im Minus. Rund um Nvidia sprangen Chip-, Speicher- und Rechenzentrumswerte (Nebius +20 %, Speicher-ETF +19 %). Zugleich übernimmt CrowdStrike den Softwareanbieter Zscaler für etwa 43,9 Mrd. Dollar in Aktien.",
+      "Auch nach dem Sprung liegen S&P 500 und Nasdaq 7,4 % und 12,7 % unter ihrem Hoch vom 6. Oktober. Seit Jahresbeginn steht der S&P 500 bei plus 5,7 %."
+     ]
+    },
+    {
+     "h": "Hintergrund Nvidia",
+     "p": [
+      "Jensen Huang war Anfang November nach Medienberichten, die auch Fragen der nationalen Sicherheit im Zusammenhang mit China aufwarfen, als Nvidia-Chef zurückgetreten. Der Verwaltungsrat lehnte eine Rückkehr zunächst ab. Nach Druck von Präsident Trump und von Investoren setzte er ihn am 23. November als Präsident, Vorstandschef und Verwaltungsrat wieder ein.",
+      "Die Rückkehr löst die Probleme nicht: Laut Berichten laufen weiter Untersuchungen der SEC und des Justizministeriums, unter anderem zur Bilanzierung und zu mutmaßlichen Chip-Lieferungen nach China. Am Dienstag gab die Aktie im vorbörslichen Handel schon wieder um etwa 3 % nach."
+     ]
+    },
+    {
+     "h": "Zinsen und Fed",
+     "p": [
+      "Die Fed hat die Zinsen im Oktober unverändert gelassen. Das Protokoll vom 18. November zeigt, dass einige Mitglieder im Dezember zu einer größeren Anhebung um 0,5 Prozentpunkte neigen. Vor dem Protokoll haben die Märkte zu etwa 98 % eine Anhebung um 0,25 Punkte erwartet und nur zu 2 % um 0,5 Punkte, danach stiegen die Erwartungen für die größere Anhebung (LSEG, Morningstar).",
+      "Die Rendite der zehnjährigen US-Anleihe fiel am Freitag um 12 Basispunkte auf 4,93 %. Der nächste Entscheid ist am 9. Dezember."
+     ]
+    },
+    {
+     "h": "Öl und Wirtschaft",
+     "p": [
+      "Der Ölpreis liegt nahe einem Dreimonatstief: Brent bei rund 89 Dollar, WTI bei etwa 80 Dollar, weil ein Überangebot im Blick bleibt (CNBC). Der Einkaufsmanagerindex von S&P Global zeigte für November weiter Wachstum, aber das langsamste seit mehreren Monaten."
+     ]
+    },
+    {
+     "h": "Meine Einordnung",
+     "p": [
+      "Gesichert sind die Kurse und Meldungen. Meine Lesart: Eine einzelne Personalmeldung hat den Markt um fast 5 % bewegt. Das zeigt, wie nervös er ist, und es spricht eher gegen eine stabile Wende. Die Terminkontrakte am Dienstag und die dünnen Umsätze in der Thanksgiving-Woche stützen diese Vorsicht.",
+      "Ungelöst bleiben Untersuchungen gegen Nvidia, die erwartete Zinserhöhung, die Zweifel an den KI-Ausgaben und die Bewertungen. Tagesausschläge von 4 bis 6 % in beide Richtungen sind kein Normalzustand. Wer langfristig investiert, achtet auf Streuung statt auf einzelne Tage. Das ist keine Anlageberatung, und ich bin kein Finanzberater."
+     ]
+    }
+   ],
+   "scenarios": [
+    {
+     "t": "Erholung hält",
+     "x": "Die Lage um Nvidia beruhigt sich, die Fed erhöht wie erwartet um 0,25 Punkte. Dann könnte der Markt weitere Verluste der Vorwoche aufholen."
+    },
+    {
+     "t": "Seitwärts mit Rücksetzern",
+     "x": "Die Terminkontrakte am Dienstag zeigen schon einen Teil der Rallye als Rückgabe. Der Markt pendelt nervös, bis Klarheit zu Untersuchungen und Zinsen da ist."
+    },
+    {
+     "t": "Neuer Abverkauf",
+     "x": "Neue Meldungen zu den Ermittlungen oder eine Anhebung um 0,5 Punkte treffen auf hohe Bewertungen. Dann wären weitere deutliche Verluste bei KI- und Chipwerten möglich."
+    }
    ]
   }
- }
+ ]
 }
