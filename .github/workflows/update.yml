@@ -18,6 +18,11 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: python update.py
+      - name: Diagnose (nur bei Fehler)
+        if: failure()
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python diag.py
       - name: Änderungen speichern
         run: |
           git config user.name "daily-update"
