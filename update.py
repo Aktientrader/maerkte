@@ -237,6 +237,11 @@ text = llm(prompt, ctx=True)
 new = jsonof(text)
 if not new:
     sys.exit("Keine JSON-Antwort erhalten:\n" + text[:500])
+if NOSEARCH and _CTX:
+    _m = re.search(r"S&P 500: .*Stand (\d{4})-(\d\d)-(\d\d)", _CTX)
+    if _m:
+        _d = datetime.date(int(_m[1]), int(_m[2]), int(_m[3]))
+        new["date"] = f"{TAGE[_d.weekday()]}, {_d.day}. {MONATE[_d.month]} {_d.year}"
 for k in ("date", "indices", "report", "today"):
     if k not in new:
         sys.exit(f"Antwort unvollständig, Feld fehlt: {k}")
