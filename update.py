@@ -1,6 +1,6 @@
 """Erzeugt jeden Tag eine neue Analyse und schreibt data.json.
 Benötigt die Umgebungsvariable ANTHROPIC_API_KEY. Nur Standardbibliothek."""
-import time, json, os, re, sys, urllib.request, datetime
+import time, json, os, re, sys, urllib.request, urllib.parse, datetime
 
 MODEL = os.environ.get("CLAUDE_MODEL", "claude-sonnet-5-5")
 TODAY = datetime.date.today()
@@ -30,6 +30,103 @@ prompt = PROMPT.replace("@@HEUTE@@", heute).replace("@@UPDATED@@", updated).repl
 GEMINI = os.environ.get("GEMINI_API_KEY", "").strip()
 
 
+
+# ---- Material ohne Websuche: Kurse und Schlagzeilen aus offenen Quellen ----
+import html as _html, xml.etree.ElementTree as ET, concurrent.futures as _cf, csv, io
+NOSEARCH = os.environ.get("GEMINI_SEARCH", "auto").lower() in ("off", "0", "no", "aus")
+_CTX = None
+UA = {"User-Agent": "Mozilla/5.0 (compatible; maerkte-update)"}
+
+def _get(u, to=25):
+    with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=to) as r:
+        return r.read().decode("utf-8", "ignore")
+
+def _closes_yahoo(sym):
+    d = json.loads(_get("https://query1.finance.yahoo.com/v8/finance/chart/" + urllib.parse.quote(sym) + "?range=10d&interval=1d"))
+    r = d["chart"]["result"][0]
+    ts, cl = r["timestamp"], r["indicators"]["quote"][0]["close"]
+    rows = [(datetime.date.fromtimestamp(t).isoformat(), c) for t, c in zip(ts, cl) if c is not None]
+    return rows
+
+def _closes_stooq(sym):
+    rows = []
+    for ln in csv.DictReader(io.StringIO(_get("https://stooq.com/q/d/l/?s=" + urllib.parse.quote(sym) + "&i=d"))):
+        try: rows.append((ln["Date"], float(ln["Close"])))
+        except Exception: pass
+    return rows
+
+def _quote(item):
+    name, ys, ss = item
+    for fn, s in ((_closes_yahoo, ys), (_closes_stooq, ss)):
+        if not s: continue
+        try:
+            rows = fn(s)
+            if len(rows) >= 2:
+                (d1, c1), (d0, c0) = rows[-1], rows[-2]
+                return f"{name}: {c1:.2f} ({(c1/c0-1)*100:+.2f} % ggü. {d0}), Stand {d1}"
+        except Exception:
+            continue
+    return None
+
+Q_INDEX = [("S&P 500", "^GSPC", "^spx"), ("Nasdaq Composite", "^IXIC", "^ndq"), ("Dow Jones", "^DJI", "^dji"), ("Nasdaq 100", "^NDX", "^ndx"),
+           ("DAX", "^GDAXI", "^dax"), ("VIX", "^VIX", "^vix"), ("Gold (USD)", "GC=F", None), ("Rohöl WTI", "CL=F", None),
+           ("US 10-Jahres-Rendite (%)", "^TNX", None), ("EUR/USD", "EURUSD=X", "eurusd"), ("Bitcoin (USD)", "BTC-USD", None)]
+Q_SECT = [(n, s, s.lower() + ".us") for n, s in (("Technologie XLK", "XLK"), ("Finanzen XLF", "XLF"), ("Gesundheit XLV", "XLV"), ("Energie XLE", "XLE"),
+          ("Zyklischer Konsum XLY", "XLY"), ("Basiskonsum XLP", "XLP"), ("Industrie XLI", "XLI"), ("Versorger XLU", "XLU"),
+          ("Immobilien XLRE", "XLRE"), ("Rohstoffe XLB", "XLB"), ("Kommunikation XLC", "XLC"))]
+Q_US = [(s, s, s.lower() + ".us") for s in "AAPL MSFT NVDA AMZN GOOGL META TSLA AVGO JPM V LLY WMT XOM UNH COST ORCL NFLX AMD INTC BA DIS KO PEP CRM ADBE PLTR UBER JNJ PG HD MA".split()]
+Q_DE = [(n, s + ".DE", s.lower() + ".de") for n, s in (("SAP", "SAP"), ("Siemens", "SIE"), ("Allianz", "ALV"), ("Dt. Telekom", "DTE"), ("Airbus", "AIR"), ("Mercedes", "MBG"),
+        ("BMW", "BMW"), ("Volkswagen", "VOW3"), ("BASF", "BAS"), ("Bayer", "BAYN"), ("Adidas", "ADS"), ("Dt. Bank", "DBK"), ("Infineon", "IFX"),
+        ("Munich Re", "MUV2"), ("Rheinmetall", "RHM"))]
+
+FEEDS = [("Yahoo Finance", "https://finance.yahoo.com/news/rssindex"),
+         ("CNBC Märkte", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"),
+         ("MarketWatch", "https://feeds.content.dowjones.io/public/rss/mw_topstories"),
+         ("Tagesschau Wirtschaft", "https://www.tagesschau.de/wirtschaft/index~rss2.xml"),
+         ("Google News Wall Street", "https://news.google.com/rss/search?q=Wall+Street+stocks+when:1d&hl=en-US&gl=US&ceid=US:en"),
+         ("Google News Börse", "https://news.google.com/rss/search?q=Börse+DAX+when:1d&hl=de&gl=DE&ceid=DE:de"),
+         ("Google News Weltlage", "https://news.google.com/rss/search?q=Zölle+OR+Zinsen+OR+Ölpreis+OR+Krieg+Märkte+when:1d&hl=de&gl=DE&ceid=DE:de"),
+         ("Google News Fed", "https://news.google.com/rss/search?q=Fed+Powell+rates+when:2d&hl=en-US&gl=US&ceid=US:en")]
+
+def _feed(item):
+    name, u = item
+    try:
+        root = ET.fromstring(_get(u))
+        out = []
+        for it in root.iter("item"):
+            t = (it.findtext("title") or "").strip()
+            d = re.sub(r"<[^>]+>", " ", _html.unescape(it.findtext("description") or ""))
+            d = " ".join(d.split())[:220]
+            if t: out.append(f"- {t}" + (f" | {d}" if d and d[:40] not in t else "") + f" ({(it.findtext('pubDate') or '')[:22]})")
+            if len(out) >= 12: break
+        return name, out
+    except Exception as e:
+        print("Feed nicht abrufbar:", name, str(e)[:70]); return name, []
+
+def context():
+    global _CTX
+    if _CTX is not None: return _CTX
+    with _cf.ThreadPoolExecutor(8) as ex:
+        groups = [("INDIZES, ROHSTOFFE, ZINSEN (Schlusskurse, jüngster Handelstag)", Q_INDEX), ("S&P-500-SEKTOREN (ETF-Veränderung, 1 Tag)", Q_SECT),
+                  ("US-AKTIEN, großer Korb (1 Tag, daraus Gewinner und Verlierer wählen)", Q_US), ("DAX-AKTIEN, Korb (1 Tag)", Q_DE)]
+        res = [list(ex.map(_quote, g)) for _, g in groups]
+        feeds = list(ex.map(_feed, FEEDS))
+    parts, n_idx = [], sum(1 for x in res[0][:5] if x)
+    for (title, _), lines in zip(groups, res):
+        parts.append("## " + title + "\n" + "\n".join(x for x in lines if x))
+    for name, lines in feeds:
+        if lines: parts.append("## SCHLAGZEILEN " + name + "\n" + "\n".join(lines))
+    print(f"Material: {n_idx}/5 Indizes, {sum(1 for r in res for x in r if x)} Kurse, {sum(len(l) for _, l in feeds)} Schlagzeilen")
+    if n_idx < 3:
+        raise SystemExit("Keine Kursdaten abrufbar (Yahoo und Stooq blockiert?). Abbruch, damit nichts erfunden wird.")
+    _CTX = "\n\n".join(parts)[:30000]
+    return _CTX
+
+NS_NOTE = ("WICHTIG: In diesem Lauf gibt es keine Websuche. Die Daten unten wurden heute automatisch aus offenen Quellen abgerufen "
+           "und sind deine einzige Faktenbasis. Ersetze jedes 'Recherchiere per Websuche' durch dieses Material. Nenne nur Zahlen und Ereignisse, "
+           "die dort stehen. Was nicht belegt ist, lässt du weg oder markierst du als 'nicht belegt'. Experten, Videos und Podcasts: nur übernehmen, "
+           "was aus den Schlagzeilen hervorgeht, sonst die Vorlage unverändert lassen. Gewinner und Verlierer wählst du aus den Körben.\n\n")
+
 def gemini_models():
     """Reihenfolge der Modelle: Wunschliste, dann weitere verfügbare Flash-Modelle (überlebt abgeschaltete Namen)."""
     pref = [m.strip() for m in os.environ.get("GEMINI_MODELS", os.environ.get("GEMINI_MODEL", "") + ",gemini-3.5-flash,gemini-3.5-flash-lite,gemini-3.8-flash,gemini-2.5-flash,gemini-2.5-flash-lite").split(",") if m.strip()]
@@ -46,14 +143,17 @@ def gemini_models():
         print("Modellliste nicht abrufbar, nutze Standardliste:", str(e)[:80])
         return pref
 
-def llm(prompt, maxtok=12000):
+def llm(prompt, maxtok=12000, ctx=False):
+    global NOSEARCH
     """Fragt Gemini (mit Google-Suche) oder Claude (mit Websuche) und gibt den Text zurück."""
     if GEMINI:
         last = None
+        if NOSEARCH and ctx:
+            prompt = NS_NOTE + context() + "\n\n=====\n\n" + prompt
         for gm in gemini_models():
             body = json.dumps({
                 "contents": [{"role": "user", "parts": [{"text": prompt}]}],
-                "tools": [{"google_search": {}}],
+                **({} if NOSEARCH else {"tools": [{"google_search": {}}]}),
                 "generationConfig": {"maxOutputTokens": 32000, "temperature": 0.3},
             }).encode()
             req = urllib.request.Request(
@@ -76,6 +176,10 @@ def llm(prompt, maxtok=12000):
                     print("Modell fällt aus:", last)
                     if e.code in (401, 403):
                         raise SystemExit("Gemini-Key ungültig oder gesperrt: " + last)
+                    if e.code == 429 and not NOSEARCH:
+                        NOSEARCH = True  # Google-Suche hat kein Kontingent: weiter mit abgerufenem Material
+                        print("Google-Suche ohne Kontingent. Wechsel auf Material aus offenen Quellen.")
+                        return llm(prompt, maxtok, ctx)
                     if e.code in (500, 503) and attempt == 0:
                         time.sleep(20); continue
                     break  # 429 (Limit leer), 404 (Modell weg), 400: nächstes Modell
@@ -122,7 +226,7 @@ lessons = [l["text"] for l in track.get("lessons", [])][-12:]
 if lessons:
     prompt += "\n\nLehren aus eigenen früheren Fehlern (beachte sie bei feed.ideas und stance, wiederhole sie nicht):\n- " + "\n- ".join(lessons)
 
-text = llm(prompt)
+text = llm(prompt, ctx=True)
 new = jsonof(text)
 if not new:
     sys.exit("Keine JSON-Antwort erhalten:\n" + text[:500])
