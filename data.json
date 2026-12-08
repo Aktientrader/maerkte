@@ -1237,5 +1237,117 @@
     }
    ]
   }
- ]
+ ],
+ "podcasts": {
+  "updated": "8. Dezember 2026",
+  "how": "Transkribiert mit Scriptivox, ausgewertet von Claude. Podcasts sind Meinungen, das Transkript kann Namen falsch schreiben.",
+  "episodes": [
+   {
+    "show": "Alles auf Aktien (WELT)",
+    "title": "Musks geplatzte Megafusion und die Neocloud-Dämmerung",
+    "date": "8.12.2026",
+    "dur": "26 Min.",
+    "url": "https://podcasts.apple.com/de/podcast/musks-geplatzte-megafusion-und-die-neocloud-d%C3%A4mmerung/id1549709271?i=1000806301811"
+   },
+   {
+    "show": "Alles auf Aktien (WELT)",
+    "title": "Nvidias Bilanz-Schock und das große KI-Verschlüsselungsbeben",
+    "date": "7.12.2026",
+    "dur": "22 Min.",
+    "url": "https://podcasts.apple.com/de/podcast/nvidias-bilanz-schock-und-das-gro%C3%9Fe-ki-verschl%C3%BCsselungsbeben/id1549709271?i=1000806100318"
+   },
+   {
+    "show": "Wall Street Breakfast (Seeking Alpha)",
+    "title": "Pentagon Readies Ukraine Aid Halt",
+    "date": "8.12.2026",
+    "dur": "3 Min.",
+    "url": "https://api.spreaker.com/download/episode/76921526/wsb_shadow_2026_12_08_am_pentagon_readies_ukraine_aid_halt.mp3"
+   }
+  ],
+  "themes": [
+   {
+    "t": "Nvidia ist das Hauptrisiko",
+    "tone": "neg",
+    "pts": [
+     "Quartalsbericht an die SEC verpasst, erstmals seit 2006. Nvidia räumt materielle Schwächen in den internen Kontrollen ein.",
+     "Garantien für Kunden stiegen in 8 Monaten von 3,5 auf 11 Mrd. $, bei 53,5 Mrd. $ Bargeld.",
+     "Aktie rund 131 $, etwa 42 % unter dem Hoch vom Oktober.",
+     "Laut Semafor wollen einige Aufsichtsräte noch mehr Zeit. Die Frist am 9.12. könnte erneut platzen."
+    ]
+   },
+   {
+    "t": "KI-Infrastruktur unter Druck",
+    "tone": "neg",
+    "pts": [
+     "Bloomberg: Neoclouds wie Nebius dürften bis 2030 rund 40 % weniger investieren als geplant.",
+     "Sandisk -12 %, Micron und Nebius je etwa -8 %, Infineon -3,5 %, Siemens Energy -2,7 %.",
+     "Anthropic dagegen +4,1 %: Die Börse belohnt eher, wer mit KI Umsatz macht, als die Zulieferer."
+    ]
+   },
+   {
+    "t": "Tesla und SpaceX: Fusion geplatzt",
+    "tone": "neg",
+    "pts": [
+     "Tesla zeitweise -13 % auf rund 368 $. Baird stuft auf Neutral, JP Morgan senkt das Ziel auf 380 $.",
+     "Profiteur könnte Bezos sein: Blue Origin sammelt über 10 Mrd. $ ein (Bewertung über 140 Mrd. $), Amazon bucht 120 Starts."
+    ]
+   },
+   {
+    "t": "Fed und Politik",
+    "tone": "neu",
+    "pts": [
+     "Mittwoch: Zinserhöhung um 0,25 Prozentpunkte gilt als sicher, entscheidend ist der Ausblick von Fed-Chef Warsh.",
+     "2018 lenkte die Fed erst nach rund 20 % Minus im S&P 500 ein. Kein schneller Rückenwind erwartet.",
+     "Ohne Haushalt bis Freitag droht ein US-Shutdown, das Pentagon plant schon für den Fall.",
+     "Vorbörslich am 8.12.: Nasdaq-Futures +0,6 %."
+    ]
+   },
+   {
+    "t": "Deutschland",
+    "tone": "pos",
+    "pts": [
+     "DAX hält sich besser, weil er wenig KI-Werte enthält: 25.799 Punkte (-0,5 %).",
+     "Stabilus +14 %, TKMS -5,2 %, Renk -6,3 % nach Abstufung durch JP Morgan.",
+     "Wahl in Sachsen-Anhalt am 8.12. kann die Bundesregierung weiter schwächen."
+    ]
+   }
+  ],
+  "ideas": [
+   {
+    "sym": "AVT",
+    "name": "Avnet",
+    "text": "Chip-Großhändler als Fieberthermometer der Branche. Umsatz +82 %, KGV etwa 5, Kurs rund 75 $, mittleres Kursziel 110 $.",
+    "contra": "Ein Drittel des Wachstums kommt aus höheren Speicherpreisen, volle Lager binden Geld, Marge unter 5 %."
+   },
+   {
+    "sym": "",
+    "name": "Trade Republic Gemeinschaftskonto",
+    "text": "2,5 % Zinsen (variabel) auf nicht investiertes Guthaben, gemeinsames Depot möglich.",
+    "contra": "Bei unverheirateten Paaren mit ungleichen Einzahlungen steuerliche Folgen prüfen."
+   }
+  ],
+  "watch": [
+   {
+    "d": "9.12.",
+    "t": "Nvidia muss den Quartalsbericht nachreichen"
+   },
+   {
+    "d": "10.12.",
+    "t": "Fed-Zinsentscheid, Huang erneut vor dem Geheimdienstausschuss"
+   },
+   {
+    "d": "11.12.",
+    "t": "Frist für den US-Haushalt (Shutdown-Risiko)"
+   },
+   {
+    "d": "17.12.",
+    "t": "Handelsminister Lutnick vor dem Senat (Exportkontrollen)"
+   }
+  ],
+  "conflicts": [
+   "Fusion: Laut Alles auf Aktien sollte SpaceX Tesla übernehmen, laut Wall Street Breakfast Tesla SpaceX.",
+   "Ölpreis: 90 $ (Brent) im einen, 82,45 $ (vermutlich WTI) im anderen Podcast."
+  ],
+  "take": "Die Woche hängt an Nvidias Bericht am 9.12. und der Fed am 10.12. Kommt der Bericht wieder zu spät, bleiben Chipwerte und KI-Infrastruktur unter Druck. Keine Anlageberatung."
+ }
 }

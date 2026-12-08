@@ -429,7 +429,9 @@ hist = list(prev.get("history", []))
 if prev.get("date") != new["date"]:
     hist.append({k: prev.get(k) for k in ("date", "tl", "summary", "indices", "today", "report", "scenarios")})
 new["history"] = hist[-30:]
-new["meta"] = {**USED, "run": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")}
+if prev.get("podcasts") and not new.get("podcasts"):
+    new["podcasts"] = prev["podcasts"]  # von Hand gepflegt, nicht vom Modell
+new["meta"] = {**USED, "tavily": bool(TAVILY), "ntfy": bool(NTFY), "run": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")}
 json.dump(new, open("data.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("data.json aktualisiert für", new["date"])
 

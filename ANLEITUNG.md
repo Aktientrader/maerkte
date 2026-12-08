@@ -112,3 +112,9 @@ Fällt ein Gemini-Modell aus (Limit leer, Modell abgeschaltet, Fehler), probiere
 Oben rechts in der Leiste (iPhone: unter "Mehr") steht der Tab "Verbindungen". Er zeigt, welche Dienste verbunden sind (Kurs-API, Gemini, Euro-Kurs, TradingView, Tagesanalyse), maskiert die Keys (nur die letzten 4 Zeichen), testet jede Verbindung einzeln oder alle auf einmal und listet die letzten Läufe von GitHub Actions mit Link zum Protokoll. Der Punkt am Symbol ist grün, orange (etwas fehlt) oder rot (Fehler). GitHub-Secrets kann die App nicht lesen. `update.py` schreibt deshalb in `data.json` unter `meta`, ob Gemini oder Claude gelaufen ist, mit welchem Modell und ob mit Websuche.
 
 Das Design ist jetzt neutral im Stil von Liquid Glass (Graphit statt Blau, keine farbigen Leuchtflächen). Die Akzentfarbe stellst du im Tab "Verbindungen" ein: Graphit, Indigo, Lila, Orange, Mint oder wieder Blau.
+
+## Podcasts
+
+Der Tab "Podcasts" (auf dem iPhone unter "Mehr", dazu ein Hinweis oben in der Analyse) zeigt, was aktuelle Finanzpodcasts sagen: Fazit, Themen, Termine, Ideen, Widersprüche zwischen den Quellen und Links zu den Folgen. Die Folgen schreibt Claude im Chat mit dem Konnektor Scriptivox ab (Apple-Podcasts- oder MP3-Links, keine Spotify-Links; Gratis-Tarif 3 Folgen pro Tag, höchstens 30 Minuten). Die Auswertung steht in `data.json` unter `podcasts`. Das tägliche Update überschreibt sie nicht. Neu erstellen: im Chat "Podcasts auswerten" sagen.
+
+Hinweis: Arbeiten zwei Claude-Sitzungen gleichzeitig am Repository, kann eine die Änderungen der anderen überschreiben. Lass Änderungen an `index.html` möglichst nur in einer Sitzung laufen.
