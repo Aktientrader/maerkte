@@ -4,95 +4,94 @@
  "indices": [
   {
    "n": "S&P 500",
-   "v": "7246,56",
-   "p": 0.33
+   "v": "7222.54",
+   "p": -1.02
   },
   {
    "n": "Nasdaq Composite",
-   "v": "23988,28",
-   "p": 0.68
+   "v": "23826.04",
+   "p": -1.49
   },
   {
    "n": "Dow Jones",
-   "v": "50583,02",
-   "p": 0.32
+   "v": "50420.61",
+   "p": -0.67
   },
   {
    "n": "Nasdaq 100",
-   "v": "26651,78",
-   "p": 0.75
+   "v": "26454.18",
+   "p": -1.64
   }
  ],
  "drawdown": {
   "name": "Nasdaq 100",
   "record": 31224.47,
-  "close": 26651.78,
+  "close": 26454.18,
   "recordDate": "nicht belegt"
  },
- "summary": "Die US-Indizes zeigten am Dienstag einen tentativen Rebound, während die Anleger auf den anstehenden Zinsentscheid der Fed blickten. Der S&P 500 stieg um 0,33 %, der Nasdaq Composite um 0,68 %, der Dow Jones um 0,32 % und der Nasdaq 100 um 0,75 %. Der VIX sank um 5,76 % auf 21,92.",
+ "summary": "Die US-Indizes gaben am jüngsten Handelstag nach, während die Anleger auf den anstehenden Zinsentscheid der Fed blickten. Der S&P 500 sank um 1,02 %, der Nasdaq Composite um 1,49 %, der Dow Jones um 0,67 % und der Nasdaq 100 um 1,64 %. Der VIX stieg um 7,34 % auf 23.26.",
  "movers": [
   {
-   "s": "NASDAQ:PLTR",
-   "n": "Palantir",
-   "p": 3.36,
+   "s": "NASDAQ:META",
+   "n": "Meta Platforms",
+   "p": 3.98,
    "why": "Kursgewinn im US-Handel laut Korb."
   },
   {
    "s": "NASDAQ:MSFT",
    "n": "Microsoft",
-   "p": 3.19,
+   "p": 1.9,
    "why": "Kursgewinn im US-Handel laut Korb."
   },
   {
-   "s": "NASDAQ:META",
-   "n": "Meta Platforms",
-   "p": 2.36,
+   "s": "NYSE:DIS",
+   "n": "Disney",
+   "p": 2.24,
    "why": "Kursgewinn im US-Handel laut Korb."
   },
   {
-   "s": "NASDAQ:UBER",
-   "n": "Uber",
-   "p": -2.98,
-   "why": "Kursrückgang im US-Handel laut Korb."
+   "s": "NASDAQ:NFLX",
+   "n": "Netflix",
+   "p": 1.72,
+   "why": "Kursgewinn im US-Handel laut Korb."
   },
   {
    "s": "NASDAQ:TSLA",
    "n": "Tesla",
-   "p": -2.52,
+   "p": -10.36,
+   "why": "Kursrückgang im US-Handel laut Korb."
+  },
+  {
+   "s": "NASDAQ:NVDA",
+   "n": "Nvidia",
+   "p": -5.72,
    "why": "Kursrückgang im US-Handel laut Korb."
   },
   {
    "s": "NASDAQ:AMD",
    "n": "AMD",
-   "p": -1.93,
+   "p": -4.98,
    "why": "Kursrückgang im US-Handel laut Korb."
   },
   {
-   "s": "NYSE:JPM",
-   "n": "JPMorgan Chase",
-   "p": -1.63,
+   "s": "NASDAQ:INTC",
+   "n": "Intel",
+   "p": -4.91,
    "why": "Kursrückgang im US-Handel laut Korb."
-  },
-  {
-   "s": "XETR:MBG",
-   "n": "Mercedes-Benz",
-   "p": -1.52,
-   "why": "Kursrückgang im DAX-Korb."
-  },
-  "nicht belegt"
+  }
  ],
  "scenarios": [
   {
-   "t": "Fortsetzung des Rebounds",
-   "x": "Die Aktienmärkte stabilisieren sich nach den jüngsten Verwerfungen weiter, getragen von Technologiewerten wie Microsoft und Meta."
+   "t": "Fortsetzung des Abwärtsdrucks",
+   "x": "Die Aktienmärkte leiden unter dem Gewicht großer Technologiewerte und anhaltenden Zinsängsten."
   },
   {
-   "t": "Zinsangst belastet",
-   "x": "Die erwarteten Zinserhöhungen der Federal Reserve und Warnungen aus Wall Street führen zu anhaltender Volatilität und Wacklern bei großen Technologiewerten."
+   "t": "Zinsangst und Geldpolitik",
+   "x": "Die von der Federal Reserve erwarteten Zinserhöhungen und Diskussionen über das Tempo für 2027 belasten das Marktgeschehen."
   },
   {
    "t": "Politischer und regulatorischer Druck",
-   "x": "Untersuchungen, Exportkontrollfragen (wie im Fall Nvidia und Megaspeed) sowie Risiken eines Regierungs-Shutdowns belasten das Marktgeschehen."
+   "x": "Untersuchungen, Exportkontrollfragen (wie im Fall Nvidia und Megaspeed) sowie Risiken eines Regierungs-Shutdowns belasten die Märkte."
   }
  ],
  "ticker": [
@@ -108,7 +107,7 @@
  "longterm": [
   {
    "t": "Technologie und Software",
-   "x": "Große Technologie- und Softwareunternehmen bleiben trotz kurzfristiger Schwankungen im Fokus, wie Kursgewinne bei Microsoft und Adobe zeigen.",
+   "x": "Große Technologie- und Softwareunternehmen bleiben im Fokus, auch wenn Sektoren wie Technologie und zyklischer Konsum unter Druck stehen.",
    "tk": [
     "NASDAQ:MSFT",
     "NASDAQ:ADBE"
@@ -117,7 +116,7 @@
   },
   {
    "t": "Künstliche Intelligenz und Chips",
-   "x": "Der weltweite KI-Boom treibt die Nachfrage nach Mikrochips und Infrastruktur, auch wenn Engpässe und politische Untersuchungen die Branche belasten.",
+   "x": "Der weltweite KI-Boom treibt die Nachfrage nach Mikrochips, während Engpässe und politische Untersuchungen die Branche belasten.",
    "tk": [
     "NASDAQ:NVDA",
     "NASDAQ:AMD"
@@ -126,7 +125,7 @@
   },
   {
    "t": "Gesundheit und Pharma",
-   "x": "Defensive Bereiche wie Gesundheit bieten eine relative Stabilität in unruhigen Marktphasen.",
+   "x": "Defensive Bereiche bieten eine relative Stabilität in unruhigen Marktphasen.",
    "tk": [
     "NYSE:UNH",
     "NYSE:JNJ"
@@ -151,37 +150,37 @@
  ],
  "radar": [
   {
-   "s": "NASDAQ:PLTR",
-   "n": "Palantir",
-   "th": "Starke Kursentwicklung im S&P-500-Korb (+3,36 %).",
-   "src": "Marktdaten, 8. Dez. 2026",
-   "r": "Hohe Bewertung und Marktschwankungen."
-  },
-  {
-   "s": "NASDAQ:MSFT",
-   "n": "Microsoft",
-   "th": "Führende Rolle im Technologiesektor mit einem Plus von 3,19 %.",
-   "src": "Marktdaten, 8. Dez. 2026",
-   "r": "Technologie- und Sektor-Volatilität."
-  },
-  {
    "s": "NASDAQ:META",
    "n": "Meta Platforms",
-   "th": "Solider Kursgewinn von 2,36 %.",
+   "th": "Solide Kursentwicklung im S&P-500-Korb (+3,98 %).",
    "src": "Marktdaten, 8. Dez. 2026",
    "r": "Regulatorischer Druck auf Social-Media-Konzerne."
   },
   {
+   "s": "NASDAQ:MSFT",
+   "n": "Microsoft",
+   "th": "Führende Rolle im Technologiesektor mit einem Plus von 1,90 %.",
+   "src": "Marktdaten, 8. Dez. 2026",
+   "r": "Technologie- und Sektor-Volatilität."
+  },
+  {
+   "s": "XETR:MUV2",
+   "n": "Munich Re",
+   "th": "Kursgewinn von 1,96 % im DAX.",
+   "src": "Marktdaten, 8. Dez. 2026",
+   "r": "Cyber-Risiken und Schadensereignisse."
+  },
+  {
    "s": "XETR:IFX",
    "n": "Infineon",
-   "th": "Leichter Kursgewinn im DAX (+0,82 %) trotz branchenweiter Chip-Engpässe.",
+   "th": "Kursrückgang im DAX (-3,48 %) durch branchenweite Chip-Engpässe.",
    "src": "Marktdaten, 8. Dez. 2026",
    "r": "Engpässe bei Mikrochips und zyklische Risiken."
   },
   {
    "s": "XETR:DBK",
    "n": "Deutsche Bank",
-   "th": "Leichtes Plus von 0,13 % im DAX.",
+   "th": "Leichtes Plus von 0,61 % im DAX.",
    "src": "Marktdaten, 8. Dez. 2026",
    "r": "Bankensektor- und Zinsrisiken."
   }
@@ -220,11 +219,11 @@
    ]
   ]
  },
- "tl": "Die US-Börsen zeigten einen tentativen Rebound, während die Wall Street mit der bevorstehenden Zinsentscheidung der Fed und regulatorischen Themen ringt.",
+ "tl": "Die US-Börsen gaben nach, während die Wall Street mit der bevorstehenden Zinsentscheidung der Fed und regulatorischen Themen ringt.",
  "today": [
   {
-   "h": "Tentativer Rebound an der Wall Street",
-   "x": "Die US-Indizes erholten sich leicht: S&P 500 +0,33 % auf 7.246,56 Punkte, Nasdaq Composite +0,68 %, Dow Jones +0,32 % und Nasdaq 100 +0,75 %, nachdem sie zuvor unter dem Gewicht großer Technologiewerte gewobbelt hatten."
+   "h": "Rückgänge an der Wall Street",
+   "x": "Die US-Indizes gaben nach: S&P 500 -1,02 % auf 7222.54 Punkte, Nasdaq Composite -1,49 %, Dow Jones -0,67% und Nasdaq 100 -1,64 %."
   },
   {
    "h": "Fed-Zinserhöhung im Fokus",
@@ -241,10 +240,10 @@
  ],
  "report": [
   {
-   "h": "Die Marktlage am Dienstag",
+   "h": "Die Marktlage",
    "p": [
-    "Die US-Märkte verzeichneten am Dienstag einen tentativen Rebound, nachdem sie zuvor unter dem Gewicht großer Technologieunternehmen nach einem zweitägigen Ausverkauf gewobbelt hatten (WSJ, MarketWatch). Der S&P 500 schloss bei 7.246,56 Punkten (+0,33 %), der Nasdaq Composite bei 23.988,28 Punkten (+0,68 %), der Dow Jones bei 50.583,02 Punkten (+0,32 %) und der Nasdaq 100 bei 26.651,78 Punkten (+0,75 %).",
-    "Der VIX sank um 5,76 % auf 21,92. Unter den Sektoren verzeichnete Kommunikation (XLC) mit +1,79 % und Technologie (XLK) mit +1,22 % die stärksten Zuwächse, während Rohstoffe (XLB) mit -1,22 % und Versorger (XLU) mit -1,00 % nachgaben."
+    "Die US-Märkte verzeichneten Rückgänge, belastet durch ein schweres Umfeld für Technologieunternehmen (WSJ, MarketWatch). Der S&P 500 schloss bei 7222.54 Punkten (-1.02 %), der Nasdaq Composite bei 23826.04 Punkten (-1.49 %), der Dow Jones bei 50420.61 Punkten (-0.67 %) und der Nasdaq 100 bei 26454.18 Punkten (-1.64 %).",
+    "Der VIX stieg um 7.34 % auf 23.26. Unter den Sektoren verzeichnete Kommunikation (XLC) mit +1.74 % den stärksten Zuwachs, während Technologie (XLK) mit -2.23 %, zyklischer Konsum (XLY) mit -2.18 % und Industrie (XLI) mit -2.19 % nachgaben."
    ]
   },
   {
@@ -258,7 +257,7 @@
    "h": "Regulierung und geopolitische Spannungen",
    "p": [
     "Das US-Justizministerium hat einen chinesischen Manager, der für Megaspeed tätig war, wegen der Umleitung von Nvidia-Chips angeklagt, zusammen mit zwei weiteren Personen (MarketWatch). Dies geschieht vor dem Hintergrund einer intensiven Fixierung von Silicon Valley, Wall Street und Washington auf die Einhaltung von US-Exportkontrollregeln.",
-    "Zudem gerät Nvidia-Chef Jensen Huang nach einer Kongressanhörung, bei der er zu seiner Beziehung zu der ehemaligen Megaspeed-Führungskraft Alice Huang befragt wurde, weiter unter Druck, wobei auch Spenden für einen geplanten Ballsaal im Weißen Haus und Differenzen mit dem Nvidia-Chefjuristen thematisiert wurden (CNBC, Tagesschau)."
+    "Zudem gerät Nvidia-Chef Jensen Huang nach einer Kongressanhörung, bei der er zu seiner Beziehung zu der ehemaligen Megaspeed-Führungskraft Alice Huang befragt wurde, weiter unter Druck, wobei auch Spenden für einen geplanten Ballsaal im Weißen Haus und Differenzen mit dem Nvidia-Chefjurist thematisiert wurden (CNBC, Tagesschau)."
    ]
   },
   {
@@ -271,15 +270,15 @@
   {
    "h": "Sektor- und Aktienentwicklungen",
    "p": [
-    "Im S&P 500 führten Charter und Comcast die Gewinnerliste an, begünstigt durch einen Stolperstein bei AT&T im Breitbandbereich (MarketWatch). Im großen US-Korb stachen Palantir (+3,36 %), Microsoft (+3,19 %) und Meta (+2,36 %) hervor, während Uber (-2,98 %) und Tesla (-2,52 %) nachgaben.",
-    "Im DAX schloss der Index bei 25.758,99 Punkten (-0,16 %), belastet durch schwache Konjunkturdaten und den anstehenden US-Zinsentscheid. SAP zeigte sich mit +0,91 % fester, während Mercedes-Benz um 1,52 % nachgab."
+    "Im S&P 500 führten Charter und Comcast die Gewinnerliste an, begünstigt durch einen Stolperstein bei AT&T im Breitbandbereich (MarketWatch). Im großen US-Korb stachen Meta (+3.98 %) und Microsoft (+1.90 %) hervor, während Tesla (-10.36 %), Nvidia (-5.72 %) und AMD (-4.98 %) nachgaben.",
+    "Im DAX schloss der Index bei 25799.36 Punkten (-0.45 %), belastet durch schwache Konjunkturdaten und den anstehenden US-Zinsentscheid. Munich Re zeigte sich mit +1.96 % fester, während Infineon um 3.48 % nachgab."
    ]
   }
  ],
  "calendar": [
   {
    "d": "Di, 8. Dez. 2026",
-   "t": "Märkte im tentativen Rebound, Zinsdebatte und Berichte über Exportkontrollen"
+   "t": "Zinsdebatte und Berichte über Exportkontrollen"
   },
   {
    "d": "Wochenende",
@@ -303,115 +302,115 @@
  "sectors": [
   {
    "n": "Technologie XLK",
-   "p": 1.22
+   "p": -2.23
   },
   {
    "n": "Finanzen XLF",
-   "p": -0.19
+   "p": -0.35
   },
   {
    "n": "Gesundheit XLV",
-   "p": 0.08
+   "p": -0.02
   },
   {
    "n": "Energie XLE",
-   "p": 0.22
+   "p": -0.67
   },
   {
    "n": "Zyklischer Konsum XLY",
-   "p": -0.44
+   "p": -2.18
   },
   {
    "n": "Basiskonsum XLP",
-   "p": -0.45
+   "p": -0.18
   },
   {
    "n": "Industrie XLI",
-   "p": -0.47
+   "p": -2.19
   },
   {
    "n": "Versorger XLU",
-   "p": -1.0
+   "p": -0.56
   },
   {
    "n": "Immobilien XLRE",
-   "p": -0.46
+   "p": -0.38
   },
   {
    "n": "Rohstoffe XLB",
-   "p": -1.22
+   "p": -1.65
   },
   {
    "n": "Kommunikation XLC",
-   "p": 1.79
+   "p": 1.74
   }
  ],
- "sectorsNote": "1-Tages-Veränderung der S&P-500-Sektor-ETFs zum Stand 8. Dezember 2026 aus den bereitgestellten Daten.",
+ "sectorsNote": "1-Tages-Veränderung der S&P-500-Sektor-ETFs zum Stand 7. Dezember 2026 aus den bereitgestellten Daten.",
  "de": {
-  "updated": "8. Dezember 2026",
-  "summary": "Der DAX driftete am 8. Dezember 2026 erneut ins Minus und schloss bei 25.758,99 Punkten (-0,16 %). Schwache Konjunkturdaten und der in den USA anstehende Zinsentscheid hielten Anleger zurück. Die deutsche Chemieindustrie und der Maschinenbau verzeichnen ein schwieriges Jahr, und die Zahl der Insolvenzen steigt deutlich.",
+  "updated": "7. Dezember 2026",
+  "summary": "Der DAX driftete am 7. Dezember 2026 ins Minus und schloss bei 25799.36 Punkten (-0.45 %). Schwache Konjunkturdaten und der in den USA anstehende Zinsentscheid hielten Anleger zurück. Die deutsche Chemieindustrie und der Maschinenbau verzeichnen ein schwieriges Jahr, und die Zahl der Insolvenzen steigt deutlich.",
   "winners": [
    {
-    "n": "SAP",
-    "p": 0.91,
-    "why": "Kursgewinn im DAX-Korb am 8. Dezember 2026.",
-    "s": "XETR:SAP"
-   },
-   {
-    "n": "Infineon",
-    "p": 0.82,
-    "why": "Kursgewinn im DAX-Korb am 8. Dezember 2026.",
-    "s": "XETR:IFX"
-   },
-   {
-    "n": "BASF",
-    "p": 0.31,
-    "why": "Kursgewinn im DAX-Korb am 8. Dezember 2026.",
-    "s": "XETR:BAS"
-   },
-   {
     "n": "Munich Re",
-    "p": 0.24,
-    "why": "Kursgewinn im DAX-Korb am 8. Dezember 2026.",
+    "p": 1.96,
+    "why": "Kursgewinn im DAX-Korb.",
     "s": "XETR:MUV2"
    },
    {
+    "n": "BASF",
+    "p": 0.94,
+    "why": "Kursgewinn im DAX-Korb.",
+    "s": "XETR:BAS"
+   },
+   {
+    "n": "Allianz",
+    "p": 0.88,
+    "why": "Kursgewinn im DAX-Korb.",
+    "s": "XETR:ALV"
+   },
+   {
     "n": "Dt. Bank",
-    "p": 0.13,
-    "why": "Kursgewinn im DAX-Korb am 8. Dezember 2026.",
+    "p": 0.61,
+    "why": "Kursgewinn im DAX-Korb.",
     "s": "XETR:DBK"
+   },
+   {
+    "n": "BMW",
+    "p": 0.42,
+    "why": "Kursgewinn im DAX-Korb.",
+    "s": "XETR:BMW"
    }
   ],
   "losers": [
    {
-    "n": "Mercedes",
-    "p": -1.52,
-    "why": "Kursrückgang im DAX-Korb am 8. Dezember 2026.",
-    "s": "XETR:MBG"
-   },
-   {
-    "n": "BMW",
-    "p": -1.39,
-    "why": "Kursrückgang im DAX-Korb am 8. Dezember 2026.",
-    "s": "XETR:BMW"
-   },
-   {
-    "n": "Dt. Telekom",
-    "p": -1.06,
-    "why": "Kursrückgang im DAX-Korb am 8. Dezember 2026.",
-    "s": "XETR:DTE"
-   },
-   {
-    "n": "Adidas",
-    "p": -0.99,
-    "why": "Kursrückgang im DAX-Korb am 8. Dezember 2026.",
-    "s": "XETR:ADS"
+    "n": "Infineon",
+    "p": -3.48,
+    "why": "Kursrückgang im DAX-Korb.",
+    "s": "XETR:IFX"
    },
    {
     "n": "Rheinmetall",
-    "p": -0.91,
-    "why": "Kursrückgang im DAX-Korb am 8. Dezember 2026.",
+    "p": -2.76,
+    "why": "Kursrückgang im DAX-Korb.",
     "s": "XETR:RHM"
+   },
+   {
+    "n": "Airbus",
+    "p": -1.24,
+    "why": "Kursrückgang im DAX-Korb.",
+    "s": "XETR:AIR"
+   },
+   {
+    "n": "Siemens",
+    "p": -1.03,
+    "why": "Kursrückgang im DAX-Korb.",
+    "s": "XETR:SIE"
+   },
+   {
+    "n": "SAP",
+    "p": -0.96,
+    "why": "Kursrückgang im DAX-Korb.",
+    "s": "XETR:SAP"
    }
   ]
  },
@@ -460,7 +459,7 @@
     "up": "nicht belegt",
     "down": "Chemie- und Automobilwerte",
     "tk": [
-     "XETR:BASF",
+     "XETR:BAS",
      "XETR:MBG"
     ]
    }
@@ -545,7 +544,7 @@
     "sym": "MSFT",
     "tv": "NASDAQ:MSFT",
     "call": "Kaufidee prüfen",
-    "why": "Starkes Plus von 3,19 % im US-Handel als Teil des Technologie-Segments.",
+    "why": "Solides Plus von 1.90 % im US-Handel als Teil des Technologie-Segments.",
     "risk": "Hohe Bewertung und Tech-Volatilität."
    },
    {
@@ -568,22 +567,6 @@
   "note": "Aus den aktuellen Schlagzeilen und Artikeln vom 8. Dezember 2026.",
   "updated": "8. Dezember 2026",
   "items": []
- },
- "stockinfo": {
-  "NVDA": {
-   "events": [
-    {
-     "d": "8. Dez. 2026",
-     "t": "DOJ erhebt Anklage gegen chinesischen Manager wegen Umleitung von Chips; Jensen Huang unter Druck nach Kongressanhörung (MarketWatch, CNBC)"
-    }
-   ],
-   "pro": [
-    "Starke Marktposition bei KI-Prozessoren."
-   ],
-   "contra": [
-    "Laufende Ermittlungen, Kongressfragen und Exportkontrollvorwürfe belasten den Titel."
-   ]
-  }
  },
  "track": {
   "updated": "8. Dezember 2026",
