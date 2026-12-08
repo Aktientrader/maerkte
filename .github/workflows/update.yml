@@ -1,0 +1,31 @@
+name: Tägliche Analyse
+on:
+  schedule:
+    - cron: "30 5 * * 2-6"   # Di bis Sa, 05:30 UTC (nach US-Börsenschluss des Vortags)
+  workflow_dispatch:          # Button "Run workflow" zum Testen
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Analyse erzeugen
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python update.py
+      - name: Änderungen speichern
+        run: |
+          git config user.name "daily-update"
+          git config user.email "actions@users.noreply.github.com"
+          git add data.json
+          git diff --staged --quiet || (git commit -m "Tägliche Analyse" && git push)
+      - name: Aktivität erhalten
+        # GitHub schaltet geplante Läufe nach 60 Tagen ohne Änderungen im Repository ab.
+        run: |
+          last=$(git log -1 --format=%ct); now=$(date +%s)
+          if [ $((now-last)) -gt 2592000 ]; then git commit --allow-empty -m "keepalive" && git push; fi

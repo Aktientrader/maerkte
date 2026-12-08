@@ -1,0 +1,224 @@
+"""Erzeugt jeden Tag eine neue Analyse und schreibt data.json.
+Benötigt die Umgebungsvariable ANTHROPIC_API_KEY. Nur Standardbibliothek."""
+import time, json, os, re, sys, urllib.request, datetime
+
+MODEL = os.environ.get("CLAUDE_MODEL", "claude-sonnet-5-5")
+TODAY = datetime.date.today()
+TAGE = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
+MONATE = ["", "Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
+heute = f"{TAGE[TODAY.weekday()]}, {TODAY.day}. {MONATE[TODAY.month]} {TODAY.year}"
+
+prev = json.load(open("data.json", encoding="utf-8"))
+template = {k: v for k, v in prev.items() if k not in ("history", "track")}
+
+PROMPT = """Heute ist @@HEUTE@@. Recherchiere per Websuche den letzten US-Börsenhandelstag (Schlusskurse S&P 500, Nasdaq Composite, Dow, Nasdaq 100), die größten Gewinner und Verlierer mit Gründen, Zinsen, Makrodaten, Sektoren und die Termine der nächsten Tage.
+Antworte NUR mit einem JSON-Objekt, ohne Text davor oder danach, mit genau denselben Schlüsseln und derselben Struktur wie diese Vorlage (Texte auf Deutsch, keine langen Gedankenstriche, sachlich, Quellen im Text nennen, Zwischenstände kennzeichnen, keine Anlageberatung):
+- date: Datum des Handelstags, z. B. "Freitag, 6. November 2026"
+- updated: "@@UPDATED@@"
+- indices, drawdown, tl, summary, today (3 bis 4 Punkte), movers (8 Einträge mit Grund), report (5 bis 6 Abschnitte mit je 2 bis 3 Absätzen), scenarios (3), calendar, risks
+- sectors: Liste aller 11 S&P-500-Sektoren (Felder n und p, Veränderung in % im Berichtszeitraum), sectorsNote: Zeitraum und Quelle. Nur belegte Zahlen, sonst leere Liste.
+- experts: Objekt mit note, updated und items. Jeder Eintrag in items hat die Felder who, kind (Analyst, Video, Podcast oder Artikel), sym, tv (Symbol mit Börse, z. B. NASDAQ:NVDA), stance (Kauf, Neutral oder Skeptisch), t (Kursziel als Zahl oder null), date, why, src, url. Nur Einschätzungen, die du in den gesuchten Quellen mit Link belegen kannst, jeden Eintrag mit url. Videos und Podcasts nicht erfinden: nur über Artikel oder Zusammenfassungen belegte Aussagen, paraphrasiert statt zitiert. Bei Anthropic-Bezug den Interessenkonflikt vermerken (Anthropic stellt Claude her).
+- feed: Objekt mit updated, note und den Listen items und ideas. items: 6 bis 8 aktuelle Nachrichten der letzten 24 Stunden aus belegten Quellen (Felder t, src, h, sum, mood = pos, neg oder neu, tk = Liste mit Börsensymbolen wie NASDAQ:NVDA). ideas: 4 bis 6 Aktienideen, die aus diesen Nachrichten folgen (Felder sym, tv, call = Kaufidee prüfen, Beobachten oder Eher meiden, why, risk). Keine Kaufempfehlung, immer ein Risiko nennen. X/Twitter wird nicht ausgewertet, nur Nachrichtenseiten.
+- de: DAX-Überblick mit updated, summary, winners, losers (Felder n, p, why, s mit Symbol wie XETR:SAP), nur belegte Zahlen. news: Weltlage mit updated, note, items (h, reg, dir, what, up, down, tk).
+- longterm, radar, media, videos, ticker: unverändert aus der Vorlage übernehmen
+Erfinde keine Zahlen. Wenn du einen Wert nicht findest, lass ihn weg oder kennzeichne ihn.
+Vorlage:
+@@VORLAGE@@"""
+updated = f"{TODAY.day}. {MONATE[TODAY.month]} {TODAY.year}"
+prompt = PROMPT.replace("@@HEUTE@@", heute).replace("@@UPDATED@@", updated).replace("@@VORLAGE@@", json.dumps(template, ensure_ascii=False))
+
+GEMINI = os.environ.get("GEMINI_API_KEY", "").strip()
+
+
+def gemini_models():
+    """Reihenfolge der Modelle: Wunschliste, dann weitere verfügbare Flash-Modelle (überlebt abgeschaltete Namen)."""
+    pref = [m.strip() for m in os.environ.get("GEMINI_MODELS", os.environ.get("GEMINI_MODEL", "") + ",gemini-2.5-flash,gemini-2.5-flash-lite,gemini-2.5-pro,gemini-2.0-flash").split(",") if m.strip()]
+    pref = [m for i, m in enumerate(pref) if m not in pref[:i]]
+    try:
+        rq = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200", headers={"x-goog-api-key": GEMINI})
+        with urllib.request.urlopen(rq, timeout=60) as r:
+            ms = json.load(r).get("models", [])
+        avail = {m["name"].split("/")[-1] for m in ms if "generateContent" in m.get("supportedGenerationMethods", [])}
+        ordered = [m for m in pref if m in avail]
+        extra = sorted((m for m in avail if re.fullmatch(r"gemini-[0-9.]+-flash(-lite)?", m) and m not in ordered), reverse=True)
+        return (ordered + extra) or pref
+    except Exception as e:
+        print("Modellliste nicht abrufbar, nutze Standardliste:", str(e)[:80])
+        return pref
+
+def llm(prompt, maxtok=12000):
+    """Fragt Gemini (mit Google-Suche) oder Claude (mit Websuche) und gibt den Text zurück."""
+    if GEMINI:
+        last = None
+        for gm in gemini_models():
+            body = json.dumps({
+                "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                "tools": [{"google_search": {}}],
+                "generationConfig": {"maxOutputTokens": 32000, "temperature": 0.3},
+            }).encode()
+            req = urllib.request.Request(
+                f"https://generativelanguage.googleapis.com/v1beta/models/{gm}:generateContent", data=body,
+                headers={"x-goog-api-key": GEMINI, "content-type": "application/json"})
+            for attempt in range(2):
+                try:
+                    with urllib.request.urlopen(req, timeout=600) as r:
+                        resp = json.load(r)
+                    parts = (resp.get("candidates") or [{}])[0].get("content", {}).get("parts", [])
+                    text = "".join(x.get("text", "") for x in parts)
+                    if text.strip():
+                        print("Gemini-Modell:", gm)
+                        return text
+                    last = f"{gm}: leere Antwort"
+                    break
+                except urllib.error.HTTPError as e:
+                    detail = e.read().decode("utf-8", "ignore")[:200]
+                    last = f"{gm}: HTTP {e.code} {detail}"
+                    print("Modell fällt aus:", last)
+                    if e.code in (401, 403):
+                        raise SystemExit("Gemini-Key ungültig oder gesperrt: " + last)
+                    if e.code in (500, 503) and attempt == 0:
+                        time.sleep(20); continue
+                    break  # 429 (Limit leer), 404 (Modell weg), 400: nächstes Modell
+                except Exception as e:
+                    last = f"{gm}: {e}"; print("Modell fällt aus:", last); break
+        raise SystemExit("Alle Gemini-Modelle ausgefallen. Letzter Fehler: " + str(last))
+    body = json.dumps({
+        "model": MODEL, "max_tokens": maxtok,
+        "tools": [{"type": "web_search_20250305", "name": "web_search", "max_uses": 10}],
+        "messages": [{"role": "user", "content": prompt}],
+    }).encode()
+    req = urllib.request.Request("https://api.anthropic.com/v1/messages", data=body, headers={
+        "x-api-key": os.environ["ANTHROPIC_API_KEY"],
+        "anthropic-version": "2023-06-01",
+        "content-type": "application/json",
+    })
+    with urllib.request.urlopen(req, timeout=600) as r:
+        resp = json.load(r)
+    return "".join(b.get("text", "") for b in resp.get("content", []) if b.get("type") == "text")
+
+def jsonof(text, kind="{"):
+    m = re.search(r"\{.*\}" if kind == "{" else r"\[.*\]", text, flags=re.S)
+    return json.loads(m.group(0)) if m else None
+
+# ---- Kurse (Yahoo Finance, ohne Key; Ausfall wird abgefangen) ----
+def yahoo_sym(tv):
+    s = (tv or "").split(":")[-1].strip()
+    ex = (tv or "").split(":")[0] if ":" in (tv or "") else ""
+    return s + ".DE" if ex == "XETR" else s
+
+def price(tv):
+    try:
+        u = "https://query1.finance.yahoo.com/v8/finance/chart/" + yahoo_sym(tv) + "?range=5d&interval=1d"
+        rq = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0"})
+        with urllib.request.urlopen(rq, timeout=30) as r:
+            return float(json.load(r)["chart"]["result"][0]["meta"]["regularMarketPrice"])
+    except Exception as e:
+        print("Kurs nicht abrufbar:", tv, str(e)[:80])
+        return None
+
+# ---- Lehren aus früheren Fehlern in den Prompt geben ----
+track = prev.get("track") or {"items": [], "lessons": []}
+lessons = [l["text"] for l in track.get("lessons", [])][-12:]
+if lessons:
+    prompt += "\n\nLehren aus eigenen früheren Fehlern (beachte sie bei feed.ideas und stance, wiederhole sie nicht):\n- " + "\n- ".join(lessons)
+
+text = llm(prompt)
+new = jsonof(text)
+if not new:
+    sys.exit("Keine JSON-Antwort erhalten:\n" + text[:500])
+for k in ("date", "indices", "report", "today"):
+    if k not in new:
+        sys.exit(f"Antwort unvollständig, Feld fehlt: {k}")
+
+# ---- Trefferquote: neue Tipps erfassen, alte prüfen, Fehler erklären ----
+HORIZON = int(os.environ.get("TRACK_DAYS", "5"))
+iso = TODAY.isoformat()
+items = track.get("items", [])
+known = {i["id"] for i in items}
+spy_now = price("AMEX:SPY")
+
+def add(src, who, sym, tv, call, why):
+    iid = f"{iso}|{who}|{sym}|{call}"
+    if iid in known or not sym:
+        return
+    known.add(iid)
+    items.append({"id": iid, "date": iso, "src": src, "who": who, "sym": sym, "tv": tv, "call": call,
+                  "why": why[:300], "entry": price(tv), "spy0": spy_now, "verdict": "offen"})
+
+for x in (new.get("feed") or {}).get("ideas", []):
+    add("Claude", "Claude-Idee", x.get("sym"), x.get("tv"), x.get("call"), x.get("why", ""))
+MON = {"jan": 1, "feb": 2, "mär": 3, "apr": 4, "mai": 5, "jun": 6, "jul": 7, "aug": 8, "sep": 9, "okt": 10, "nov": 11, "dez": 12}
+def recent(txt):
+    """Nur Expertenaussagen der letzten 3 Tage erfassen, sonst stimmt der Einstiegskurs nicht."""
+    m = re.match(r"\s*(\d{1,2})\.\s*([A-Za-zä]{3})", txt or "")
+    if not m or m.group(2).lower() not in MON:
+        return False
+    try:
+        d = datetime.date(TODAY.year, MON[m.group(2).lower()], int(m.group(1)))
+    except ValueError:
+        return False
+    return 0 <= (TODAY - d).days <= 3
+
+for x in (new.get("experts") or {}).get("items", []):
+    if not recent(x.get("date")):
+        continue
+    add("Experte", x.get("who", "?"), x.get("sym"), x.get("tv"), x.get("stance"), x.get("why", ""))
+
+fresh = []
+for i in items:
+    if i["verdict"] != "offen":
+        continue
+    # fehlender Einstiegskurs (z. B. Startdaten): jetzt setzen
+    if i.get("entry") is None:
+        i["entry"] = price(i["tv"]); i["spy0"] = i.get("spy0") or spy_now; continue
+    age = (TODAY - datetime.date.fromisoformat(i["date"])).days
+    if age < HORIZON:
+        continue
+    now = price(i["tv"])
+    if now is None or not i["entry"]:
+        continue
+    perf = (now / i["entry"] - 1) * 100
+    spy = ((spy_now / i["spy0"] - 1) * 100) if (spy_now and i.get("spy0")) else 0.0
+    i.update({"now": round(now, 2), "perf": round(perf, 1), "spy": round(spy, 1), "checked": iso})
+    if i["call"] in ("Kauf", "Kaufidee prüfen"):
+        i["verdict"] = "Treffer" if perf > spy else "Fehlschlag"
+    elif i["call"] in ("Skeptisch", "Eher meiden"):
+        i["verdict"] = "Treffer" if perf < spy else "Fehlschlag"
+    else:
+        i["verdict"] = "nicht bewertet"
+    if i["verdict"] in ("Treffer", "Fehlschlag"):
+        fresh.append(i)
+
+# Rückblick durch das Modell: warum lag es richtig oder falsch? Daraus entstehen Lehren.
+if fresh:
+    q = ("Du bist ein ehrlicher Rückblicker. Pro Eintrag: Die Einschätzung, der Zeitraum und das Ergebnis (perf gegen spy, in Prozent). "
+         "Recherchiere per Websuche, was in dem Zeitraum bei der Aktie passiert ist (Nachrichten, Zahlen, Markt). "
+         "Erkläre knapp auf Deutsch (keine langen Gedankenstriche), warum die Einschätzung stimmte oder nicht, und formuliere bei Fehlschlägen eine allgemeine Lehre. "
+         "Unterscheide echte Ursachen von Zufall und sag es, wenn es Zufall oder unklar war. Antworte NUR mit einem JSON-Array aus Objekten "
+         "{id, why, lesson} (lesson leer bei Treffern). Einträge:\n" + json.dumps(
+             [{k: i.get(k) for k in ("id", "who", "sym", "call", "why", "date", "entry", "now", "perf", "spy", "verdict")} for i in fresh],
+             ensure_ascii=False))
+    try:
+        res = jsonof(llm(q, 8000), "[") or []
+    except Exception as e:
+        print("Rückblick fehlgeschlagen:", str(e)[:100]); res = []
+    by = {r.get("id"): r for r in res if isinstance(r, dict)}
+    for i in fresh:
+        r = by.get(i["id"], {})
+        i["post"] = (r.get("why") or "")[:500]
+        if r.get("lesson") and i["verdict"] == "Fehlschlag":
+            track.setdefault("lessons", []).append({"date": iso, "sym": i["sym"], "text": r["lesson"][:300]})
+
+track["items"] = items[-300:]
+track["lessons"] = track.get("lessons", [])[-30:]
+track["updated"] = f"{TODAY.day}. {MONATE[TODAY.month]} {TODAY.year}"
+track["days"] = HORIZON
+new["track"] = track
+
+# Bisherigen Tag ins Archiv verschieben (älteste zuerst, max. 30)
+hist = list(prev.get("history", []))
+if prev.get("date") != new["date"]:
+    hist.append({k: prev.get(k) for k in ("date", "tl", "summary", "indices", "today", "report", "scenarios")})
+new["history"] = hist[-30:]
+json.dump(new, open("data.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+print("data.json aktualisiert für", new["date"])
