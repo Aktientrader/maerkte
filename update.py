@@ -18,7 +18,7 @@ Antworte NUR mit einem JSON-Objekt, ohne Text davor oder danach, mit genau dense
 - indices, drawdown, tl, summary, today (3 bis 4 Punkte), movers (8 Einträge mit Grund), report (5 bis 6 Abschnitte mit je 2 bis 3 Absätzen), scenarios (3), calendar, risks
 - sectors: Liste aller 11 S&P-500-Sektoren (Felder n und p, Veränderung in % im Berichtszeitraum), sectorsNote: Zeitraum und Quelle. Nur belegte Zahlen, sonst leere Liste.
 - experts: Objekt mit note, updated und items. Jeder Eintrag in items hat die Felder who, kind (Analyst, Video, Podcast oder Artikel), sym, tv (Symbol mit Börse, z. B. NASDAQ:NVDA), stance (Kauf, Neutral oder Skeptisch), t (Kursziel als Zahl oder null), date, why, src, url. Nur Einschätzungen, die du in den gesuchten Quellen mit Link belegen kannst, jeden Eintrag mit url. Videos und Podcasts nicht erfinden: nur über Artikel oder Zusammenfassungen belegte Aussagen, paraphrasiert statt zitiert. Bei Anthropic-Bezug den Interessenkonflikt vermerken (Anthropic stellt Claude her).
-- feed: Objekt mit updated, note und den Listen items und ideas. items: 6 bis 8 aktuelle Nachrichten der letzten 24 Stunden aus belegten Quellen (Felder t, src, h, sum, mood = pos, neg oder neu, tk = Liste mit Börsensymbolen wie NASDAQ:NVDA). ideas: 4 bis 6 Aktienideen, die aus diesen Nachrichten folgen (Felder sym, tv, call = Kaufidee prüfen, Beobachten oder Eher meiden, why, risk). Keine Kaufempfehlung, immer ein Risiko nennen. X/Twitter wird nicht ausgewertet, nur Nachrichtenseiten.
+- feed: Objekt mit updated, note und den Listen items und ideas. items: 6 bis 8 aktuelle Nachrichten der letzten 24 Stunden aus belegten Quellen (Felder t, src, h, sum, mood = pos, neg oder neu, prio = 3 sehr wichtig für Anleger, 2 normal, 1 Randthema, höchstens 2 Einträge mit 3, tk = Liste mit Börsensymbolen wie NASDAQ:NVDA). ideas: 4 bis 6 Aktienideen. Wähle die Kandidaten aus, die du nach der Recherche wirklich für am aussichtsreichsten hältst, jede Größe und Börse, nicht nur große bekannte Aktien und nicht nur die Tagesgewinner. Höchstens 1 bis 2 davon Eher meiden. Felder sym, tv (Symbol mit Börse, z. B. NASDAQ:NVDA oder XETR:SAP), call = Kaufidee prüfen, Beobachten oder Eher meiden, why (mit Beleg aus der Recherche), risk. Nutze die Lehren aus früheren Fehlern. Keine Kaufempfehlung, immer ein Risiko nennen. X/Twitter wird nicht ausgewertet, nur Nachrichtenseiten.
 - de: DAX-Überblick mit updated, summary, winners, losers (Felder n, p, why, s mit Symbol wie XETR:SAP), nur belegte Zahlen. news: Weltlage mit updated, note, items (h, reg, dir, what, up, down, tk).
 - longterm, radar, media, videos, ticker: unverändert aus der Vorlage übernehmen
 Erfinde keine Zahlen. Wenn du einen Wert nicht findest, lass ihn weg oder kennzeichne ihn.
@@ -134,7 +134,10 @@ def context():
     hb = heads_block([(n, n, n in de_names) for n in pick])
     if hb:
         parts.append("## URSACHEN: gezielt gesuchte Schlagzeilen zu den größten Gewinnern und Verlierern (nutze sie für das Feld why)\n" + hb)
-    _CTX = "\n\n".join(parts)[:34000]
+    ir = idea_research()
+    if ir:
+        parts.append("## IDEEN-RECHERCHE (gezielte Nachrichtensuche nach Kauf- und Meidekandidaten, beliebige Größe und Börse)\n" + ir)
+    _CTX = "\n\n".join(parts)[:44000]
     return _CTX
 
 NS_NOTE = ("WICHTIG: In diesem Lauf gibt es keine Websuche. Die Daten unten wurden heute automatisch aus offenen Quellen abgerufen "
@@ -161,10 +164,54 @@ def news_for(term, de=False, days=3, n=5):
         print("Nachrichtensuche fehlgeschlagen:", term, str(e)[:60]); return []
 
 def heads_block(items):
-    """items: Liste von (Anzeigename, Suchbegriff, de)."""
+    """items: Liste von (Anzeigename, Suchbegriff, de[, Tage])."""
     with _cf.ThreadPoolExecutor(6) as ex:
-        res = list(ex.map(lambda t: news_for(t[1], t[2]), items))
-    return "\n".join(f"### {nm}\n" + "\n".join(r) for (nm, _, _), r in zip(items, res) if r)
+        res = list(ex.map(lambda t: news_for(t[1], t[2], t[3] if len(t) > 3 else 3, 6 if len(t) > 3 else 5), items))
+    return "\n".join(f"### {t[0]}\n" + "\n".join(r) for t, r in zip(items, res) if r)
+
+
+def tav(query, days=3, n=6):
+    """Rohe Tavily-Nachrichtensuche (nur mit Key). Gibt Zeilen mit Titel, Auszug und Domain zurück."""
+    rq = urllib.request.Request("https://api.tavily.com/search", headers={"content-type": "application/json", "authorization": "Bearer " + TAVILY},
+        data=json.dumps({"query": query, "topic": "news", "days": days, "max_results": n}).encode())
+    with urllib.request.urlopen(rq, timeout=40) as r:
+        out = []
+        for x in json.load(r).get("results", []):
+            dom = urllib.parse.urlparse(x.get("url", "")).netloc.replace("www.", "")
+            out.append(f"- {x.get('title','')} | {' '.join((x.get('content') or '').split())[:300]} ({dom})")
+        return out
+
+IDEA_Q = ["analyst upgrade price target raised stock", "stock earnings beat raises guidance", "undervalued stocks to buy now analysts say",
+          "insider buying stock purchase this week", "stock downgrade cuts guidance shares plunge", "small cap stock breakout contract win",
+          "Aktie Kaufempfehlung Analyst Kursziel angehoben", "Aktie Abstufung Kursziel gesenkt"]
+
+def idea_research():
+    if not TAVILY: return ""
+    with _cf.ThreadPoolExecutor(4) as ex:
+        def one(q):
+            try: return q, tav(q)
+            except Exception as e:
+                print("Ideen-Suche fehlgeschlagen:", q, str(e)[:60]); return q, []
+        res = list(ex.map(one, IDEA_Q))
+    txt = "\n".join(f"### Suche: {q}\n" + "\n".join(l) for q, l in res if l)
+    print("Ideen-Recherche:", sum(len(l) for _, l in res), "Treffer")
+    return txt
+
+
+# ---- Mitteilungen aufs iPad über ntfy (Thema aus Secret NTFY_TOPIC, Unterthemen -tag -ideen -news -track) ----
+NTFY = os.environ.get("NTFY_TOPIC", "").strip()
+_repo = os.environ.get("GITHUB_REPOSITORY", "Aktientrader/maerkte").split("/")
+SITE = f"https://{_repo[0].lower()}.github.io/{_repo[-1]}/"
+
+def push(sub, title, msg, prio=3, tags=None):
+    if not NTFY: return
+    try:
+        body = {"topic": f"{NTFY}-{sub}", "title": title[:120], "message": msg[:900], "priority": prio, "click": SITE}
+        if tags: body["tags"] = tags
+        rq = urllib.request.Request("https://ntfy.sh/", data=json.dumps(body).encode("utf-8"), headers={"content-type": "application/json"})
+        urllib.request.urlopen(rq, timeout=20).read()
+    except Exception as e:
+        print("Mitteilung fehlgeschlagen:", sub, str(e)[:80])
 
 def gemini_models():
     """Reihenfolge der Modelle: Wunschliste, dann weitere verfügbare Flash-Modelle (überlebt abgeschaltete Namen)."""
@@ -351,7 +398,7 @@ if fresh:
              [{k: i.get(k) for k in ("id", "who", "sym", "call", "why", "date", "entry", "now", "perf", "spy", "verdict")} for i in fresh],
              ensure_ascii=False))
     if NOSEARCH:
-        hb = heads_block([(i["sym"], i["sym"], i["tv"].startswith("XETR")) for i in fresh])
+        hb = heads_block([(i["sym"], i["sym"], i["tv"].startswith("XETR"), min(30, max(3, (TODAY - datetime.date.fromisoformat(i["date"])).days + 2))) for i in fresh])
         q = q.replace("Recherchiere per Websuche, was", "Nutze die unten gelieferten Schlagzeilen (keine eigene Suche), was") + ("\n\nSchlagzeilen zu den Aktien (Quelle: Nachrichtensuche, letzte Tage):\n" + hb if hb else "\n\nEs liegen keine Schlagzeilen vor: sag bei der Ursache offen, dass sie nicht belegt ist.")
     try:
         res = jsonof(llm(q, 8000), "[") or []
@@ -378,3 +425,21 @@ new["history"] = hist[-30:]
 new["meta"] = {**USED, "run": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")}
 json.dump(new, open("data.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print("data.json aktualisiert für", new["date"])
+
+# ---- Mitteilungen senden ----
+try:
+    pf = prev.get("feed") or {}
+    nf = new.get("feed") or {}
+    old_ideas = {(x.get("sym") or "").upper() for x in pf.get("ideas", [])}
+    old_heads = {x.get("h") for x in pf.get("items", [])}
+    push("tag", "Märkte: " + str(new.get("date", "")), str(new.get("tl") or new.get("summary") or "Neue Analyse ist da."), 3, ["chart_with_upwards_trend"])
+    for x in [x for x in nf.get("ideas", []) if (x.get("sym") or "").upper() not in old_ideas][:4]:
+        push("ideen", f"Idee: {x.get('sym')} ({x.get('call')})", f"{x.get('why','')}\nRisiko: {x.get('risk','')}", 3, ["bulb"])
+    for x in [x for x in nf.get("items", []) if x.get("prio") == 3 and x.get("h") not in old_heads][:3]:
+        push("news", str(x.get("h", "Wichtige Nachricht")), str(x.get("sum", "")), 4, ["rotating_light"])
+    for i in fresh:
+        push("track", f"{i.get('verdict')}: {i.get('sym')} ({i.get('call')})", f"{i.get('perf')} % gegen Markt {i.get('spy')} % seit {i.get('date')}", 3, ["white_check_mark" if i.get("verdict") == "Treffer" else "x"])
+    print("Mitteilungen:", "gesendet" if NTFY else "aus (NTFY_TOPIC fehlt)")
+except Exception as e:
+    print("Mitteilungen übersprungen:", str(e)[:100])
+
