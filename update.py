@@ -132,7 +132,7 @@ def context():
 NS_NOTE = ("WICHTIG: In diesem Lauf gibt es keine Websuche. Die Daten unten wurden heute automatisch aus offenen Quellen abgerufen "
            "und sind deine einzige Faktenbasis. Ersetze jedes 'Recherchiere per Websuche' durch dieses Material. Nenne nur Zahlen und Ereignisse, "
            "die dort stehen. Was nicht belegt ist, lässt du weg oder markierst du als 'nicht belegt'. Experten, Videos und Podcasts: nur übernehmen, "
-           "was aus den Schlagzeilen hervorgeht, sonst die Vorlage unverändert lassen. Gewinner und Verlierer wählst du aus den Körben.\n\n")
+           "was aus den Schlagzeilen hervorgeht, sonst die Vorlage unverändert lassen. Gewinner und Verlierer wählst du aus den Körben. Das Feld date ist der Handelstag aus dem Wert 'Stand' der Indizes (mit Wochentag, z. B. 'Montag, 7. Dezember 2026'), nicht das heutige Datum.\n\n")
 
 def gemini_models():
     """Reihenfolge der Modelle: Wunschliste, dann weitere verfügbare Flash-Modelle (überlebt abgeschaltete Namen)."""
