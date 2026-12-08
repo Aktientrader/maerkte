@@ -38,22 +38,30 @@ _CTX = None
 UA = {"User-Agent": "Mozilla/5.0 (compatible; maerkte-update)"}
 
 def _get(u, to=25):
+    u = urllib.parse.quote(u, safe=":/?&=+%~,;@!$*()'-._#")
     with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=to) as r:
         return r.read().decode("utf-8", "ignore")
+
+def _closed(rows):
+    """Lässt den heutigen, noch laufenden Handelstag weg (US-Schluss 21 Uhr UTC), damit nur Schlusskurse zählen."""
+    now = datetime.datetime.now(datetime.timezone.utc)
+    if now.hour < 21 and rows and rows[-1][0] == now.date().isoformat():
+        return rows[:-1]
+    return rows
 
 def _closes_yahoo(sym):
     d = json.loads(_get("https://query1.finance.yahoo.com/v8/finance/chart/" + urllib.parse.quote(sym) + "?range=10d&interval=1d"))
     r = d["chart"]["result"][0]
     ts, cl = r["timestamp"], r["indicators"]["quote"][0]["close"]
     rows = [(datetime.date.fromtimestamp(t).isoformat(), c) for t, c in zip(ts, cl) if c is not None]
-    return rows
+    return _closed(rows)
 
 def _closes_stooq(sym):
     rows = []
     for ln in csv.DictReader(io.StringIO(_get("https://stooq.com/q/d/l/?s=" + urllib.parse.quote(sym) + "&i=d"))):
         try: rows.append((ln["Date"], float(ln["Close"])))
         except Exception: pass
-    return rows
+    return _closed(rows)
 
 def _quote(item):
     name, ys, ss = item
@@ -79,8 +87,7 @@ Q_DE = [(n, s + ".DE", s.lower() + ".de") for n, s in (("SAP", "SAP"), ("Siemens
         ("BMW", "BMW"), ("Volkswagen", "VOW3"), ("BASF", "BAS"), ("Bayer", "BAYN"), ("Adidas", "ADS"), ("Dt. Bank", "DBK"), ("Infineon", "IFX"),
         ("Munich Re", "MUV2"), ("Rheinmetall", "RHM"))]
 
-FEEDS = [("Yahoo Finance", "https://finance.yahoo.com/news/rssindex"),
-         ("CNBC Märkte", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"),
+FEEDS = [("CNBC Märkte", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"),
          ("MarketWatch", "https://feeds.content.dowjones.io/public/rss/mw_topstories"),
          ("Tagesschau Wirtschaft", "https://www.tagesschau.de/wirtschaft/index~rss2.xml"),
          ("Google News Wall Street", "https://news.google.com/rss/search?q=Wall+Street+stocks+when:1d&hl=en-US&gl=US&ceid=US:en"),
