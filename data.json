@@ -1,177 +1,177 @@
 {
- "date": "Mittwoch, 9. Dezember 2026",
- "updated": "10. Dezember 2026",
+ "date": "Donnerstag, 10. Dezember 2026",
+ "updated": "11. Dezember 2026",
  "indices": [
   {
    "n": "S&P 500",
-   "v": "7258.07",
-   "p": 0.01
+   "v": "7046.57",
+   "p": -2.91
   },
   {
    "n": "Nasdaq Composite",
-   "v": "24063.38",
-   "p": 0.16
+   "v": "23334.34",
+   "p": -3.03
   },
   {
    "n": "Dow Jones",
-   "v": "50735.17",
-   "p": -0.01
+   "v": "49148.59",
+   "p": -3.13
   },
   {
    "n": "Nasdaq 100",
-   "v": "26852.44",
-   "p": 0.6
+   "v": "25980.12",
+   "p": -3.25
   }
  ],
  "drawdown": {
   "name": "Nasdaq 100",
   "record": 31224.47,
-  "close": 26852.44,
+  "close": 25980.12,
   "recordDate": "nicht belegt"
  },
- "summary": "Die US-Börsen schlossen am 9. Dezember 2026 nahezu unverändert. Der S&P 500 stieg minimal um 0,01 %, der Nasdaq Composite um 0,16 % und der Nasdaq 100 um 0,60 %, während der Dow Jones um 0,01 % nachgab. Auslöser für die Kursschwankungen war die Zinsentscheidung der US-Notenbank Fed, die den Leitzins um 25 Basispunkte anhob und Signale für weitere Zinserhöhungen im Jahr 2027 sendete.",
- "tl": "Die US-Notenbank Fed hebt die Leitzinsen weiter an und dämpft Erwartungen an baldische Zinssenkungen. Während Halbleiterwerte wie AMD und Intel deutlich zulegten, gerieten Softwaretitel wie Adobe und Microsoft unter Druck.",
+ "summary": "Die US-Börsen erlebten am 10. Dezember 2026 einen schweren Ausverkauf. Der Dow Jones stürzte um über 1500 Punkte (-3,13 %) ab und schloss unter der Marke von 50.000 Zählern. Auch der S&P 500 (-2.91 %) und der Nasdaq Composite (-3.03 %) verzeichneten deutliche Verluste. Hauptauslöser waren die hawkische Zinsentscheidung der US-Notenbank Fed mit Ausblick auf weitere Zinsschritte 2027 sowie wachsende Ängste bezüglich der KI-Finanzierung und erneuter Hürden bei Exportkontrollen.",
+ "tl": "Ein Zinsschock der Fed und wachsende Sorgen um die Schuldenfinanzierung im KI-Sektor lösten an der Wall Street einen Ausverkauf aus. Der Dow Jones fiel um mehr als 1.500 Punkte, während Halbleiterwerte wie Intel, AMD und Nvidia besonders kräftig einbrachen.",
  "today": [
   {
-   "h": "US-Notenbank Fed hebt Leitzinsen an",
-   "x": "Die Federal Reserve erhöhte den Leitzins um 0,25 Prozentpunkte und kündigte einen weiterhin strikten Kurs zur Bekämpfung der Inflation an."
+   "h": "Wall-Street-Ausverkauf nach Fed-Zinsschock",
+   "x": "Die Zinserhöhung der US-Notenbank und der Ausblick auf ein höheres Zinsniveau für 2027 dämpften die Erwartungen der Anleger und lösten breiten Verkaufsdruck aus."
   },
   {
-   "h": "Gewinne im Halbleitersektor",
-   "x": "AMD (+4,51 %), Intel (+3,97 %), Nvidia (+2,28 %) und Broadcom verzeichneten Zuwächse, gestützt von starken Prognosen im Bereich KI-Chips."
+   "h": "Sorgen um KI-Schulden und Halbleiter-Exporte",
+   "x": "Ein Nvidia-Partner stoppt den Bau eines Rechenzentrums, während die politische Debatte um Chinas Halbleiter-Exporte den gesamten Chipsektor belastet."
   },
   {
-   "h": "Druck auf Software- und Big-Tech-Aktien",
-   "x": "Microsoft (-3,98 %), Salesforce (-4,70 %), Adobe (-5,66 %) und Tesla (-4,30 %) verzeichneten nach verhaltenen Branchennews und Ausblicken spürbare Abgaben."
+   "h": "Strengere Notenbank-Linie belastet Tech-Bewertungen",
+   "x": "Experten wie DoubleLine-CEO Jeffrey Gundlach warnten vor Anzeichen einer Kreditverschlechterung, was insbesondere hoch bewerteten Technologie-Aktien zusetzte."
   }
  ],
  "movers": [
   {
-   "s": "NASDAQ:AMD",
-   "n": "AMD",
-   "p": 4.51,
-   "why": "Starke Nachfrage nach Instinct AI-Beschleunigern stützt den Kurs trotz regulatorischer Diskussionen."
+   "s": "NASDAQ:AVGO",
+   "n": "Broadcom",
+   "p": 1.99,
+   "why": "Broadcom verzeichnete stärkere Quartalszahlen als erwartet und profitierte von einer Verdopplung der Umsätze im KI-Chip-Bereich."
+  },
+  {
+   "s": "NASDAQ:NFLX",
+   "n": "Netflix",
+   "p": 0.08,
+   "why": "Relativ stabil in einem von Kursverlusten geprägten Gesamtmarkt."
   },
   {
    "s": "NASDAQ:INTC",
    "n": "Intel",
-   "p": 3.97,
-   "why": "Erholung und positive Impulse im breiteren US-Halbleitersektor."
+   "p": -7.42,
+   "why": "Branchenweiter Ausverkauf bei Halbleitern im Zuge schwacher KI-Finanzierungssignale."
+  },
+  {
+   "s": "NASDAQ:AMD",
+   "n": "AMD",
+   "p": -6.94,
+   "why": "Erhöhter Druck durch Diskussionen über US-Exportkontrollen Richtung China und Sorgen um KI-Investitionen."
   },
   {
    "s": "NASDAQ:NVDA",
    "n": "NVIDIA",
-   "p": 2.28,
-   "why": "Einreichung des lang erwarteten 10-Q-Quartalsberichts beendete die fünftägige Verlustserie."
+   "p": -5.46,
+   "why": "NVIDIA büßte erhebliche Marktkapitalisierung ein, belastet durch die Kongress-Aussage von CEO Huang und Befürchtungen bezüglich Strafen wegen Taiwan-Lieferungen."
   },
   {
-   "s": "NYSE:ORCL",
-   "n": "Oracle",
-   "p": 2.23,
-   "why": "Gegenbewegung nach vorangegangenen Verlusten und Diskussionen um KI-Infrastrukturinvestitionen."
+   "s": "NASDAQ:PLTR",
+   "n": "Palantir",
+   "p": -4.0,
+   "why": "Sektorweiter Rückzug aus KI- und Softwaretiteln nach steigenden Zinsängsten."
   },
   {
-   "s": "NASDAQ:ADBE",
-   "n": "Adobe",
-   "p": -5.66,
-   "why": "Ein enttäuschender Umsatz- und Wachstumsausblick belastete die Aktie schwer."
+   "s": "NYSE:UNH",
+   "n": "UnitedHealth",
+   "p": -3.8,
+   "why": "Breiter Marktverlust erfasste auch Schwergewichte im Gesundheitssektor."
   },
   {
-   "s": "NYSE:CRM",
-   "n": "Salesforce",
-   "p": -4.7,
-   "why": "Anhaltender Druck auf den Softwaresektor nach schwachen Branchen-Indikatoren."
-  },
-  {
-   "s": "NASDAQ:TSLA",
-   "n": "Tesla",
-   "p": -4.3,
-   "why": "Anhaltende Abgaben nach dem Scheitern der Fusionsgespräche mit SpaceX."
-  },
-  {
-   "s": "NASDAQ:MSFT",
-   "n": "Microsoft",
-   "p": -3.98,
-   "why": "Befürchtungen bezüglich Cybersicherheit und neue Cloud-Regulierungen in Europa belasten den Wert."
+   "s": "NASDAQ:GOOGL",
+   "n": "Alphabet",
+   "p": -3.74,
+   "why": "Technologiewerte gaben nach den hawkischen Zinsentscheidungen der Fed flächendeckend nach."
   }
  ],
  "report": [
   {
-   "h": "Marktlage und Fed-Entscheidung",
+   "h": "Zinsschock und KI-Sorgen belasten US-Märkte",
    "p": [
-    "Am 9. Dezember 2026 erlebten die US-Aktienmärkte einen von Kursschwankungen geprägten Handelstag. Der S&P 500 schloss nahezu unverändert bei 7258,07 Punkten (+0,01 %), während der Nasdaq Composite um 0,16 % auf 24063,38 Punkte zulegte. Der Dow Jones fiel geringfügig um 0,01 % auf 50735,17 Punkte. Der Volatilitätsindex VIX verzeichnete einen Rückgang um 5,04 % auf 20,73 Punkte.",
-    "Hauptthema des Tages war der Zinsentscheid der US-Notenbank Federal Reserve. Die Notenbank hob den Leitzins um 25 Basispunkte an und signalisierte, dass im Jahr 2027 weitere Erhöhungen erforderlich sein könnten, um die Inflation nachhaltig zu bändigen. Fed-Chef Kevin Warsh betonte, dass die Fed Marktprüfungen standhalten werde."
+    "Am 10. Dezember 2026 erlebten die US-Aktienmärkte einen der schwersten Handelstage der letzten Monate. Der Dow Jones Index fiel um 3,13 % auf 49148,59 Punkte und verlor dabei über 1.500 Zähler. Der S&P 500 sackte um 2,91 % auf 7046,57 Punkte ab, während der Nasdaq Composite um 3,03 % auf 23334,34 Punkte nachgab. Der Volatilitätsindex VIX schoss um 26,53 % auf 26,23 Punkte hoch.",
+    "Auslöser der Verkaufswelle war die Nachwirkung der Leitzinserhöhung der US-Notenbank Federal Reserve unter Fed-Chef Kevin Warsh sowie die Ankündigung, die Zinsen auch 2027 auf einem höheren Niveau zu halten. Marktexperten wie Jeffrey Gundlach von DoubleLine warnten vor deutlichen Anzeichen einer Kreditverschlechterung."
    ]
   },
   {
-   "h": "Sektoren und Einzelwerte",
+   "h": "Druck auf Tech-Giganten und Halbleiterbranche",
    "p": [
-    "Der Rohstoffsektor (XLB +1,27 %) und der Industriesektor (XLI +1,09 %) führten die Sektor-Gewinner an, gefolgt vom Technologiesektor (XLK +0,83 %). Auf der Kehrseite gaben Gesundheitswerte (XLV -0,70 %) und Basiskonsumgüter (XLP -0,64 %) nach.",
-    "Unter den Einzelwerten stachen Halbleiteraktien positiv hervor. AMD legte um 4,51 % zu, Intel stieg um 3,97 % und Nvidia verzeichnete ein Plus von 2,28 %, nachdem das Unternehmen seinen 10-Q-Bericht fristgerecht einreichen konnte. Demgegenüber gerieten Softwareaktien stark unter Druck: Adobe fiel um 5,66 % wegen enttäuschender Ausblicke, Salesforce verlor 4,70 % und Microsoft büßte 3,98 % ein."
+    "Sämtliche S&P-500-Sektoren schlossen im Minus, angeführt von Technologie (XLK -4,15 %), Rohstoffen (XLB -3,92 %) und Industrie (XLI -3,63 %). Besonders stark geriet die Halbleiterbranche unter Verkaufsdruck: Intel verlor 7,42 %, AMD büßte 6,94 % ein und NVIDIA gab um 5,46 % nach.",
+    "Zusätzlich belasteten Nachrichten über die Absage des Baus eines Rechenzentrums durch einen Nvidia-Partner und Aussagen von NVIDIA-CEO Jensen Huang vor dem US-Kongress bezüglich potenzieller Strafen bei Taiwan-Lieferungen und Maßnahmen gegen Chip-Schmuggel die Stimmung."
    ]
   },
   {
-   "h": "Lage in Deutschland und Makroökonomie",
+   "h": "Auswirkungen auf Europa und Konjunkturaussichten",
    "p": [
-    "Der deutsche Leitindex DAX zeigte sich robust und legte um 0,84 % auf 25975,26 Punkte zu. Dies geschah trotz einer neuerlichen Gewinnwarnung des Automobilherstellers Volkswagen und der Aussicht auf ein weiterhin hohes Zinsniveau in den USA.",
-    "Unterdessen senkte das Deutsche Institut für Wirtschaftsforschung (DIW) seine Wachstumsprognose für Deutschland und verwies auf anhaltend hohe Energiepreise und hohe Zinsen als Bremsfaktoren für die Erholung."
+    "Der schwache Handel an der Wall Street strahlt auch auf die europäischen Börsen aus. Der DAX hatte am 10. Dezember bereits mit einem Minus von 1,43 % bei 25605,05 Punkten geschlossen, wobei für den Folgetag tiefere Verluste signalisiert werden.",
+    "US-Präsident Donald Trump kritisierte die Zinsentscheidung der Notenbank scharf und stellte gleichzeitig eine Verlängerung der Zollpause im Handelsstreit mit China in Aussicht, um weitere Gespräche mit Präsident Xi Jinping zu führen."
    ]
   }
  ],
  "scenarios": [
   {
-   "t": "Hawkish-Geldpolitik belastet Bewertung von Wachstumsaktien",
-   "x": "Sollte die US-Notenbank 2027 weitere Zinsanhebungen durchsetzen, könnten hoch bewertete Tech-Titel erneut unter Verkaufsdruck geraten."
+   "t": "Anhaltender Zinsschock dämpft Tech-Bewertungen",
+   "x": "Sollten die Anleiherenditen wegen der restriktiven Fed-Politik hoch bleiben, drohen hoch bewerteten Technologie- und KI-Aktien weitere Abgaben."
   },
   {
-   "t": "KI-Infrastrukturnachfrage stützt Chip-Sektor",
-   "x": "Starke Umsatzzahlen und hohe Nachfrage nach KI-Prozessoren bei Broadcom und Nvidia könnten den Halbleiterbereich weiter antreiben."
+   "t": "Entlastung durch Beilegung der Handelsstreitigkeiten",
+   "x": "Eine Verlängerung der Zollpause zwischen den USA und China könnte die globalen Markt- und Lieferkettenbedingungen vorübergehend stabilisieren."
   },
   {
-   "t": "Kaufkraftschwäche hemmt europäische Erholung",
-   "x": "Hohe Zinsen und Energiepreise könnten das Wachstum in Deutschland und dem Euroraum weiter dämpfen."
+   "t": "Kreditrisiken im KI-Infrastruktursektor",
+   "x": "Wenn die Finanzierungskosten für Rechenzentren und KI-Hardware weiter steigen, könnten Investitionen in KI-Projekte zurückgefahren werden."
   }
  ],
  "calendar": [
   {
-   "d": "Do, 10. Dez. 2026",
-   "t": "Geschäftszahlen und Ausblick von Broadcom"
-  },
-  {
-   "d": "Do, 10. Dez. 2026",
-   "t": "Veröffentlichung von US-Erstanträgen auf Arbeitslosenhilfe"
-  },
-  {
    "d": "Fr, 11. Dez. 2026",
-   "t": "Frist für US-Haushaltsbeschluss zur Vermeidung eines Shutdowns"
+   "t": "Frist für US-Haushaltsbeschluss zur Vermeidung eines Government Shutdowns"
+  },
+  {
+   "d": "Mo, 14. Dez. 2026",
+   "t": "Veröffentlichung weiterer Konjunktur- und Inflationsdaten in den USA"
+  },
+  {
+   "d": "Januar 2027",
+   "t": "Ablauf der aktuellen Frist im US-China-Zollstreit"
   }
  ],
  "risks": [
-  "Anhaltender Inflationsdruck führt zu weiteren Leitzinserhöhungen durch die Fed.",
-  "Geopolitische Risiken und Umwege in der internationalen Luftfahrt belasten Lieferketten.",
-  "Schwache Geschäftsaussichten im Softwaresektor beeinträchtigen die Stimmung im Tech-Bereich."
+  "Höhere Leitzinsen belasten die Kreditfinanzierung von KI-Großprojekten.",
+  "Mögliche Strafen und Beschränkungen bei Halbleiter-Lieferungen nach Taiwan und China.",
+  "Zunehmende Kreditverschlechterung im breiteren Unternehmenssektor laut Finanzexperten."
  ],
  "radar": [
   {
    "s": "NASDAQ:NVDA",
    "n": "NVIDIA",
-   "th": "Einreichung des 10-Q-Berichts stoppt fünftägige Verlustserie.",
-   "src": "MarketWatch, 10. Dez. 2026",
-   "r": "Warnung vor hoher Aktienvolatilität und Rechtsrisiken."
+   "th": "Kurssturz nach Kongress-Anhörung und Sorgen um Taiwan-Lieferungen.",
+   "src": "Tagesschau / MarketWatch, 10. Dez. 2026",
+   "r": "Regulatorische Hürden und Verlust an Marktkapitalisierung."
   },
   {
-   "s": "NASDAQ:ADBE",
-   "n": "Adobe",
-   "th": "Einbruch um 5,66 % nach enttäuschender Umsatzprognose.",
-   "src": "MarketWatch, 10. Dez. 2026",
-   "r": "Nachlassende Dynamik im Software-Wachstum."
+   "s": "NYSE:GME",
+   "n": "GameStop",
+   "th": "Einbruch um 13 % nach Vorschlag zur Verdopplung der Aktienanzahl.",
+   "src": "MarketWatch, 11. Dez. 2026",
+   "r": "Verwässerungsrisiko für Altaktionäre."
   },
   {
-   "s": "NASDAQ:MSFT",
-   "n": "Microsoft",
-   "th": "Verlust von 3,98 % durch Cybersicherheits-Sorgen und EU-Regulierung.",
-   "src": "MarketWatch, 9. Dez. 2026",
-   "r": "Langsamer als erwartetes Wachstum bei Cloud- und KI-Diensten."
+   "s": "NASDAQ:COST",
+   "n": "Costco",
+   "th": "Nutzung von Zoll-Rückerstattungen zur Preissenkung bei Steaks und Kaffee.",
+   "src": "MarketWatch, 10. Dez. 2026",
+   "r": "Auslaufen der positiven Effekte aus Tariff-Refunds."
   }
  ],
  "media": {
@@ -211,114 +211,146 @@
  "sectors": [
   {
    "n": "Technologie XLK",
-   "p": 0.83
+   "p": -4.15
   },
   {
    "n": "Finanzen XLF",
-   "p": -0.3
+   "p": -2.72
   },
   {
    "n": "Gesundheit XLV",
-   "p": -0.7
+   "p": -2.27
   },
   {
    "n": "Energie XLE",
-   "p": 0.26
+   "p": -1.64
   },
   {
    "n": "Zyklischer Konsum XLY",
-   "p": -0.41
+   "p": -2.01
   },
   {
    "n": "Basiskonsum XLP",
-   "p": -0.64
+   "p": -1.62
   },
   {
    "n": "Industrie XLI",
-   "p": 1.09
+   "p": -3.63
   },
   {
    "n": "Versorger XLU",
-   "p": 0.0
+   "p": -1.92
   },
   {
    "n": "Immobilien XLRE",
-   "p": 0.29
+   "p": -1.88
   },
   {
    "n": "Rohstoffe XLB",
-   "p": 1.27
+   "p": -3.92
   },
   {
    "n": "Kommunikation XLC",
-   "p": -0.38
+   "p": -1.63
   }
  ],
- "sectorsNote": "1-Tages-Veränderung der S&P-500-Sektor-ETFs am 9. Dezember 2026.",
+ "sectorsNote": "1-Tages-Veränderung der S&P-500-Sektor-ETFs am 10. Dezember 2026.",
  "experts": {
-  "note": "Zusammengestellt aus aktuellen Analystenberichten vom 9. und 10. Dezember 2026.",
-  "updated": "10. Dezember 2026",
+  "note": "Ausgewählte Analysten-Bewertungen aus aktuellen Marktberichten vom 8. bis 10. Dezember 2026.",
+  "updated": "11. Dezember 2026",
   "items": [
    {
-    "who": "Evercore ISI",
+    "who": "Bank of America",
     "kind": "Analyst",
-    "sym": "AAPL",
-    "tv": "NASDAQ:AAPL",
+    "sym": "RBLX",
+    "tv": "NYSE:RBLX",
     "stance": "Kauf",
-    "t": 380.0,
+    "t": 80.0,
+    "date": "8. Dezember 2026",
+    "why": "Hochstufung von Neutral auf Buy und Anhebung des Kursziels von 48 USD auf 80 USD.",
+    "src": "TradingTips",
+    "url": "https://tradingtips.com"
+   },
+   {
+    "who": "Tigress Financial",
+    "kind": "Analyst",
+    "sym": "DIS",
+    "tv": "NYSE:DIS",
+    "stance": "Kauf",
+    "t": 170.0,
     "date": "10. Dezember 2026",
-    "why": "Bekräftigung der Einstufung Outperform und des Kursziels von 380 USD aufgrund starker Nachfragesignale.",
+    "why": "Bekräftigung der Buy-Einstufung und Anhebung des Kursziels auf 170 USD gestützt auf Gewinnwachstum.",
+    "src": "Yahoo Finance",
+    "url": "https://finance.yahoo.com"
+   },
+   {
+    "who": "Guggenheim",
+    "kind": "Analyst",
+    "sym": "ASO",
+    "tv": "NASDAQ:ASO",
+    "stance": "Kauf",
+    "t": 70.0,
+    "date": "10. Dezember 2026",
+    "why": "Anhebung des Kursziels auf 70 USD bei Aufrechterhaltung der Kaufempfehlung.",
     "src": "Investing.com",
     "url": "https://investing.com"
-   },
-   {
-    "who": "Citi",
-    "kind": "Analyst",
-    "sym": "PHM",
-    "tv": "NYSE:PHM",
-    "stance": "Kauf",
-    "t": 161.0,
-    "date": "9. Dezember 2026",
-    "why": "Hochstufung auf Buy und Anhebung des Kursziels von 127 USD auf 161 USD.",
-    "src": "Moomoo",
-    "url": "https://moomoo.com"
-   },
-   {
-    "who": "UBS",
-    "kind": "Analyst",
-    "sym": "AXTA",
-    "tv": "NYSE:AXTA",
-    "stance": "Kauf",
-    "t": 45.0,
-    "date": "9. Dezember 2026",
-    "why": "Hochstufung von Neutral auf Buy und Anhebung des Kursziels von 36 USD auf 45 USD.",
-    "src": "Benzinga",
-    "url": "https://benzinga.com"
    },
    {
     "who": "Goldman Sachs",
     "kind": "Analyst",
-    "sym": "HRL",
-    "tv": "NYSE:HRL",
+    "sym": "TGT",
+    "tv": "NYSE:TGT",
+    "stance": "Skeptisch",
+    "t": null,
+    "date": "10. Dezember 2026",
+    "why": "Abstufung auf Sell und Senkung des Kursziels aufgrund von Margensorgen.",
+    "src": "Proactive Investors",
+    "url": "https://proactiveinvestors.com"
+   },
+   {
+    "who": "Bernstein",
+    "kind": "Analyst",
+    "sym": "ADBE",
+    "tv": "NASDAQ:ADBE",
     "stance": "Neutral",
-    "t": 21.0,
-    "date": "9. Dezember 2026",
-    "why": "Abstufung von Buy auf Neutral und Senkung des Kursziels auf 21 USD wegen verfehlter Q4-Zahlen und schwacher Prognose.",
-    "src": "Investing.com",
-    "url": "https://investing.com"
+    "t": 215.0,
+    "date": "10. Dezember 2026",
+    "why": "Abstufung auf Market Perform und Senkung des Kursziels von 373 USD auf 215 USD nach schwacher Umsatzprognose.",
+    "src": "Yahoo Finance",
+    "url": "https://finance.yahoo.com"
    }
   ]
  },
  "feed": {
-  "updated": "10. Dezember 2026",
-  "note": "Aktuelle Nachrichten zusammengestellt aus internationalen Börsenmedien.",
+  "updated": "11. Dezember 2026",
+  "note": "Aktuelle Marktnachrichten aus Belegquellen der letzten 24 Stunden.",
   "items": [
    {
-    "t": "9. Dec 2026",
-    "src": "CNBC",
-    "h": "Fed raises interest rates by a quarter point",
-    "sum": "Die Federal Reserve erhöht die Leitzinsen um 25 Basispunkte und deutet weitere Zinsschritte für 2027 an.",
+    "t": "11. Dec 2026",
+    "src": "MarketWatch",
+    "h": "GameStop’s stock drops 13% after proposal to double share count",
+    "sum": "GameStop plant eine massive Kapitalerhöhung, deren Erlöse unter anderem für eine Übernahme von eBay genutzt werden könnten.",
     "mood": "neg",
+    "tk": [
+     "NYSE:GME"
+    ],
+    "prio": 2
+   },
+   {
+    "t": "10. Dec 2026",
+    "src": "CNBC",
+    "h": "Anthropic CEO Dario Amodei named Time Person of the Year",
+    "sum": "Prognosemärkte lagen falsch: Anthropic-Chef Dario Amodei wurde zur Time Person of the Year gekürt. (Hinweis: Anthropic stellt Claude her).",
+    "mood": "neu",
+    "tk": [],
+    "prio": 1
+   },
+   {
+    "t": "10. Dec 2026",
+    "src": "Tagesschau",
+    "h": "Trump will Zollpause mit China verlängern",
+    "sum": "US-Präsident Trump stellt eine Verlängerung der im Januar auslaufenden Zollpause im Handelsstreit mit China in Aussicht.",
+    "mood": "pos",
     "tk": [
      "FOREXCOM:SPXUSD"
     ],
@@ -327,194 +359,145 @@
    {
     "t": "10. Dec 2026",
     "src": "MarketWatch",
-    "h": "Broadcom expects revenue to double on AI chip demand",
-    "sum": "Broadcom veröffentlicht einen optimistischen Ausblick nach einem Anstieg der KI-Chip-Umsätze um 245 %.",
+    "h": "Costco uses tariff refunds to cut prices on steaks and coffee",
+    "sum": "Costco setzt erhaltene Zoll-Rückerstattungen in Höhe von 489 Mio. USD gezielt zur Preissenkung im Sortiment ein.",
     "mood": "pos",
     "tk": [
-     "NASDAQ:AVGO"
-    ],
-    "prio": 3
-   },
-   {
-    "t": "10. Dec 2026",
-    "src": "MarketWatch",
-    "h": "Adobe falls on weak outlook",
-    "sum": "Enttäuschende Umsatzprognosen setzen die Aktie von Adobe und den gesamten Softwaresektor unter Druck.",
-    "mood": "neg",
-    "tk": [
-     "NASDAQ:ADBE"
+     "NASDAQ:COST"
     ],
     "prio": 2
    },
    {
     "t": "10. Dec 2026",
-    "src": "MarketWatch",
-    "h": "Nvidia files 10-Q, warns of stock volatility",
-    "sum": "Nvidia reicht die Quartalsbilanz nach Fristverlängerung ein, weist aber auf potenzielle Kursvolatilität hin.",
+    "src": "Tagesschau",
+    "h": "Mercedes-Beschäftigte stimmen Lohnverzicht zu",
+    "sum": "Mitarbeiter und Aufsichtsrat von Mercedes gaben grünes Licht für das Zukunftspaket und weichen befristet von der 35-Stunden-Woche ab.",
     "mood": "neu",
     "tk": [
-     "NASDAQ:NVDA"
+     "XETR:MBG"
     ],
     "prio": 2
    },
    {
-    "t": "9. Dec 2026",
-    "src": "CNBC",
-    "h": "Jamie Dimon, David Solomon attend White House AI security meeting",
-    "sum": "Top-Manager von Wall-Street-Banken treffen sich im Weißen Haus zu Beratungen über KI-Sicherheit.",
-    "mood": "pos",
-    "tk": [
-     "NYSE:JPM"
-    ],
-    "prio": 2
-   },
-   {
-    "t": "9. Dec 2026",
+    "t": "10. Dec 2026",
     "src": "Tagesschau",
-    "h": "DIW erwartet weniger Wachstum für Deutschland",
-    "sum": "Das DIW senkt seine Konjunkturprognose für Deutschland wegen hoher Energiepreise und Zinsen.",
+    "h": "Anklage fordert 13 Jahre Haft für Ex-Wirecard-Chef Braun",
+    "sum": "Im Wirecard-Prozess fordert die Staatsanwaltschaft 13 Jahre Haft für den früheren Vorstandschef Markus Braun.",
     "mood": "neg",
-    "tk": [
-     "XETR:DAX"
-    ],
+    "tk": [],
     "prio": 2
    }
   ],
   "ideas": [
    {
-    "sym": "AVAV",
-    "tv": "NASDAQ:AVAV",
+    "sym": "DIS",
+    "tv": "NYSE:DIS",
     "call": "Kaufidee prüfen",
-    "why": "AeroVironment übertraf im zweiten Quartal die Erwartungen deutlich und hob die Jahresprognose für Umsatz und Gewinn an.",
-    "risk": "Rüstungstitel unterliegen politischen und budgetären Schwankungen."
+    "why": "Tigress Financial bekräftigte die Kaufempfehlung und hob das Kursziel von 136 USD auf 170 USD an.",
+    "risk": "Möglicher Druck auf Konsumausgaben in Erlebnisparks und Streaming-Konkurrenz."
    },
    {
-    "sym": "AXTA",
-    "tv": "NYSE:AXTA",
+    "sym": "ASO",
+    "tv": "NASDAQ:ASO",
     "call": "Kaufidee prüfen",
-    "why": "UBS stufte Axalta Coating Systems von Neutral auf Buy hoch und hob das Kursziel auf 45 USD an.",
-    "risk": "Abhängigkeit von der globalen Fahrzeugproduktion und Rohstoffpreisen."
+    "why": "Guggenheim erhöhte das Kursziel auf 70 USD bei anhaltender Buy-Einstufung.",
+    "risk": "Abhängigkeit von der US-Konsumstimmung im Sport- und Freizeitbereich."
    },
    {
-    "sym": "PHM",
-    "tv": "NYSE:PHM",
+    "sym": "AVGO",
+    "tv": "NASDAQ:AVGO",
     "call": "Kaufidee prüfen",
-    "why": "Citi hob die Einstufung für PulteGroup auf Buy an und steigerte das Kursziel deutlich von 127 auf 161 USD.",
-    "risk": "Steigende Hypothekenzinsen könnten den US-Häusermarkt weiter belasten."
+    "why": "Morningstar stuft die Aktie als unterbewertet ein und vergibt ein 5-Sterne-Rating dank starkem KI-Umsatzwachstum.",
+    "risk": "Hohe Bewertungs- und Margebedenken im Halbleitermarkt bei Zinserhöhungen."
    },
    {
-    "sym": "HRL",
-    "tv": "NYSE:HRL",
+    "sym": "TGT",
+    "tv": "NYSE:TGT",
     "call": "Eher meiden",
-    "why": "Goldman Sachs stufte Hormel Foods auf Neutral ab und senkte das Kursziel nach schwachen Erträgen und hoher Kostenbelastung.",
-    "risk": "Eine rasche Erholung der Rohstoffmarge könnte den Kurs stützen."
+    "why": "Goldman Sachs stufte die Aktie auf Sell ab und senkte das Kursziel angesichts sinkender Kundenfrequenz.",
+    "risk": "Mögliche Kurserholung bei erfolgreichen Spar- und Restrukturierungsmaßnahmen."
    }
   ]
  },
  "de": {
-  "updated": "9. Dezember 2026",
-  "summary": "Der DAX zeigte sich am 9. Dezember 2026 fest und schloss bei 25975,26 Punkten (+0,84 %). Der Index trotzt damit der Aussicht auf weitere Zinserhöhungen in den USA und einer neuerlichen Gewinnwarnung von Volkswagen.",
+  "updated": "10. Dezember 2026",
+  "summary": "Der DAX schloss am 10. Dezember 2026 bei 25.605,05 Punkten (-1,43 %). Er folgte damit den negativen Vorgaben der US-Märkte nach der Zinserhöhung der Notenbank Fed.",
   "winners": [
    {
-    "n": "SAP",
-    "p": 0.91,
-    "why": "Erholung nach vorangegangener Konsolidierung.",
-    "s": "XETR:SAP"
+    "n": "Airbus",
+    "p": 2.52,
+    "why": "Kursgewinne dank positiver Branchenstimmung im Luftfahrtssektor.",
+    "s": "XETR:AIR"
    },
    {
-    "n": "Infineon",
-    "p": 0.82,
-    "why": "Positive Stimmung im Halbleiterbereich stützt den Wert.",
-    "s": "XETR:IFX"
+    "n": "Rheinmetall",
+    "p": 2.41,
+    "why": "Anhaltende Nachfrage im Verteidigungsbereich stützt die Aktie.",
+    "s": "XETR:RHM"
    },
    {
-    "n": "BASF",
-    "p": 0.31,
-    "why": "Leichte Gewinne trotz verhaltener Chemiebranchendaten.",
-    "s": "XETR:BAS"
+    "n": "Volkswagen",
+    "p": 1.57,
+    "why": "Gegenbewegung im Autosektor.",
+    "s": "XETR:VOW3"
    },
    {
-    "n": "Munich Re",
-    "p": 0.24,
-    "why": "Stabile Entwicklung im Versicherungssektor.",
-    "s": "XETR:MUV2"
-   },
-   {
-    "n": "Dt. Bank",
-    "p": 0.13,
-    "why": "Sicherte leichte Kursgewinne im Finanzbereich.",
+    "n": "Deutsche Bank",
+    "p": 1.55,
+    "why": "Leichte Gewinne im Bankensektor.",
     "s": "XETR:DBK"
+   },
+   {
+    "n": "SAP",
+    "p": 1.19,
+    "why": "Rückhalt durch Cloud-Wachstum und BofA-Kurszielanhebung auf 247 EUR.",
+    "s": "XETR:SAP"
    }
   ],
   "losers": [
    {
-    "n": "Mercedes-Benz",
-    "p": -1.52,
-    "why": "Verluste im europäischen Automobilsektor.",
-    "s": "XETR:MBG"
-   },
-   {
-    "n": "BMW",
-    "p": -1.39,
-    "why": "Druck auf Automobilwerte im Sog von Branchensorgen.",
-    "s": "XETR:BMW"
-   },
-   {
-    "n": "Dt. Telekom",
-    "p": -1.06,
-    "why": "Kursabgaben bei defensiven Telekomwerten.",
+    "n": "Deutsche Telekom",
+    "p": -0.52,
+    "why": "Leichte Abgaben im defensiven Telekom-Bereich.",
     "s": "XETR:DTE"
    },
    {
-    "n": "Adidas",
-    "p": -0.99,
-    "why": "Rückgang im Konsumgüterbereich.",
-    "s": "XETR:ADS"
+    "n": "Mercedes-Benz",
+    "p": -0.37,
+    "why": "Aktie leicht im Plus/Minus nach Zustimmung zum Zukunfts-Lohnpaket.",
+    "s": "XETR:MBG"
    },
    {
-    "n": "Bayer",
-    "p": -0.95,
-    "why": "Abgaben im Agrar- und Pharmabereich.",
-    "s": "XETR:BAYN"
+    "n": "Adidas",
+    "p": -0.32,
+    "why": "Verhaltene Entwicklung bei Konsumgüterwerten.",
+    "s": "XETR:ADS"
    }
   ]
  },
  "news": {
-  "updated": "10. Dezember 2026",
-  "note": "Zusammengestellt aus internationalen Wirtschaftsnachrichten.",
+  "updated": "11. Dezember 2026",
+  "note": "Zusammengestellt aus aktuellen weltwirtschaftlichen Meldungen.",
   "items": [
    {
-    "h": "US-Notenbank hebt Leitzinsen an und signalisiert weiteren Anstieg",
+    "h": "US-Notenbank Fed hebt Leitzins überraschend stark an",
     "reg": "USA",
     "dir": "Geldpolitik",
-    "what": "Die Fed erhöhte den Leitzins um 0,25 Prozentpunkte und kündigte an, den Leitzins bei Bedarf weiter anzuheben.",
+    "what": "Die Fed erhöht die Zinsen und signalisiert einen anhaltend restriktiven Kurs für 2027.",
     "up": "US-Dollar",
-    "down": "US-Staatsanleihen / Aktien",
+    "down": "Aktienmärkte / Tech-Sektor",
     "tk": [
      "FOREXCOM:SPXUSD"
     ]
    },
    {
-    "h": "Airlines fliegen wegen Iran-Krieg 73 Millionen Kilometer Umweg",
-    "reg": "Global",
-    "dir": "Luftfahrt",
-    "what": "Fluggesellschaften müssen aufgrund geopolitischer Konflikte massive Umwege fliegen, was Treibstoffkosten und Emissionen steigert.",
-    "up": "Treibstoffpreise",
-    "down": "Airlines",
-    "tk": [
-     "XETR:AIR"
-    ]
-   },
-   {
-    "h": "DIW senkt Wachstumsprognosen für Deutschland",
-    "reg": "Deutschland",
-    "dir": "Konjunktur",
-    "what": "Das DIW erwartet geringeres Wachstum aufgrund anhaltend hoher Energiepreise und hoher Zinsen.",
-    "up": "nicht belegt",
-    "down": "DAX-Indizes",
-    "tk": [
-     "XETR:DAX"
-    ]
+    "h": "Mögliche Verlängerung der US-China-Zollpause",
+    "reg": "Global / USA / China",
+    "dir": "Handelspolitik",
+    "what": "Präsident Trump kündigte an, die im Januar auslaufende Zollpause im Vorfeld des G20-Gipfels zu verlängern.",
+    "up": "Handelsvolumen",
+    "down": "nicht belegt",
+    "tk": []
    }
   ]
  },
@@ -684,10 +667,10 @@
   "search": false,
   "tavily": true,
   "ntfy": true,
-  "run": "2026-12-10T07:15Z"
+  "run": "2026-12-11T07:09Z"
  },
  "track": {
-  "updated": "10. Dezember 2026",
+  "updated": "11. Dezember 2026",
   "days": 5,
   "lessons": [],
   "items": [
@@ -1148,6 +1131,123 @@
     "why": "Abstufung von Buy auf Neutral und Senkung des Kursziels auf 21 USD wegen verfehlter Q4-Zahlen und schwacher Prognose.",
     "entry": 19.41,
     "spy0": 724.75,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-11|Claude-Idee|DIS|Kaufidee prüfen",
+    "date": "2026-12-11",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "DIS",
+    "tv": "NYSE:DIS",
+    "call": "Kaufidee prüfen",
+    "why": "Tigress Financial bekräftigte die Kaufempfehlung und hob das Kursziel von 136 USD auf 170 USD an.",
+    "entry": 132.41,
+    "spy0": 703.5,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-11|Claude-Idee|ASO|Kaufidee prüfen",
+    "date": "2026-12-11",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "ASO",
+    "tv": "NASDAQ:ASO",
+    "call": "Kaufidee prüfen",
+    "why": "Guggenheim erhöhte das Kursziel auf 70 USD bei anhaltender Buy-Einstufung.",
+    "entry": 59.4,
+    "spy0": 703.5,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-11|Claude-Idee|AVGO|Kaufidee prüfen",
+    "date": "2026-12-11",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "AVGO",
+    "tv": "NASDAQ:AVGO",
+    "call": "Kaufidee prüfen",
+    "why": "Morningstar stuft die Aktie als unterbewertet ein und vergibt ein 5-Sterne-Rating dank starkem KI-Umsatzwachstum.",
+    "entry": 322.66,
+    "spy0": 703.5,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-11|Claude-Idee|TGT|Eher meiden",
+    "date": "2026-12-11",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "TGT",
+    "tv": "NYSE:TGT",
+    "call": "Eher meiden",
+    "why": "Goldman Sachs stufte die Aktie auf Sell ab und senkte das Kursziel angesichts sinkender Kundenfrequenz.",
+    "entry": 164.99,
+    "spy0": 703.5,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-11|Bank of America|RBLX|Kauf",
+    "date": "2026-12-11",
+    "src": "Experte",
+    "who": "Bank of America",
+    "sym": "RBLX",
+    "tv": "NYSE:RBLX",
+    "call": "Kauf",
+    "why": "Hochstufung von Neutral auf Buy und Anhebung des Kursziels von 48 USD auf 80 USD.",
+    "entry": 69.66,
+    "spy0": 703.5,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-11|Tigress Financial|DIS|Kauf",
+    "date": "2026-12-11",
+    "src": "Experte",
+    "who": "Tigress Financial",
+    "sym": "DIS",
+    "tv": "NYSE:DIS",
+    "call": "Kauf",
+    "why": "Bekräftigung der Buy-Einstufung und Anhebung des Kursziels auf 170 USD gestützt auf Gewinnwachstum.",
+    "entry": 132.41,
+    "spy0": 703.5,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-11|Guggenheim|ASO|Kauf",
+    "date": "2026-12-11",
+    "src": "Experte",
+    "who": "Guggenheim",
+    "sym": "ASO",
+    "tv": "NASDAQ:ASO",
+    "call": "Kauf",
+    "why": "Anhebung des Kursziels auf 70 USD bei Aufrechterhaltung der Kaufempfehlung.",
+    "entry": 59.4,
+    "spy0": 703.5,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-11|Goldman Sachs|TGT|Skeptisch",
+    "date": "2026-12-11",
+    "src": "Experte",
+    "who": "Goldman Sachs",
+    "sym": "TGT",
+    "tv": "NYSE:TGT",
+    "call": "Skeptisch",
+    "why": "Abstufung auf Sell und Senkung des Kursziels aufgrund von Margensorgen.",
+    "entry": 164.99,
+    "spy0": 703.5,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-11|Bernstein|ADBE|Neutral",
+    "date": "2026-12-11",
+    "src": "Experte",
+    "who": "Bernstein",
+    "sym": "ADBE",
+    "tv": "NASDAQ:ADBE",
+    "call": "Neutral",
+    "why": "Abstufung auf Market Perform und Senkung des Kursziels von 373 USD auf 215 USD nach schwacher Umsatzprognose.",
+    "entry": 204.015,
+    "spy0": 703.5,
     "verdict": "offen"
    }
   ]
@@ -1685,6 +1785,84 @@
     {
      "t": "Anhaltende Eintrübung der Industriestimmung in Europa",
      "x": "Hohe Energiepreise, Fertigungsengpässe und steigende Insolvenzzahlen könnten den DAX weiterhin bremsen."
+    }
+   ]
+  },
+  {
+   "date": "Mittwoch, 9. Dezember 2026",
+   "tl": "Die US-Notenbank Fed hebt die Leitzinsen weiter an und dämpft Erwartungen an baldische Zinssenkungen. Während Halbleiterwerte wie AMD und Intel deutlich zulegten, gerieten Softwaretitel wie Adobe und Microsoft unter Druck.",
+   "summary": "Die US-Börsen schlossen am 9. Dezember 2026 nahezu unverändert. Der S&P 500 stieg minimal um 0,01 %, der Nasdaq Composite um 0,16 % und der Nasdaq 100 um 0,60 %, während der Dow Jones um 0,01 % nachgab. Auslöser für die Kursschwankungen war die Zinsentscheidung der US-Notenbank Fed, die den Leitzins um 25 Basispunkte anhob und Signale für weitere Zinserhöhungen im Jahr 2027 sendete.",
+   "indices": [
+    {
+     "n": "S&P 500",
+     "v": "7258.07",
+     "p": 0.01
+    },
+    {
+     "n": "Nasdaq Composite",
+     "v": "24063.38",
+     "p": 0.16
+    },
+    {
+     "n": "Dow Jones",
+     "v": "50735.17",
+     "p": -0.01
+    },
+    {
+     "n": "Nasdaq 100",
+     "v": "26852.44",
+     "p": 0.6
+    }
+   ],
+   "today": [
+    {
+     "h": "US-Notenbank Fed hebt Leitzinsen an",
+     "x": "Die Federal Reserve erhöhte den Leitzins um 0,25 Prozentpunkte und kündigte einen weiterhin strikten Kurs zur Bekämpfung der Inflation an."
+    },
+    {
+     "h": "Gewinne im Halbleitersektor",
+     "x": "AMD (+4,51 %), Intel (+3,97 %), Nvidia (+2,28 %) und Broadcom verzeichneten Zuwächse, gestützt von starken Prognosen im Bereich KI-Chips."
+    },
+    {
+     "h": "Druck auf Software- und Big-Tech-Aktien",
+     "x": "Microsoft (-3,98 %), Salesforce (-4,70 %), Adobe (-5,66 %) und Tesla (-4,30 %) verzeichneten nach verhaltenen Branchennews und Ausblicken spürbare Abgaben."
+    }
+   ],
+   "report": [
+    {
+     "h": "Marktlage und Fed-Entscheidung",
+     "p": [
+      "Am 9. Dezember 2026 erlebten die US-Aktienmärkte einen von Kursschwankungen geprägten Handelstag. Der S&P 500 schloss nahezu unverändert bei 7258,07 Punkten (+0,01 %), während der Nasdaq Composite um 0,16 % auf 24063,38 Punkte zulegte. Der Dow Jones fiel geringfügig um 0,01 % auf 50735,17 Punkte. Der Volatilitätsindex VIX verzeichnete einen Rückgang um 5,04 % auf 20,73 Punkte.",
+      "Hauptthema des Tages war der Zinsentscheid der US-Notenbank Federal Reserve. Die Notenbank hob den Leitzins um 25 Basispunkte an und signalisierte, dass im Jahr 2027 weitere Erhöhungen erforderlich sein könnten, um die Inflation nachhaltig zu bändigen. Fed-Chef Kevin Warsh betonte, dass die Fed Marktprüfungen standhalten werde."
+     ]
+    },
+    {
+     "h": "Sektoren und Einzelwerte",
+     "p": [
+      "Der Rohstoffsektor (XLB +1,27 %) und der Industriesektor (XLI +1,09 %) führten die Sektor-Gewinner an, gefolgt vom Technologiesektor (XLK +0,83 %). Auf der Kehrseite gaben Gesundheitswerte (XLV -0,70 %) und Basiskonsumgüter (XLP -0,64 %) nach.",
+      "Unter den Einzelwerten stachen Halbleiteraktien positiv hervor. AMD legte um 4,51 % zu, Intel stieg um 3,97 % und Nvidia verzeichnete ein Plus von 2,28 %, nachdem das Unternehmen seinen 10-Q-Bericht fristgerecht einreichen konnte. Demgegenüber gerieten Softwareaktien stark unter Druck: Adobe fiel um 5,66 % wegen enttäuschender Ausblicke, Salesforce verlor 4,70 % und Microsoft büßte 3,98 % ein."
+     ]
+    },
+    {
+     "h": "Lage in Deutschland und Makroökonomie",
+     "p": [
+      "Der deutsche Leitindex DAX zeigte sich robust und legte um 0,84 % auf 25975,26 Punkte zu. Dies geschah trotz einer neuerlichen Gewinnwarnung des Automobilherstellers Volkswagen und der Aussicht auf ein weiterhin hohes Zinsniveau in den USA.",
+      "Unterdessen senkte das Deutsche Institut für Wirtschaftsforschung (DIW) seine Wachstumsprognose für Deutschland und verwies auf anhaltend hohe Energiepreise und hohe Zinsen als Bremsfaktoren für die Erholung."
+     ]
+    }
+   ],
+   "scenarios": [
+    {
+     "t": "Hawkish-Geldpolitik belastet Bewertung von Wachstumsaktien",
+     "x": "Sollte die US-Notenbank 2027 weitere Zinsanhebungen durchsetzen, könnten hoch bewertete Tech-Titel erneut unter Verkaufsdruck geraten."
+    },
+    {
+     "t": "KI-Infrastrukturnachfrage stützt Chip-Sektor",
+     "x": "Starke Umsatzzahlen und hohe Nachfrage nach KI-Prozessoren bei Broadcom und Nvidia könnten den Halbleiterbereich weiter antreiben."
+    },
+    {
+     "t": "Kaufkraftschwäche hemmt europäische Erholung",
+     "x": "Hohe Zinsen und Energiepreise könnten das Wachstum in Deutschland und dem Euroraum weiter dämpfen."
     }
    ]
   }
