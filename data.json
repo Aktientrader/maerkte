@@ -10,73 +10,99 @@
   },
   {
    "d": "Januar 2027",
-   "t": "Ablauf der meinsten Fristen im US-China-Zollstreit"
+   "t": "Ablauf der meisten Fristen im US-China-Zollstreit"
   }
  ],
  "date": "Montag, 14. Dezember 2026",
  "de": {
   "losers": [
    {
-    "n": "BASF",
-    "p": -2.64,
-    "s": "XETR:BAS",
-    "why": "Belastung durch anhaltende Sorgen um die Chemiebranche."
+    "n": "Rheinmetall",
+    "p": -1.18,
+    "s": "XETR:RHM",
+    "why": "Gewinnmitnahmen und Konsolidierung im Rüstungssektor."
    },
    {
-    "n": "Deutsche Bank",
-    "p": -2.46,
-    "s": "XETR:DBK",
-    "why": "Druck auf europäische Finanzwerte im Vorfeld von Notenbankentscheidungen."
-   },
-   {
-    "n": "Allianz",
-    "p": -2.27,
-    "s": "XETR:ALV",
-    "why": "Verluste im Finanz- und Versicherungssektor."
-   },
-   {
-    "n": "Siemens",
-    "p": -2.14,
-    "s": "XETR:SIE",
-    "why": "Schwäche bei Industrie- und Technologie-Schwergewichten."
-   },
-   {
-    "n": "SAP",
-    "p": -1.86,
-    "s": "XETR:SAP",
-    "why": "Sektorweite Abgaben bei Software- und Technologieaktien."
-   }
-  ],
-  "summary": "Der DAX schloss am 14. Dezember 2026 mit einem leichten Plus von 0,17 % bei 25.358,32 Punkten. Vor allem Gewinne bei Automobilaktien stützten den deutschen Leitindex, während Banken und Chemieaktien nachgaben.",
-  "updated": "15. Dezember 2026",
-  "winners": [
-   {
-    "n": "BMW",
-    "p": 2.83,
-    "s": "XETR:BMW",
-    "why": "Zuversicht und Erholung im Automobilsektor stützen den Kurs."
-   },
-   {
-    "n": "Volkswagen",
-    "p": 1.83,
-    "s": "XETR:VOW3",
-    "why": "Nachfrageimpulse und branchenweite Kursgewinne bei Autos."
-   },
-   {
-    "n": "Mercedes-Benz",
-    "p": 1.68,
-    "s": "XETR:MBG",
-    "why": "Zugewinne im deutschen Automobilsektor."
+    "n": "Infineon",
+    "p": -1.14,
+    "s": "XETR:IFX",
+    "why": "Branchenweite Schwäche bei Halbleitern und KI-Zulieferern."
    },
    {
     "n": "Airbus",
-    "p": 0.65,
+    "p": -0.94,
     "s": "XETR:AIR",
-    "why": "Leichte Zugewinne im Luftfahrtsektor."
+    "why": "Leichte Abgaben im europäischen Luft- und Raumfahrtbereich."
+   },
+   {
+    "n": "Adidas",
+    "p": -0.88,
+    "s": "XETR:ADS",
+    "why": "Konsumgüter- und Sportartikelwerte verzeichnen Rücksetzer."
+   },
+   {
+    "n": "Munich Re",
+    "p": -0.87,
+    "s": "XETR:MUV2",
+    "why": "Konsolidierung im Versicherungssektor."
+   }
+  ],
+  "news": {
+   "items": [
+    {
+     "dir": "Geldpolitik",
+     "down": "Aktienmärkte / Tech-Sektor",
+     "h": "Fed-Vertreter stellen weitere Zinserhöhungen in Aussicht",
+     "reg": "USA",
+     "tk": [
+      "FOREXCOM:SPXUSD"
+     ],
+     "up": "US-Dollar",
+     "what": "New York Fed-Präsident Williams und St. Louis Fed-Präsident Musalem verweisen auf anhaltenden Inflationsdruck und signalisieren weitere Zinsanhebungen."
+    },
+    {
+     "dir": "Handelspolitik",
+     "down": "nicht belegt",
+     "h": "USA schließen neue bilaterale Abkommen ab",
+     "reg": "USA / Global",
+     "tk": [],
+     "up": "Handelsvolumen",
+     "what": "Neue Handelsabkommen mit Ländern wie Indien und Vietnam sollen Zölle lockern."
+    }
+   ],
+   "note": "Zusammengestellt aus aktuellen weltwirtschaftlichen Meldungen.",
+   "updated": "16. Dezember 2026"
+  },
+  "summary": "Der DAX schloss am 14. Dezember 2026 mit einem Plus von 0,17 % bei 25.358,32 Punkten. Starke Zugewinne bei Bayer (+4,84 %) sowie deutschen Automobilwerten wie Volkswagen (+3,14 %) und BMW (+2,68 %) stützten den Leitindex, während Halbleiter- und Rüstungstitel nachgaben.",
+  "updated": "16. Dezember 2026",
+  "winners": [
+   {
+    "n": "Bayer",
+    "p": 4.84,
+    "s": "XETR:BAYN",
+    "why": "JPMorgan bestätigt Overweight-Einstufung und sieht ein Kursziel von 70 Euro."
+   },
+   {
+    "n": "Volkswagen",
+    "p": 3.14,
+    "s": "XETR:VOW3",
+    "why": "Branchenweiter Auftrieb und Nachfrage im Automobilsektor."
+   },
+   {
+    "n": "BMW",
+    "p": 2.68,
+    "s": "XETR:BMW",
+    "why": "Positive Analystenkommentare und Erholung bei deutschen Autowerten."
+   },
+   {
+    "n": "Mercedes-Benz",
+    "p": 1.81,
+    "s": "XETR:MBG",
+    "why": "Branchenweite Kursgewinne im deutschen Automobilsektor."
    },
    {
     "n": "Deutsche Telekom",
-    "p": 0.48,
+    "p": 0.82,
     "s": "XETR:DTE",
     "why": "Defensive Nachfrage stützt den Telekom-Titel."
    }
@@ -106,169 +132,153 @@
     "date": "14. Dezember 2026",
     "kind": "Analyst",
     "stance": "Kauf",
-    "src": "CNBC",
-    "sym": "AAPL",
-    "t": 400.0,
-    "tv": "NASDAQ:AAPL",
-    "url": "https://cnbc.com",
-    "who": "Citi",
-    "why": "Bekräftigung der Kaufempfehlung und Anhebung des Kursziels von 365 auf 400 USD."
+    "src": "Aktiencheck",
+    "sym": "BAYN",
+    "t": 70.0,
+    "tv": "XETR:BAYN",
+    "url": "https://www.aktiencheck.de",
+    "who": "JPMorgan",
+    "why": "JPMorgan bestätigte die Overweight-Einstufung und sieht ein deutliches Kurspotenzial mit Ziel 70 Euro."
+   },
+   {
+    "date": "15. Dezember 2026",
+    "kind": "Analyst",
+    "stance": "Kauf",
+    "src": "Börse Online",
+    "sym": "NVDA",
+    "t": 180.0,
+    "tv": "NASDAQ:NVDA",
+    "url": "https://www.boerse-online.de",
+    "who": "Bank of America",
+    "why": "Kürzung des Kursziels von 280 auf 180 USD, behält aber die Kaufempfehlung bei."
    },
    {
     "date": "14. Dezember 2026",
+    "kind": "Analyst",
+    "stance": "Neutral",
+    "src": "aktien.news",
+    "sym": "EOAN",
+    "t": 21.0,
+    "tv": "XETR:EOAN",
+    "url": "https://aktien.news",
+    "who": "UBS",
+    "why": "Abstufung von Kaufen auf Neutral bei unverändertem Kursziel von 21 Euro."
+   },
+   {
+    "date": "15. Dezember 2026",
     "kind": "Analyst",
     "stance": "Neutral",
     "src": "Investing.com",
-    "sym": "DOV",
-    "t": null,
-    "tv": "NYSE:DOV",
+    "sym": "OVV",
+    "t": 61.0,
+    "tv": "NYSE:OVV",
     "url": "https://de.investing.com",
-    "who": "BofA",
-    "why": "Herabstufung der Aktie und deutliche Kürzung des Kursziels im vorbörslichen Handel."
-   },
-   {
-    "date": "14. Dezember 2026",
-    "kind": "Analyst",
-    "stance": "Skeptisch",
-    "src": "FinanzNachrichten",
-    "sym": "STLA",
-    "t": 2.0,
-    "tv": "NYSE:STLA",
-    "url": "https://finanznachrichten.de",
-    "who": "RBC",
-    "why": "Senkung der Einstufung auf Underperform und Kürzung des Kursziels von 3 auf 2 Euro."
-   },
-   {
-    "date": "14. Dezember 2026",
-    "kind": "Analyst",
-    "stance": "Neutral",
-    "src": "Börse Express",
-    "sym": "UBER",
-    "t": 64.0,
-    "tv": "NYSE:UBER",
-    "url": "https://boerse-express.com",
-    "who": "Wells Fargo",
-    "why": "Herabstufung von Overweight auf Equal-Weight und Reduzierung des Kursziels auf 64 USD."
+    "who": "Goldman Sachs",
+    "why": "Herabstufung von Buy auf Neutral und Senkung des Kursziels von 76 auf 61 Dollar."
    }
   ],
   "note": "Ausgewählte Analysten-Bewertungen aus belegten Marktberichten.",
-  "updated": "15. Dezember 2026"
+  "updated": "16. Dezember 2026"
  },
  "feed": {
   "ideas": [
    {
     "call": "Kaufidee prüfen",
-    "risk": "Steigende Kapazitätskosten für den Rechenzentrenausbau.",
+    "risk": "Rechtliche Unsicherheiten und hohe Restrukturierungskosten.",
+    "sym": "BAYN",
+    "tv": "XETR:BAYN",
+    "why": "JPMorgan bekräftigt Buy mit Ziel 70 Euro, während die Aktie deutliche Erholungszeichen zeigt."
+   },
+   {
+    "call": "Kaufidee prüfen",
+    "risk": "Hohe Investitionskosten für Cloud-Infrastruktur.",
     "sym": "ORCL",
     "tv": "NYSE:ORCL",
-    "why": "Starkes Q2-Ergebnis, 80 % Plus im Cloud-Umsatz und neue Verträge mit Meta und Google stützen das KI-Wachstum."
-   },
-   {
-    "call": "Kaufidee prüfen",
-    "risk": "Verzögerungen oder Rückschläge in klinischen Studien.",
-    "sym": "PFE",
-    "tv": "NYSE:PFE",
-    "why": "HSBC stufte die Aktie auf Buy hoch und hob das Kursziel auf 35 USD an, getrieben durch die Onkologie-Pipeline."
-   },
-   {
-    "call": "Kaufidee prüfen",
-    "risk": "Schwäche des globalen Smartphone-Markts.",
-    "sym": "AAPL",
-    "tv": "NASDAQ:AAPL",
-    "why": "Citi bekräftigte die Kaufempfehlung und hob das Kursziel auf 400 USD für das Jahr 2027 an."
-   },
-   {
-    "call": "Eher meiden",
-    "risk": "Rasche Erholung bei der Fertigung des Triebwerks.",
-    "sym": "BA",
-    "tv": "NYSE:BA",
-    "why": "Neue Produktionsverzögerungen und Triebwerksprobleme belasten die Cashflow-Erwartungen massiv."
+    "why": "Starkes Cloud-Wachstum (+80 %) und neue Partnerschaften stützen den Kurs entgegen dem Markt trend."
    },
    {
     "call": "Beobachten",
-    "risk": "Wettbewerb im Transport- und Logistiksektor.",
-    "sym": "UBER",
-    "tv": "NYSE:UBER",
-    "why": "Wells Fargo kappte das Kursziel auf 64 USD und stufte die Aktie auf Neutral herab."
+    "risk": "Geringere Prognose für das kommende Geschäftsjahr.",
+    "sym": "PFE",
+    "tv": "NYSE:PFE",
+    "why": "HSBC stufte die Aktie auf Buy hoch, wenngleich das Unternehmen für 2027 verhaltene Verkaufszahlen erwartet."
+   },
+   {
+    "call": "Eher meiden",
+    "risk": "Rasch einsetzende Gegenbewegung bei KI-Erholung.",
+    "sym": "NVDA",
+    "tv": "NASDAQ:NVDA",
+    "why": "Bank of America kappte das Kursziel um 36 %; Bedenken über Ausgaben-Obergrenzen belasten den Sektor weiter."
    }
   ],
   "items": [
    {
-    "h": "Oracle übertrifft Quartalserwartungen dank Cloud-Boom",
-    "mood": "pos",
-    "prio": 3,
-    "src": "MarketWatch",
-    "sum": "Oracle meldet starkes Cloud-Wachstum und schließt neue Verträge mit Meta und Google ab.",
-    "t": "14. Dec 2026",
-    "tk": [
-     "NYSE:ORCL"
-    ]
-   },
-   {
-    "h": "Boeing erleidet Rückschlag durch neue Produktionsverzögerungen",
+    "h": "New York Fed-Präsident Williams deutet weitere Zinsschritte an",
     "mood": "neg",
     "prio": 3,
-    "src": "MarketWatch",
-    "sum": "Triebwerksprobleme beeinträchtigen die Hochrampe des Cashflows und bremsen die Wende aus.",
-    "t": "14. Dec 2026",
-    "tk": [
-     "NYSE:BA"
-    ]
-   },
-   {
-    "h": "St. Louis Fed-Präsident Musalem äußert sich hawkisch zur Inflation",
-    "mood": "neg",
-    "prio": 2,
     "src": "CNBC",
-    "sum": "Musalem sieht Notwendigkeit für weitere Zinserhöhungen, um den anhaltenden Inflationsdruck zu bekämpfen.",
-    "t": "14. Dec 2026",
+    "sum": "Williams erwartet sinkende Inflation, sieht aber Bedarf für weitere Zinsanhebungen durch die Notenbank.",
+    "t": "15. Dec 2026",
     "tk": [
      "FOREXCOM:SPXUSD"
     ]
    },
    {
-    "h": "JPMorgan M&A-Chef sieht Obergrenze bei KI-Infrastrukturausgaben",
+    "h": "EU ebnet Weg für Fahrassistenten von Tesla",
+    "mood": "pos",
+    "prio": 2,
+    "src": "Tagesschau",
+    "sum": "Vertreter der EU-Staaten stimmten für die Voraussetzungen zur Genehmigung des teilautonomen Fahrens.",
+    "t": "15. Dec 2026",
+    "tk": [
+     "NASDAQ:TSLA"
+    ]
+   },
+   {
+    "h": "JPMorgan M&A-Chef warnt vor Grenze bei KI-Infrastrukturausgaben",
     "mood": "neg",
     "prio": 2,
     "src": "CNBC",
-    "sum": "Die Ausgaben für KI-Infrastruktur dürften 2027 ihre maximale Geschwindigkeit erreichen und dann stagnieren.",
+    "sum": "KI-Infrastrukturausgaben dürften 2027 maximale Geschwindigkeit erreichen und anschließend stagnieren.",
     "t": "14. Dec 2026",
     "tk": [
      "NYSE:JPM"
     ]
    },
    {
-    "h": "USA schließen Handelsabkommen mit Indien und Vietnam",
-    "mood": "pos",
+    "h": "Nvidia-Aktie büßt 50 Prozent vom Jahreshöchststand ein",
+    "mood": "neg",
+    "prio": 3,
+    "src": "MarketWatch",
+    "sum": "Analysten raten zu Geduld, während die Aktie zwischen Fundamentaldaten und Marktrisiken schwankt.",
+    "t": "16. Dec 2026",
+    "tk": [
+     "NASDAQ:NVDA"
+    ]
+   },
+   {
+    "h": "Pfizer senkt Ausblick für 2027 – Aktie gibt nach",
+    "mood": "neg",
     "prio": 2,
+    "src": "MarketWatch",
+    "sum": "Nach Ausgaben von 80 Milliarden Dollar für neue Medikamente rechnet Pfizer im kommenden Jahr mit niedrigeren Verkäufen.",
+    "t": "15. Dec 2026",
+    "tk": [
+     "NYSE:PFE"
+    ]
+   },
+   {
+    "h": "Europäischer Gaspreis fällt unter 70 Euro",
+    "mood": "pos",
+    "prio": 1,
     "src": "Tagesschau",
-    "sum": "US-Präsident Trump verkündet am Rande des G20-Gipfels neue bilaterale Handelsabkommen.",
+    "sum": "Sinkende Gas- und Rohölpreise bringen Entlastung für Verbraucher bei Heiz- und Energiekosten.",
     "t": "15. Dec 2026",
     "tk": []
-   },
-   {
-    "h": "EZB präsentiert neue Euro-Banknoten mit Vogel-Motiven",
-    "mood": "neu",
-    "prio": 1,
-    "src": "Tagesschau",
-    "sum": "Das Atelier Goppel-Toperngpong gewinnt den Designwettbewerb für die dritte Euro-Schein-Serie.",
-    "t": "14. Dec 2026",
-    "tk": []
-   },
-   {
-    "h": "Störung bei Meta-Diensten weltweit behoben",
-    "mood": "neu",
-    "prio": 1,
-    "src": "Tagesschau",
-    "sum": "Nutzer von WhatsApp und Facebook meldeten am Morgen Störungen, die rasch behoben wurden.",
-    "t": "14. Dec 2026",
-    "tk": [
-     "NASDAQ:META"
-    ]
    }
   ],
   "note": "Zusammengestellt aus belegten aktuellen Quellen.",
-  "updated": "15. Dezember 2026"
+  "updated": "16. Dezember 2026"
  },
  "indices": [
   {
@@ -366,79 +376,160 @@
  },
  "movers": [
   {
+   "n": "Bayer",
+   "p": 4.84,
+   "s": "XETR:BAYN",
+   "why": "Analystenloblob von JPMorgan (Ziel 70 Euro) stützt den Erholungskurs im DAX."
+  },
+  {
    "n": "Tesla",
    "p": 3.84,
    "s": "NASDAQ:TSLA",
-   "why": "Gewinne im Automobilbereich stützen den Kurs entgegen dem schwachen US-Gesamtmarkt."
+   "why": "Gewinne entgegen dem schwachen US-Tech-Trend; EU ebnet Weg für Fahrassistenten."
   },
   {
    "n": "PepsiCo",
    "p": 3.61,
    "s": "NASDAQ:PEP",
-   "why": "Umschichtung in defensive Konsumgüterwerte stützt den Getränkekonzern."
+   "why": "Umschichtung in defensive Basiskonsumgüter stützt die Aktie."
   },
   {
    "n": "Oracle",
    "p": 1.46,
    "s": "NYSE:ORCL",
-   "why": "Starke Q2-Zahlen und neue Cloud-Verträge mit Google und Meta verleihen Auftrieb."
+   "why": "Starke Zahlen zum Cloud-Wachstum sorgen weiterhin für relative Stärke."
   },
   {
    "n": "Boeing",
    "p": -5.44,
    "s": "NYSE:BA",
-   "why": "Neue Produktionsverzögerungen und Triebwerksprobleme belasten die Cashflow-Erwartungen."
+   "why": "Produktions- und Triebwerksprobleme belasten die Erwartungen an den freien Cashflow."
   },
   {
    "n": "Intel",
    "p": -5.11,
    "s": "NASDAQ:INTC",
-   "why": "Deutliche Verluste im Zuge anhaltender Sorgen im KI- und Halbleitersektor."
+   "why": "Deutlicher Ausverkauf im Rahmen der anhaltenden Halbleiter-Skeptik."
   },
   {
    "n": "Meta Platforms",
    "p": -4.1,
    "s": "NASDAQ:META",
-   "why": "Sektorweiter Ausverkauf bei Tech-Werten sowie morgendliche Dienst-Störungen."
+   "why": "Sektorweite Abgaben im Kommunikations- und Tech-Bereich."
   },
   {
    "n": "Netflix",
    "p": -4.01,
    "s": "NASDAQ:NFLX",
-   "why": "Verluste im Kommunikationssektor (XLC -1,92 %) drücken den Kurs."
-  },
-  {
-   "n": "NVIDIA",
-   "p": -3.07,
-   "s": "NASDAQ:NVDA",
-   "why": "Analysten warnen vor Risiken, da Neocloud-Partner vor Finanzierungs-Hürden stehen."
+   "why": "Schwäche im Sektor Kommunikationsdienstleistungen (XLC -1,92 %) drückt den Kurs."
   }
  ],
- "news": {
-  "items": [
+ "podcasts": {
+  "episodes": [
    {
-    "dir": "Geldpolitik",
-    "h": "Fed-Vertreter signalisieren hawkische Haltung zur Inflationsbekämpfung",
-    "reg": "USA",
-    "down": "Aktienmärkte / Tech-Sektor",
-    "tk": [
-     "FOREXCOM:SPXUSD"
-    ],
-    "up": "US-Dollar",
-    "what": "St. Louis Fed-Präsident Musalem betont die Notwendigkeit weiterer Zinsanhebungen zur Dämpfung der Inflation."
+    "date": "8.12.2026",
+    "dur": "26 Min.",
+    "show": "Alles auf Aktien (WELT)",
+    "title": "Musks geplatzte Megafusion und die Neocloud-Dämmerung",
+    "url": "https://podcasts.apple.com/de/podcast/musks-geplatzte-megafusion-und-die-neocloud-d%C3%A4mmerung/id1549709271?i=1000806301811"
    },
    {
-    "dir": "Handelspolitik",
-    "h": "USA schließen neue Freihandelsabkommen vor G20-Gipfel",
-    "reg": "USA / Global",
-    "down": "nicht belegt",
-    "tk": [],
-    "up": "Handelsvolumen",
-    "what": "Präsident Trump verkündet Handelsverträge mit Indien und Vietnam."
+    "date": "7.12.2026",
+    "dur": "22 Min.",
+    "show": "Alles auf Aktien (WELT)",
+    "title": "Nvidias Bilanz-Schock und das große KI-Verschlüsselungsbeben",
+    "url": "https://podcasts.apple.com/de/podcast/nvidias-bilanz-schock-und-das-gro%C3%9Fe-ki-verschl%C3%BCsselungsbeben/id1549709271?i=1000806100318"
+   },
+   {
+    "date": "8.12.2026",
+    "dur": "3 Min.",
+    "show": "Wall Street Breakfast (Seeking Alpha)",
+    "title": "Pentagon Readies Ukraine Aid Halt",
+    "url": "https://api.spreaker.com/download/episode/76921526/wsb_shadow_2026_12_08_am_pentagon_readies_ukraine_aid_halt.mp3"
    }
   ],
-  "note": "Zusammengestellt aus aktuellen weltwirtschaftlichen Meldungen.",
-  "updated": "15. Dezember 2026"
+  "how": "Transkribiert mit Scriptivox, ausgewertet von Claude. Podcasts sind Meinungen, das Transkript kann Namen falsch schreiben.",
+  "ideas": [
+   {
+    "contra": "Ein Drittel des Wachstums kommt aus höheren Speicherpreisen, volle Lager binden Geld, Marge unter 5 %.",
+    "name": "Avnet",
+    "sym": "AVT",
+    "text": "Chip-Großhändler als Fieberthermometer der Branche. Umsatz +82 %, KGV etwa 5, Kurs rund 75 $, mittleres Kursziel 110 $."
+   },
+   {
+    "contra": "Bei unverheirateten Paaren mit ungleichen Einzahlungen steuerliche Folgen prüfen.",
+    "name": "Trade Republic Gemeinschaftskonto",
+    "sym": "",
+    "text": "2,5 % Zinsen (variabel) auf nicht investiertes Guthaben, gemeinsames Depot möglich."
+   }
+  ],
+  "themes": [
+   {
+    "pts": [
+     "Quartalsbericht an die SEC verpasst, erstmals seit 2006. Nvidia räumt materielle Schwächen in den internen Kontrollen ein.",
+     "Garantien für Kunden stiegen in 8 Monaten von 3,5 auf 11 Mrd. $, bei 53,5 Mrd. $ Bargeld.",
+     "Aktie rund 131 $, etwa 42 % unter dem Hoch vom Oktober.",
+     "Laut Semafor wollen einige Aufsichtsräte noch mehr Zeit. Die Frist am 9.12. könnte erneut platzen."
+    ],
+    "t": "Nvidia ist das Hauptrisiko",
+    "tone": "neg"
+   },
+   {
+    "pts": [
+     "Bloomberg: Neoclouds wie Nebius dürften bis 2030 rund 40 % weniger investieren als geplant.",
+     "Sandisk -12 %, Micron und Nebius je etwa -8 %, Infineon -3,5 %, Siemens Energy -2,7 %.",
+     "Anthropic dagegen +4,1 %: Die Börse belohnt eher, wer mit KI Umsatz macht, als die Zulieferer."
+    ],
+    "t": "KI-Infrastruktur unter Druck",
+    "tone": "neg"
+   },
+   {
+    "pts": [
+     "Tesla zeitweise -13 % auf rund 368 $. Baird stuft auf Neutral, JP Morgan senkt das Ziel auf 380 $.",
+     "Profiteur könnte Bezos sein: Blue Origin sammelt über 10 Mrd. $ ein (Bewertung über 140 Mrd. $), Amazon bucht 120 Starts."
+    ],
+    "t": "Tesla und SpaceX: Fusion geplatzt",
+    "tone": "neg"
+   },
+   {
+    "pts": [
+     "Mittwoch: Zinserhöhung um 0,25 Prozentpunkte gilt als sicher, entscheidend ist der Ausblick von Fed-Chef Warsh.",
+     "2018 lenkte die Fed erst nach rund 20 % Minus im S&P 500 ein. Kein schneller Rückenwind erwartet.",
+     "Ohne Haushalt bis Freitag droht ein US-Shutdown, das Pentagon plant schon für den Fall.",
+     "Vorbörslich am 8.12.: Nasdaq-Futures +0,6 %."
+    ],
+    "t": "Fed und Politik",
+    "tone": "neu"
+   },
+   {
+    "pts": [
+     "DAX hält sich besser, weil er wenig KI-Werte enthält: 25.799 Punkte (-0,5 %).",
+     "Stabilus +14 %, TKMS -5,2 %, Renk -6,3 % nach Abstufung durch JP Morgan.",
+     "Wahl in Sachsen-Anhalt am 8.12. kann die Bundesregierung weiter schwächen."
+    ],
+    "t": "Deutschland",
+    "tone": "pos"
+   }
+  ],
+  "updated": "8. Dezember 2026",
+  "watch": [
+   {
+    "d": "9.12.",
+    "t": "Nvidia muss den Quartalsbericht nachreichen"
+   },
+   {
+    "d": "10.12.",
+    "t": "Fed-Zinsentscheid, Huang erneut vor dem Geheimdienstausschuss"
+   },
+   {
+    "d": "11.12.",
+    "t": "Frist für den US-Haushalt (Shutdown-Risiko)"
+   },
+   {
+    "d": "17.12.",
+    "t": "Handelsminister Lutnick vor dem Senat (Exportkontrollen)"
+   }
+  ]
  },
  "radar": [
   {
@@ -465,44 +556,44 @@
  ],
  "report": [
   {
-   "h": "Wall Street gibt spürbar nach – Ausverkauf bei Tech-Aktien",
+   "h": "Wall Street schließt im Minus – Tech-Sektor bleibt unter Druck",
    "p": [
-    "Am 14. Dezember 2026 verzeichneten die US-Aktienmärkte deutliche Abgaben. Der S&P 500 sank um 1,15 % auf 6984,58 Punkte, während der technologisch ausgerichtete Nasdaq Composite um 1,18 % auf 23308,75 Punkte nachgab. Auch der Dow Jones verlor 1,01 % auf 48499,55 Punkte. Der Volatilitätsindex VIX stieg derweil um 5,85 % auf 24,61 Punkte.",
-    "Träger der Abwärtsbewegung waren erneut Sorgen über anhaltende Zinsanhebungen der US-Notenbank Fed sowie Bedenken hinsichtlich hoher Ausgaben für die KI-Infrastruktur. Die Rendite der 10-jährigen US-Staatsanleihen gab leicht um 0,49 % auf 4,86 % nach."
+    "Der US-Aktienmarkt verzeichnete am Handelstag vom 14. Dezember 2026 erneute Kursrückgänge. Der Leitindex S&P 500 sank um 1,15 % auf 6984,58 Punkte. Auch der technologielastige Nasdaq Composite gab um 1,18 % auf 23308,75 Punkte nach, während der Dow Jones Industrial Average 1,01 % auf 48499,55 Punkte einbüßte.",
+    "Die Marktunsicherheit spiegelte sich im Volatilitätsindex VIX wider, der um 5,85 % auf 24,61 Punkte stieg. Hauptverantwortlich für den Druck waren anhaltende Zweifel an der Nachhaltigkeit hoher KI-Investitionen sowie hawkische Kommentare aus den Reihen der US-Notenbank."
    ]
   },
   {
-   "h": "Sektorendruck bei Kommunikation und Technologie – Lichtblick Oracle",
+   "h": "Sektorenentwicklung: Versorger trotzen dem Trend, Tech leidet",
    "p": [
-    "Der Sektor Kommunikation (XLC -1,92 %) und der Technologiesektor (XLK -1,85 %) verzeichneten die stärksten Verluste. Aktien wie Meta Platforms (-4,10 %), Netflix (-4,01 %) und Nvidia (-3,07 %) gaben spürbar nach. Belastend wirkten Analystenwarnungen vor Finanzierungsproblemen bei Neocloud-Anbietern sowie Hinweise von JPMorgan, dass KI-Infrastrukturausgaben ab 2027 an eine Leistungsgrenze stoßen könnten.",
-    "Entgegen dem Markttrend legten Aktien von Oracle um 1,46 % zu. Der Software- und Cloud-Konzern überraschte mit einem Plus von 80 % im Cloud-Umsatz und schloss neue Großverträge mit Meta und Google ab. Defensive Sektoren wie Versorger (XLU +0,81 %) und zyklischer Konsum (XLY +0,14 %) hielten sich ebenfalls im Plus."
+    "Der Sektor Kommunikation (XLC -1,92 %) und der Technologiesektor (XLK -1,85 %) führten die Verliererliste an. Schwergewichte wie Meta Platforms (-4,10 %), Netflix (-4,01 %) und Nvidia (-3,07 %) verzeichneten deutliche Verluste. Äußerungen von Branchenexperten über ein mögliches Plateau bei den Investitionen in KI-Infrastrukturen ab 2027 dämpften die Stimmung.",
+    "Eine positive Ausnahme bildeten defensive Branchen: Der Versorgersektor (XLU) legte um 0,81 % zu, während der zyklische Konsum (XLY) sich mit einem leichten Plus von 0,14 % behauptete. Zudem stieg die Oracle-Aktie um 1,46 %, gestützt durch starkes Cloud-Wachstum."
    ]
   },
   {
-   "h": "Hawkische Notenbank-Signale und geopolitische Handelsabkommen",
+   "h": "Hawkische Notenbank-Aussagen belasten Zinsaussichten",
    "p": [
-    "Auf der geldpolitischen Seite bekräftigte der Präsident der St. Louis Fed, Musalem, eine hawkische Haltung und forderte weitere Zinsschritte zur Kontrolle der Inflation. Dies dämpfte die Hoffnungen auf ein baldiges Ende des Zinszyklus.",
-    "Auf internationaler Ebene verkündete US-Präsident Donald Trump am Rande des G20-Gipfels neue bilaterale Handelsabkommen mit Indien und Vietnam. In Deutschland schloss der DAX mit einem leichten Plus von 0,17 % bei 25.358,32 Punkten, gestützt von Autowerten wie BMW (+2,83 %)."
+    "Für erneute Beunruhigung sorgten Aussagen führender Notenbanker. So signalisierten New York Fed-Präsident Williams und St. Louis Fed-Präsident Musalem die Notwendigkeit weiterer Zinsanhebungen, da die Inflation trotz Dämpfungssignalen hartnäckig bleibe.",
+    "Die Rendite der 10-jährigen US-Staatsanleihen gab leicht auf 4,86 % nach. In Europa zeigte sich der DAX robuster und schloss gestützt auf Automobilwerte mit +0,17 % bei 25.358,32 Punkten."
    ]
   }
  ],
  "risks": [
-  "Anhaltende Zinsanhebungen durch hawkische Notenbank-Vertreter der Fed.",
-  "Finanzierungsprobleme und Ausgaben-Stagnation bei KI-Infrastrukturprojekten.",
-  "Verzögerungen in der Luftfahrt-Lieferkette und bei der Flugzeugproduktion."
+  "Weitere Anhebungen des US-Leitzinses durch die Federal Reserve.",
+  "Mögliches Erreichen einer Ausgaben-Obergrenze bei KI-Infrastrukturprojekten.",
+  "Anhaltende Produktions- und Flottenerneuerungsverzögerungen im Luftfahrtsektor."
  ],
  "scenarios": [
   {
-   "t": "Ausweitung der KI-Korrektur belaste Indizes weiter",
-   "x": "Sollten Finanzierungsengpässe bei Neocloud-Kunden zunehmen, könnten Halbleiter- und Tech-Aktien weiter unter Druck geraten."
+   "t": "Fortgesetzter Druck auf Tech- und KI-Aktien",
+   "x": "Sollten die Ausgaben für KI-Infrastruktur stagnieren, könnten Halbleiter- und Cloud-Titel weiter nachgeben."
   },
   {
-   "t": "Defensive Umschichtungen stützen den Markt",
-   "x": "Investoren könnten verstärkt in defensive Bereiche wie Versorger und Konsumgüter ausweichen, was den Gesamtabsturz dämpft."
+   "t": "Umschichtung in defensive Marktsektoren",
+   "x": "Investoren könnten verstärkt in Versorger-, Pharma- und Konsumwerte flüchten, um Risiken abzufedern."
   },
   {
-   "t": "Handelsabkommen bringen Impulse für den globalen Handel",
-   "x": "Neue Abkommen der US-Regierung mit Indien und Vietnam könnten mittelfristig den internationalen Handel beflügeln."
+   "t": "Entlastung durch internationale Handelsabkommen",
+   "x": "Bilaterale Handelsabkommen könnten die globale Konjunktur stützen und dem Markt Gegenwind nehmen."
   }
  ],
  "sectors": [
@@ -552,7 +643,7 @@
   }
  ],
  "sectorsNote": "1-Tages-Veränderung der S&P-500-Sektor-ETFs am 14. Dezember 2026.",
- "summary": "Am 14. Dezember 2026 gaben die US-Börsen erneut spürbar nach. Der S&P 500 verlor 1,15 %, der Nasdaq Composite gab um 1,18 % nach und der Dow Jones sank um 1,01 %. Tech- und Kommunikationswerte führten die Verluste an, während Oracle nach starken Q2-Zahlen zulegen konnte und defensive Versorger im Plus schlossen.",
+ "summary": "Die US-Börsen gaben am 14. Dezember 2026 erneut nach. Der S&P 500 verlor 1,15 %, während der Nasdaq Composite um 1,18 % nachgab. Grund hierfür waren hawkische Fed-Signale sowie anhaltende KI-Sorgen. Oracle und Versorgerwerte verzeichneten hingegen Zugewinne.",
  "ticker": [
   "FOREXCOM:SPXUSD",
   "NASDAQ:NDX",
@@ -563,144 +654,24 @@
   "NYSE:ORCL",
   "BITSTAMP:BTCUSD"
  ],
- "tl": "US-Indizes fielen am 14. Dezember um über 1 %, belastet von anhaltenden Inflations- und KI-Sorgen. Während Oracle und Versorger stützten, gaben Boeing, Tech- und Kommunikationsaktien spürbar nach.",
+ "tl": "US-Börsen gaben am 14. Dezember nach, belastet von hawkischen Fed-Aussagen und Schwäche bei Big Tech. Oracle und defensive Versorger verzeichneten Zugewinne.",
  "today": [
   {
-   "h": "Tech-Aktien belasten US-Indizes erneut",
-   "x": "Sorgen über hohe Infrastrukturkosten und hawkische Fed-Aussagen drückten S&P 500 und Nasdaq um über 1 % ins Minus."
+   "h": "Big Tech belastet die US-Indizes",
+   "x": "Sorgen über eine Obergrenze bei KI-Ausgaben und hawkische Notenbanker drückten Nasdaq und S&P 500 ins Minus."
   },
   {
-   "h": "Oracle glänzt mit Cloud-Wachstum",
-   "x": "Trotz des Gesamtrutsches stieg Oracle nach starken Zahlen und neuen Cloud-Verträgen mit Meta und Google an."
+   "h": "Oracle trotzt dem negativen Trend",
+   "x": "Dank starkem Cloud-Wachstum und neuen Großverträgen stieg die Oracle-Aktie um 1,46 %."
   },
   {
-   "h": "Boeing gerät nach Produktions-Verzögerung unter Druck",
-   "x": "Probleme bei der Motorenversorgung bremsen den Cashflow-Aufbau des Flugzeugbauers spürbar aus."
+   "h": "Boeing erleidet deutliche Verluste",
+   "x": "Produktionsengpässe und Triebwerksprobleme drückten den Kurs des Flugzeugbauers um über 5 %."
   }
  ],
- "updated": "15. Dezember 2026",
- "podcasts": {
-  "updated": "8. Dezember 2026",
-  "how": "Transkribiert mit Scriptivox, ausgewertet von Claude. Podcasts sind Meinungen, das Transkript kann Namen falsch schreiben.",
-  "episodes": [
-   {
-    "show": "Alles auf Aktien (WELT)",
-    "title": "Musks geplatzte Megafusion und die Neocloud-Dämmerung",
-    "date": "8.12.2026",
-    "dur": "26 Min.",
-    "url": "https://podcasts.apple.com/de/podcast/musks-geplatzte-megafusion-und-die-neocloud-d%C3%A4mmerung/id1549709271?i=1000806301811"
-   },
-   {
-    "show": "Alles auf Aktien (WELT)",
-    "title": "Nvidias Bilanz-Schock und das große KI-Verschlüsselungsbeben",
-    "date": "7.12.2026",
-    "dur": "22 Min.",
-    "url": "https://podcasts.apple.com/de/podcast/nvidias-bilanz-schock-und-das-gro%C3%9Fe-ki-verschl%C3%BCsselungsbeben/id1549709271?i=1000806100318"
-   },
-   {
-    "show": "Wall Street Breakfast (Seeking Alpha)",
-    "title": "Pentagon Readies Ukraine Aid Halt",
-    "date": "8.12.2026",
-    "dur": "3 Min.",
-    "url": "https://api.spreaker.com/download/episode/76921526/wsb_shadow_2026_12_08_am_pentagon_readies_ukraine_aid_halt.mp3"
-   }
-  ],
-  "themes": [
-   {
-    "t": "Nvidia ist das Hauptrisiko",
-    "tone": "neg",
-    "pts": [
-     "Quartalsbericht an die SEC verpasst, erstmals seit 2006. Nvidia räumt materielle Schwächen in den internen Kontrollen ein.",
-     "Garantien für Kunden stiegen in 8 Monaten von 3,5 auf 11 Mrd. $, bei 53,5 Mrd. $ Bargeld.",
-     "Aktie rund 131 $, etwa 42 % unter dem Hoch vom Oktober.",
-     "Laut Semafor wollen einige Aufsichtsräte noch mehr Zeit. Die Frist am 9.12. könnte erneut platzen."
-    ]
-   },
-   {
-    "t": "KI-Infrastruktur unter Druck",
-    "tone": "neg",
-    "pts": [
-     "Bloomberg: Neoclouds wie Nebius dürften bis 2030 rund 40 % weniger investieren als geplant.",
-     "Sandisk -12 %, Micron und Nebius je etwa -8 %, Infineon -3,5 %, Siemens Energy -2,7 %.",
-     "Anthropic dagegen +4,1 %: Die Börse belohnt eher, wer mit KI Umsatz macht, als die Zulieferer."
-    ]
-   },
-   {
-    "t": "Tesla und SpaceX: Fusion geplatzt",
-    "tone": "neg",
-    "pts": [
-     "Tesla zeitweise -13 % auf rund 368 $. Baird stuft auf Neutral, JP Morgan senkt das Ziel auf 380 $.",
-     "Profiteur könnte Bezos sein: Blue Origin sammelt über 10 Mrd. $ ein (Bewertung über 140 Mrd. $), Amazon bucht 120 Starts."
-    ]
-   },
-   {
-    "t": "Fed und Politik",
-    "tone": "neu",
-    "pts": [
-     "Mittwoch: Zinserhöhung um 0,25 Prozentpunkte gilt als sicher, entscheidend ist der Ausblick von Fed-Chef Warsh.",
-     "2018 lenkte die Fed erst nach rund 20 % Minus im S&P 500 ein. Kein schneller Rückenwind erwartet.",
-     "Ohne Haushalt bis Freitag droht ein US-Shutdown, das Pentagon plant schon für den Fall.",
-     "Vorbörslich am 8.12.: Nasdaq-Futures +0,6 %."
-    ]
-   },
-   {
-    "t": "Deutschland",
-    "tone": "pos",
-    "pts": [
-     "DAX hält sich besser, weil er wenig KI-Werte enthält: 25.799 Punkte (-0,5 %).",
-     "Stabilus +14 %, TKMS -5,2 %, Renk -6,3 % nach Abstufung durch JP Morgan.",
-     "Wahl in Sachsen-Anhalt am 8.12. kann die Bundesregierung weiter schwächen."
-    ]
-   }
-  ],
-  "ideas": [
-   {
-    "sym": "AVT",
-    "name": "Avnet",
-    "text": "Chip-Großhändler als Fieberthermometer der Branche. Umsatz +82 %, KGV etwa 5, Kurs rund 75 $, mittleres Kursziel 110 $.",
-    "contra": "Ein Drittel des Wachstums kommt aus höheren Speicherpreisen, volle Lager binden Geld, Marge unter 5 %."
-   },
-   {
-    "sym": "",
-    "name": "Trade Republic Gemeinschaftskonto",
-    "text": "2,5 % Zinsen (variabel) auf nicht investiertes Guthaben, gemeinsames Depot möglich.",
-    "contra": "Bei unverheirateten Paaren mit ungleichen Einzahlungen steuerliche Folgen prüfen."
-   }
-  ],
-  "watch": [
-   {
-    "d": "9.12.",
-    "t": "Nvidia muss den Quartalsbericht nachreichen"
-   },
-   {
-    "d": "10.12.",
-    "t": "Fed-Zinsentscheid, Huang erneut vor dem Geheimdienstausschuss"
-   },
-   {
-    "d": "11.12.",
-    "t": "Frist für den US-Haushalt (Shutdown-Risiko)"
-   },
-   {
-    "d": "17.12.",
-    "t": "Handelsminister Lutnick vor dem Senat (Exportkontrollen)"
-   }
-  ],
-  "conflicts": [
-   "Fusion: Laut Alles auf Aktien sollte SpaceX Tesla übernehmen, laut Wall Street Breakfast Tesla SpaceX.",
-   "Ölpreis: 90 $ (Brent) im einen, 82,45 $ (vermutlich WTI) im anderen Podcast."
-  ],
-  "take": "Die Woche hängt an Nvidias Bericht am 9.12. und der Fed am 10.12. Kommt der Bericht wieder zu spät, bleiben Chipwerte und KI-Infrastruktur unter Druck. Keine Anlageberatung."
- },
- "meta": {
-  "engine": "gemini",
-  "model": "gemini-3.5-flash",
-  "search": false,
-  "tavily": true,
-  "ntfy": true,
-  "run": "2026-12-15T07:12Z"
- },
+ "updated": "16. Dezember 2026",
  "track": {
-  "updated": "15. Dezember 2026",
+  "updated": "16. Dezember 2026",
   "days": 5,
   "lessons": [
    {
@@ -752,6 +723,16 @@
     "date": "2026-12-15",
     "sym": "PHM",
     "text": "Branchenweiter Druck wiegt meist schwerer als positive Einzelanalysen von Banken."
+   },
+   {
+    "date": "2026-12-16",
+    "sym": "ASO",
+    "text": "Einzelne Anhebungen von Kurszielen reichen oft nicht aus, um eine Aktie gegen abwärtsausgerichteten Marktdruck zu schützen."
+   },
+   {
+    "date": "2026-12-16",
+    "sym": "ASO",
+    "text": "Analysten-Optimismus kann kurzfristige Schwächen im Sektor oder im Gesamtmarkt nicht immer kompensieren."
    }
   ],
   "items": [
@@ -1351,7 +1332,12 @@
     "why": "Tigress Financial bekräftigte die Kaufempfehlung und hob das Kursziel von 136 USD auf 170 USD an.",
     "entry": 132.41,
     "spy0": 703.5,
-    "verdict": "offen"
+    "verdict": "Treffer",
+    "now": 129.72,
+    "perf": -2.0,
+    "spy": -2.1,
+    "checked": "2026-12-16",
+    "post": "Die Einschätzung traf zu, da sich die Aktie leicht besser als der Gesamtmarkt (SPY -2,1 %) hielt. Positive Analysteneinschätzungen gaben Rückhalt trotz überkaufter Indikatoren."
    },
    {
     "id": "2026-12-11|Claude-Idee|ASO|Kaufidee prüfen",
@@ -1364,7 +1350,12 @@
     "why": "Guggenheim erhöhte das Kursziel auf 70 USD bei anhaltender Buy-Einstufung.",
     "entry": 59.4,
     "spy0": 703.5,
-    "verdict": "offen"
+    "verdict": "Fehlschlag",
+    "now": 56.98,
+    "perf": -4.1,
+    "spy": -2.1,
+    "checked": "2026-12-16",
+    "post": "Die Aktie verlor 4,1 % und hängte den SPY deutlich ab, obwohl Guggenheim das Kursziel angehoben hatte."
    },
    {
     "id": "2026-12-11|Claude-Idee|AVGO|Kaufidee prüfen",
@@ -1377,7 +1368,12 @@
     "why": "Morningstar stuft die Aktie als unterbewertet ein und vergibt ein 5-Sterne-Rating dank starkem KI-Umsatzwachstum.",
     "entry": 322.66,
     "spy0": 703.5,
-    "verdict": "offen"
+    "verdict": "Treffer",
+    "now": 349.95,
+    "perf": 8.5,
+    "spy": -2.1,
+    "checked": "2026-12-16",
+    "post": "Starke Q4-Quartalszahlen mit übertroffenen Umsatz- und Gewinnerwartungen sowie der KI-Boom trieben die Aktie um 8,5 % nach oben."
    },
    {
     "id": "2026-12-11|Claude-Idee|TGT|Eher meiden",
@@ -1390,7 +1386,12 @@
     "why": "Goldman Sachs stufte die Aktie auf Sell ab und senkte das Kursziel angesichts sinkender Kundenfrequenz.",
     "entry": 164.99,
     "spy0": 703.5,
-    "verdict": "offen"
+    "verdict": "Treffer",
+    "now": 158.61,
+    "perf": -3.9,
+    "spy": -2.1,
+    "checked": "2026-12-16",
+    "post": "Die Warnung war korrekt: Sorgen über sinkende Kundenfrequenzen und die Abstufung auf Sell drückten den Kurs um 3,9 % ins Minus."
    },
    {
     "id": "2026-12-11|Bank of America|RBLX|Kauf",
@@ -1403,7 +1404,12 @@
     "why": "Hochstufung von Neutral auf Buy und Anhebung des Kursziels von 48 USD auf 80 USD.",
     "entry": 69.66,
     "spy0": 703.5,
-    "verdict": "offen"
+    "verdict": "Treffer",
+    "now": 71.65,
+    "perf": 2.9,
+    "spy": -2.1,
+    "checked": "2026-12-16",
+    "post": "Die Hochstufung von Bank of America zeigte Wirkung. Die Aktie stieg um 2,9 % und entwickelte sich gegen den fallenden Markt positiv."
    },
    {
     "id": "2026-12-11|Tigress Financial|DIS|Kauf",
@@ -1416,7 +1422,12 @@
     "why": "Bekräftigung der Buy-Einstufung und Anhebung des Kursziels auf 170 USD gestützt auf Gewinnwachstum.",
     "entry": 132.41,
     "spy0": 703.5,
-    "verdict": "offen"
+    "verdict": "Treffer",
+    "now": 129.72,
+    "perf": -2.0,
+    "spy": -2.1,
+    "checked": "2026-12-16",
+    "post": "Die Einschätzung war knapp ein Treffer, da Disney die Performance des SPY um 0,1 % übertraf und sich in einem schwachen Marktumfeld behauptete."
    },
    {
     "id": "2026-12-11|Guggenheim|ASO|Kauf",
@@ -1429,7 +1440,12 @@
     "why": "Anhebung des Kursziels auf 70 USD bei Aufrechterhaltung der Kaufempfehlung.",
     "entry": 59.4,
     "spy0": 703.5,
-    "verdict": "offen"
+    "verdict": "Fehlschlag",
+    "now": 56.98,
+    "perf": -4.1,
+    "spy": -2.1,
+    "checked": "2026-12-16",
+    "post": "Die Kaufempfehlung schlug fehl. Die Aktie gab um 4,1 % nach und unterlag dem Gesamtmarkt deutlich."
    },
    {
     "id": "2026-12-11|Goldman Sachs|TGT|Skeptisch",
@@ -1442,7 +1458,12 @@
     "why": "Abstufung auf Sell und Senkung des Kursziels aufgrund von Margensorgen.",
     "entry": 164.99,
     "spy0": 703.5,
-    "verdict": "offen"
+    "verdict": "Treffer",
+    "now": 158.61,
+    "perf": -3.9,
+    "spy": -2.1,
+    "checked": "2026-12-16",
+    "post": "Die Skepsis war begründet: Die eigenen Befürchtungen bezüglich Margen und Frequenz spiegelten sich im Kursverlust von 3,9 % wider."
    },
    {
     "id": "2026-12-11|Bernstein|ADBE|Neutral",
@@ -1455,7 +1476,11 @@
     "why": "Abstufung auf Market Perform und Senkung des Kursziels von 373 USD auf 215 USD nach schwacher Umsatzprognose.",
     "entry": 204.015,
     "spy0": 703.5,
-    "verdict": "offen"
+    "verdict": "nicht bewertet",
+    "now": 198.12,
+    "perf": -2.9,
+    "spy": -2.1,
+    "checked": "2026-12-16"
    },
    {
     "id": "2026-12-12|Claude-Idee|AVGO|Kaufidee prüfen",
@@ -1663,6 +1688,110 @@
     "why": "Herabstufung von Overweight auf Equal-Weight und Reduzierung des Kursziels auf 64 USD.",
     "entry": 60.23,
     "spy0": 697.43,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-16|Claude-Idee|BAYN|Kaufidee prüfen",
+    "date": "2026-12-16",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "BAYN",
+    "tv": "XETR:BAYN",
+    "call": "Kaufidee prüfen",
+    "why": "JPMorgan bekräftigt Buy mit Ziel 70 Euro, während die Aktie deutliche Erholungszeichen zeigt.",
+    "entry": 56.48,
+    "spy0": 688.57,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-16|Claude-Idee|ORCL|Kaufidee prüfen",
+    "date": "2026-12-16",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "ORCL",
+    "tv": "NYSE:ORCL",
+    "call": "Kaufidee prüfen",
+    "why": "Starkes Cloud-Wachstum (+80 %) und neue Partnerschaften stützen den Kurs entgegen dem Markt trend.",
+    "entry": 108.32,
+    "spy0": 688.57,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-16|Claude-Idee|PFE|Beobachten",
+    "date": "2026-12-16",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "PFE",
+    "tv": "NYSE:PFE",
+    "call": "Beobachten",
+    "why": "HSBC stufte die Aktie auf Buy hoch, wenngleich das Unternehmen für 2027 verhaltene Verkaufszahlen erwartet.",
+    "entry": 26.59,
+    "spy0": 688.57,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-16|Claude-Idee|NVDA|Eher meiden",
+    "date": "2026-12-16",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "NVDA",
+    "tv": "NASDAQ:NVDA",
+    "call": "Eher meiden",
+    "why": "Bank of America kappte das Kursziel um 36 %; Bedenken über Ausgaben-Obergrenzen belasten den Sektor weiter.",
+    "entry": 119.22,
+    "spy0": 688.57,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-16|JPMorgan|BAYN|Kauf",
+    "date": "2026-12-16",
+    "src": "Experte",
+    "who": "JPMorgan",
+    "sym": "BAYN",
+    "tv": "XETR:BAYN",
+    "call": "Kauf",
+    "why": "JPMorgan bestätigte die Overweight-Einstufung und sieht ein deutliches Kurspotenzial mit Ziel 70 Euro.",
+    "entry": 56.48,
+    "spy0": 688.57,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-16|Bank of America|NVDA|Kauf",
+    "date": "2026-12-16",
+    "src": "Experte",
+    "who": "Bank of America",
+    "sym": "NVDA",
+    "tv": "NASDAQ:NVDA",
+    "call": "Kauf",
+    "why": "Kürzung des Kursziels von 280 auf 180 USD, behält aber die Kaufempfehlung bei.",
+    "entry": 119.22,
+    "spy0": 688.57,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-16|UBS|EOAN|Neutral",
+    "date": "2026-12-16",
+    "src": "Experte",
+    "who": "UBS",
+    "sym": "EOAN",
+    "tv": "XETR:EOAN",
+    "call": "Neutral",
+    "why": "Abstufung von Kaufen auf Neutral bei unverändertem Kursziel von 21 Euro.",
+    "entry": 18.8,
+    "spy0": 688.57,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-16|Goldman Sachs|OVV|Neutral",
+    "date": "2026-12-16",
+    "src": "Experte",
+    "who": "Goldman Sachs",
+    "sym": "OVV",
+    "tv": "NYSE:OVV",
+    "call": "Neutral",
+    "why": "Herabstufung von Buy auf Neutral und Senkung des Kursziels von 76 auf 61 Dollar.",
+    "entry": 52.42,
+    "spy0": 688.57,
     "verdict": "offen"
    }
   ]
@@ -2437,5 +2566,13 @@
     }
    ]
   }
- ]
+ ],
+ "meta": {
+  "engine": "gemini",
+  "model": "gemini-3.5-flash",
+  "search": false,
+  "tavily": true,
+  "ntfy": true,
+  "run": "2026-12-16T06:09Z"
+ }
 }
