@@ -119,12 +119,15 @@ Der Tab "Podcasts" (auf dem iPhone unter "Mehr", dazu ein Hinweis oben in der An
 
 Hinweis: Arbeiten zwei Claude-Sitzungen gleichzeitig am Repository, kann eine die Änderungen der anderen überschreiben. Lass Änderungen an `index.html` möglichst nur in einer Sitzung laufen.
 
-## Der Bot mit eigenem Depot
+## Das Bot-Duell
 
-- **Was er tut:** `bot.py` führt ein eigenes Depot mit virtuellem Geld und echten Kursen (Yahoo Finance, Xetra bis 15 Minuten verzögert). Er kauft, verkauft und zieht Stops nach, ohne dass ihr etwas tun müsst. Kein Broker, kein Echtgeld.
-- **Wann:** Montag bis Freitag stündlich von 08:17 bis 20:17 UTC (`.github/workflows/bot.yml`). Bei jedem Lauf prüft er Stops und Ziele, etwa alle zwei bis drei Stunden entscheidet er neu.
-- **Startgeld setzen:** Auf GitHub unter Actions, "Bot-Depot", "Run workflow". "Neu starten" wählen und den Betrag eintragen. Dort gibt es auch "Geld einzahlen", "Pause" und "Weiter".
-- **Kosten:** 1 Euro pro Order, Spread 0,05 bis 0,4 % (US-Aktien 0,1 % mehr), Abgeltungsteuer 26,375 % über 1.000 Euro Freibetrag mit Verlustverrechnung. Die Werte stehen oben in `bot.py`.
-- **Lernen:** Nach jedem Verkauf schreibt Gemini auf, woran es lag. Daraus werden Regeln, die spätere Trades bestätigen oder widerlegen. Schlechte Regeln fallen weg. Arten von Trades mit Verlust handelt der Bot kleiner (zwischen 50 und 125 % der Größe).
-- **Mitteilungen:** In ntfy das Thema mit der Endung `-bot` abonnieren.
-- **Dateien:** `bot.json` ist das Depot. `form.py` prüft die Tagesdaten, damit ein falsches Feld die Seite nicht mehr lahmlegt.
+- **Drei Bots:** Vorsichtig, Ausgewogen und Mutig führen je ein eigenes Depot mit virtuellem Geld und echten Kursen (Yahoo Finance, Xetra bis 15 Minuten verzögert). Jeder hat eigene Grenzen und lernt nur aus seinen eigenen Trades. Kein Broker, kein Echtgeld. Die Grenzen stehen oben in `bot.py` unter `PROFILE`.
+- **Wann:** Montag bis Freitag stündlich von 08:17 bis 20:17 UTC (`.github/workflows/bot.yml`). Bei jedem Lauf werden Stops und Ziele geprüft, höchstens zwei Bots entscheiden neu.
+- **Startgeld setzen:** Auf GitHub unter Actions, "Bot-Depot", "Run workflow". "Neu starten", den Bot und den Betrag wählen. Dort gibt es auch "Geld einzahlen", "Pause", "Weiter" und "Wochenbericht" (Zwischenstand).
+- **Quartalszahlen:** Termine kommen von Yahoo. Vorsichtig kauft 7 Tage davor nicht und verkauft am Tag davor, Ausgewogen kauft 3 Tage davor nicht, Mutig nur mit halber Größe. Bei geschätzten Terminen gelten 2 Tage mehr.
+- **Kosten:** 1 Euro pro Order, Spread 0,05 bis 0,4 % (US-Aktien 0,1 % mehr), Abgeltungsteuer 26,375 % über 1.000 Euro Freibetrag mit Verlustverrechnung.
+- **Lernen:** Nach jedem Verkauf schreibt Gemini auf, woran es lag. Daraus werden Regeln, die spätere Trades bestätigen oder widerlegen. Arten von Trades mit Verlust werden kleiner gehandelt (50 bis 125 % der Größe).
+- **Wochenbericht:** Samstags, bei einem Ausfall spätestens am Montag. Die Zahlen rechnet der Code, nur der Text kommt vom Modell.
+- **Fragen:** Im Reiter Bot unter "Fragen". Die Antwort kommt immer aus den gespeicherten Notizen in `bot.json`, mit Gemini-Key im Browser ausführlicher.
+- **Mitteilungen:** In ntfy die Themen mit der Endung `-bot` (Trades) und `-woche` (Wochenbericht) abonnieren.
+- **Dateien:** `bot.json` enthält alle Depots. `form.py` prüft die Tagesdaten, damit ein falsches Feld die Seite nicht mehr lahmlegt.
