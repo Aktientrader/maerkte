@@ -1,0 +1,186 @@
+{
+ "v": 1,
+ "nr": 1,
+ "status": "an",
+ "start": 3000.0,
+ "eingezahlt": 3000.0,
+ "seit": "2026-12-22T19:45Z",
+ "cash": 1998.01,
+ "pos": [
+  {
+   "id": "1-DIS-2026-12-22T19:46Z",
+   "sym": "DIS",
+   "tv": "NYSE:DIS",
+   "name": "Walt Disney Company (The)",
+   "cur": "USD",
+   "stk": 4.0514,
+   "kosten": 500.99,
+   "px0": 131.94,
+   "px": 131.94,
+   "wert": 499.25,
+   "auf": "2026-12-22T19:46Z",
+   "ev": 1797968787,
+   "stop": 125.343,
+   "ziel": 145.134,
+   "stop0": 5.0,
+   "ziel0": 10.0,
+   "tage": 30,
+   "setup": "Trend",
+   "sicher": 3,
+   "these": "Disney profitiert von starkem Momentum im Mediengeschäft und dem jüngsten Kassenerfolg von Avengers: Doomsday. Der Kurs notiert stabil über dem 50-Tage-Durchschnitt.",
+   "falsch": "Wenn der Kurs unter den 50-Tage-Schnitt zurückfällt und die Gewinne wieder vollständig abverkauft werden.",
+   "regeln": [
+    "Trends"
+   ],
+   "hi": 0.0,
+   "lo": 0.0,
+   "divs": 0.0,
+   "bench0": 679.5554310264314,
+   "lage": {
+    "t1": 0.9,
+    "t5": 1.7,
+    "t20": 9.7,
+    "rsi": 51.6,
+    "sma50": 9.3,
+    "vola": 1.4
+   }
+  },
+  {
+   "id": "1-LMT-2026-12-22T19:46Z",
+   "sym": "LMT",
+   "tv": "NYSE:LMT",
+   "name": "Lockheed Martin Corporation",
+   "cur": "USD",
+   "stk": 0.8684,
+   "kosten": 501.0,
+   "px0": 615.555,
+   "px": 615.555,
+   "wert": 499.25,
+   "auf": "2026-12-22T19:46Z",
+   "ev": 1797968787,
+   "stop": 581.6995,
+   "ziel": 670.9549,
+   "stop0": 5.5,
+   "ziel0": 9.0,
+   "tage": 30,
+   "setup": "Nachricht",
+   "sicher": 3,
+   "these": "Neue US-Militärverträge über 57 Millionen Dollar und die ungebrochene F-35-Nachfrage sichern den stabilen Aufwärtstrend ab.",
+   "falsch": "Wenn der Kurs trotz Auftragsmeldungen unter den jüngsten Konsolidierungsbereich fällt.",
+   "regeln": [
+    "Bei Rü"
+   ],
+   "hi": 0.0,
+   "lo": 0.0,
+   "divs": 0.0,
+   "bench0": 679.5554310264314,
+   "lage": {
+    "t1": 0.9,
+    "t5": 4.6,
+    "t20": 7.7,
+    "rsi": 53.8,
+    "sma50": 3.5,
+    "vola": 1.7
+   }
+  }
+ ],
+ "trades": [],
+ "regeln": [],
+ "rid": 0,
+ "log": [
+  {
+   "t": "2026-12-22T19:45Z",
+   "typ": "info",
+   "sym": "",
+   "txt": "Depot 1 gestartet mit 3.000,00 €."
+  },
+  {
+   "t": "2026-12-22T19:46Z",
+   "typ": "kauf",
+   "sym": "DIS",
+   "txt": "4,0514 Stück für 500,99 €. Disney profitiert von starkem Momentum im Mediengeschäft und dem jüngsten Kassenerfolg von Avengers: Doomsday. Der Kurs notiert stabil über dem 50-Tage-Durchschnitt."
+  },
+  {
+   "t": "2026-12-22T19:46Z",
+   "typ": "kauf",
+   "sym": "LMT",
+   "txt": "0,8684 Stück für 501,00 €. Neue US-Militärverträge über 57 Millionen Dollar und die ungebrochene F-35-Nachfrage sichern den stabilen Aufwärtstrend ab."
+  }
+ ],
+ "entsch": [
+  {
+   "t": "2026-12-22T19:46Z",
+   "gedanke": "Der Markt zeigt sich zur Weihnachtsrally stabil und ich starte mit ersten disziplinierten Positionen, um Barbestände marktkonform abzubauen. Ich wähle trendstarke Werte mit konkreten operativen Treibern bei kontrolliertem Risiko.",
+   "getan": [
+    {
+     "art": "kauf",
+     "sym": "DIS",
+     "txt": "500,99 €, Stop 5,0 % darunter"
+    },
+    {
+     "art": "kauf",
+     "sym": "LMT",
+     "txt": "501,00 €, Stop 5,5 % darunter"
+    }
+   ],
+   "nein": []
+  }
+ ],
+ "kurve": [
+  [
+   "2026-12-22T19:45Z",
+   2996.51,
+   3000.0
+  ]
+ ],
+ "bench": 4.414650907091808,
+ "wunsch": [
+  "MSFT",
+  "NVDA",
+  "AAPL",
+  "AMZN"
+ ],
+ "steuer": {
+  "jahr": 2026,
+  "aktien": 0.0,
+  "div": 0.0,
+  "vortrag": 0.0,
+  "gezahlt": 0.0
+ },
+ "gebuehren": 2.0,
+ "spread": 1.5,
+ "steuer_ges": 0.0,
+ "geprueft": "2026-12-22T19:45Z",
+ "zuletzt": "2026-12-22T19:46Z",
+ "meta": {
+  "lauf": "2026-12-22T19:46Z",
+  "grund": "entschieden",
+  "eurusd": 1.0707,
+  "dienst": "Gemini",
+  "modell": "gemini-3.8-flash",
+  "naechste_std": 2.4,
+  "kosten": {
+   "gebuehr": 1.0,
+   "steuer": 0.26375,
+   "frei": 1000.0
+  },
+  "grenzen": {
+   "pos": 8,
+   "anteil": 0.2,
+   "risiko": 0.015
+  }
+ },
+ "stat": {
+  "alle": {
+   "n": 0,
+   "treffer": null,
+   "schnitt": null,
+   "gegen_markt": null,
+   "euro": 0
+  },
+  "setup": {},
+  "sicher": {},
+  "ursache": {},
+  "profitfaktor": null
+ }
+}
