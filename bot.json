@@ -5,21 +5,21 @@
  "start": 3000.0,
  "eingezahlt": 3000.0,
  "seit": "2026-12-22T19:45Z",
- "cash": 1998.01,
+ "cash": 1497.0,
  "pos": [
   {
    "id": "1-DIS-2026-12-22T19:46Z",
    "sym": "DIS",
    "tv": "NYSE:DIS",
-   "name": "Walt Disney Company (The)",
+   "name": "Walt Disney Company",
    "cur": "USD",
    "stk": 4.0514,
    "kosten": 500.99,
    "px0": 131.94,
-   "px": 131.94,
-   "wert": 499.25,
+   "px": 131.95,
+   "wert": 499.24,
    "auf": "2026-12-22T19:46Z",
-   "ev": 1797968787,
+   "ev": 1797969342,
    "stop": 125.343,
    "ziel": 145.134,
    "stop0": 5.0,
@@ -29,9 +29,7 @@
    "sicher": 3,
    "these": "Disney profitiert von starkem Momentum im Mediengeschäft und dem jüngsten Kassenerfolg von Avengers: Doomsday. Der Kurs notiert stabil über dem 50-Tage-Durchschnitt.",
    "falsch": "Wenn der Kurs unter den 50-Tage-Schnitt zurückfällt und die Gewinne wieder vollständig abverkauft werden.",
-   "regeln": [
-    "Trends"
-   ],
+   "regeln": [],
    "hi": 0.0,
    "lo": 0.0,
    "divs": 0.0,
@@ -54,10 +52,10 @@
    "stk": 0.8684,
    "kosten": 501.0,
    "px0": 615.555,
-   "px": 615.555,
-   "wert": 499.25,
+   "px": 614.705,
+   "wert": 498.51,
    "auf": "2026-12-22T19:46Z",
-   "ev": 1797968787,
+   "ev": 1797969342,
    "stop": 581.6995,
    "ziel": 670.9549,
    "stop0": 5.5,
@@ -67,11 +65,9 @@
    "sicher": 3,
    "these": "Neue US-Militärverträge über 57 Millionen Dollar und die ungebrochene F-35-Nachfrage sichern den stabilen Aufwärtstrend ab.",
    "falsch": "Wenn der Kurs trotz Auftragsmeldungen unter den jüngsten Konsolidierungsbereich fällt.",
-   "regeln": [
-    "Bei Rü"
-   ],
+   "regeln": [],
    "hi": 0.0,
-   "lo": 0.0,
+   "lo": -0.1,
    "divs": 0.0,
    "bench0": 679.5554310264314,
    "lage": {
@@ -81,6 +77,42 @@
     "rsi": 53.8,
     "sma50": 3.5,
     "vola": 1.7
+   }
+  },
+  {
+   "id": "1-AMZN-2026-12-22T19:57Z",
+   "sym": "AMZN",
+   "tv": "NASDAQ:AMZN",
+   "name": "Amazon.com, Inc.",
+   "cur": "USD",
+   "stk": 1.9658,
+   "kosten": 501.01,
+   "px0": 271.955,
+   "px": 271.955,
+   "wert": 499.26,
+   "auf": "2026-12-22T19:57Z",
+   "ev": 1797969422,
+   "stop": 256.9975,
+   "ziel": 304.5896,
+   "stop0": 5.5,
+   "ziel0": 12.0,
+   "tage": 30,
+   "setup": "Trend",
+   "sicher": 3,
+   "these": "Amazon zeigt konsistente Stärke über 5, 20 und 60 Tage und notiert mehr als 5 % über seinem 50-Tage-Durchschnitt nahe dem 6-Monats-Hoch.",
+   "falsch": "Wenn der Kurs unter den 50-Tage-Durchschnitt zurückfällt und die jüngsten Zugewinne abgegeben werden.",
+   "regeln": [],
+   "hi": 0.0,
+   "lo": 0.0,
+   "divs": 0.0,
+   "bench0": 679.0997385132611,
+   "lage": {
+    "t1": 0.9,
+    "t5": 8.4,
+    "t20": 6.5,
+    "rsi": 59.4,
+    "sma50": 5.8,
+    "vola": 1.9
    }
   }
  ],
@@ -105,6 +137,12 @@
    "typ": "kauf",
    "sym": "LMT",
    "txt": "0,8684 Stück für 501,00 €. Neue US-Militärverträge über 57 Millionen Dollar und die ungebrochene F-35-Nachfrage sichern den stabilen Aufwärtstrend ab."
+  },
+  {
+   "t": "2026-12-22T19:57Z",
+   "typ": "kauf",
+   "sym": "AMZN",
+   "txt": "1,9658 Stück für 501,01 €. Amazon zeigt konsistente Stärke über 5, 20 und 60 Tage und notiert mehr als 5 % über seinem 50-Tage-Durchschnitt nahe dem 6-Monats-Hoch."
   }
  ],
  "entsch": [
@@ -124,6 +162,18 @@
     }
    ],
    "nein": []
+  },
+  {
+   "t": "2026-12-22T19:57Z",
+   "gedanke": "Der Markt zeigt eine freundliche Grundstimmung, während Halbleiterwerte durch Exportbeschränkungen belastet sind. Wir ergänzen das Depot selektiv um Amazon, das über alle relevanten Zeithorizonte ein solides Aufwärtsmomentum über dem 50-Tage-Schnitt aufweist. Mit drei diversifizierten Titeln bleibt das Risiko gut gestreut und ausreichend Liquidität erhalten.",
+   "getan": [
+    {
+     "art": "kauf",
+     "sym": "AMZN",
+     "txt": "501,01 €, Stop 5,5 % darunter"
+    }
+   ],
+   "nein": []
   }
  ],
  "kurve": [
@@ -131,14 +181,20 @@
    "2026-12-22T19:45Z",
    2996.51,
    3000.0
+  ],
+  [
+   "2026-12-22T19:55Z",
+   2994.01,
+   2997.99
   ]
  ],
  "bench": 4.414650907091808,
  "wunsch": [
   "MSFT",
-  "NVDA",
-  "AAPL",
-  "AMZN"
+  "GOOGL",
+  "COST",
+  "GILD",
+  "AAPL"
  ],
  "steuer": {
   "jahr": 2026,
@@ -147,15 +203,15 @@
   "vortrag": 0.0,
   "gezahlt": 0.0
  },
- "gebuehren": 2.0,
- "spread": 1.5,
+ "gebuehren": 3.0,
+ "spread": 2.25,
  "steuer_ges": 0.0,
- "geprueft": "2026-12-22T19:45Z",
- "zuletzt": "2026-12-22T19:46Z",
+ "geprueft": "2026-12-22T19:55Z",
+ "zuletzt": "2026-12-22T19:57Z",
  "meta": {
-  "lauf": "2026-12-22T19:46Z",
+  "lauf": "2026-12-22T19:57Z",
   "grund": "entschieden",
-  "eurusd": 1.0707,
+  "eurusd": 1.0708,
   "dienst": "Gemini",
   "modell": "gemini-3.8-flash",
   "naechste_std": 2.4,
