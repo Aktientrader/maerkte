@@ -78,7 +78,7 @@ def pruefen(neu, alt, stand=""):
         roh, gut = neu.get(k), liste(neu.get(k), form)
         if not gut:
             gut = liste(alt.get(k), form)
-            if k == "calendar" or roh is not None or gut:
+            if k != "videos" and (k == "calendar" or roh is not None or gut):  # videos kommen immer vom letzten Stand
                 rep.append(k)
         elif len(gut) < len(roh):
             rep.append(f"{k}: {len(roh) - len(gut)} Einträge verworfen")
