@@ -347,6 +347,25 @@ if NOSEARCH and _CTX:
     if _m:
         _d = datetime.date(int(_m[1]), int(_m[2]), int(_m[3]))
         new["date"] = f"{TAGE[_d.weekday()]}, {_d.day}. {MONATE[_d.month]} {_d.year}"
+# Falsche Form reparieren: Das Modell liefert manchmal eine Liste statt eines Objekts (Absturz am 19.12.2026).
+if isinstance(new, list):
+    new = next((x for x in new if isinstance(x, dict) and "indices" in x), {})
+for k, alt in template.items():
+    if k not in new or alt is None or isinstance(new[k], type(alt)):
+        continue
+    if isinstance(alt, dict) and isinstance(new[k], list) and "items" in alt:
+        new[k] = {**alt, "items": [x for x in new[k] if isinstance(x, dict)], "updated": updated}
+    elif isinstance(alt, (dict, list)):
+        new[k] = alt
+    else:
+        continue
+    print("Feld repariert:", k)
+for k in ("feed", "experts", "news"):  # die Seite braucht diese Listen
+    if isinstance(new.get(k), dict) and isinstance(template.get(k), dict):
+        for u in ("items", "ideas"):
+            if u in template[k]:
+                v = new[k].get(u)
+                new[k][u] = [x for x in v if isinstance(x, dict)] if isinstance(v, list) else template[k][u]
 for k in ("date", "indices", "report", "today"):
     if k not in new:
         sys.exit(f"Antwort unvollständig, Feld fehlt: {k}")
