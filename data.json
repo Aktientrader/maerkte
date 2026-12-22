@@ -1,12 +1,221 @@
 {
  "calendar": [
   {
+   "d": "18. Februar 2027",
+   "t": "Airbus Auslieferungs- und Jahresausblick"
+  },
+  {
    "d": "Januar 2027",
-   "t": "Inkrafttreten neuer Handels- und Freihandelsabkommen (z. B. EU-Indien-Abkommen)"
+   "t": "Inkrafttreten der staatlichen Altersvorsorge-Depot-Zuschussregelung für Kinder in Deutschland"
   }
  ],
  "date": "Montag, 21. Dezember 2026",
- "updated": "22. Dezember 2026",
+ "de": {
+  "losers": [
+   {
+    "n": "Adidas",
+    "p": -0.95,
+    "s": "XETR:ADS",
+    "why": "Gab um 0,95 % auf 161,15 EUR nach."
+   },
+   {
+    "n": "Infineon",
+    "p": -0.41,
+    "s": "XETR:IFX",
+    "why": "Verlor leicht 0,41 % auf 49,79 EUR im Zuge der Unsicherheiten über US-Halbleiter-Exportkontrollen."
+   }
+  ],
+  "summary": "Der DAX schloss am 21. Dezember 2026 mit einem Plus von 1,26 % bei 25.786,97 Punkten und setzte seine Erholung fort. Flugzeug- und Automobilwerte führten die Gewinnerliste an.",
+  "updated": "21. Dezember 2026",
+  "winners": [
+   {
+    "n": "Airbus",
+    "p": 3.84,
+    "s": "XETR:AIR",
+    "why": "Tagesgewinner im DAX mit +3,84 % auf 207,20 EUR; kreuzte die 100-Tage-Linie nach oben."
+   },
+   {
+    "n": "Volkswagen",
+    "p": 3.25,
+    "s": "XETR:VOW3",
+    "why": "Stieg um 3,25 % auf 67,30 EUR; Erholung vor dem Hintergrund vorsichtig positiver Kursziele für 2027."
+   },
+   {
+    "n": "Mercedes",
+    "p": 3.19,
+    "s": "XETR:MBG",
+    "why": "Gewann 3,19 % auf 38,04 EUR nach vorherigen Jahrestiefständen."
+   },
+   {
+    "n": "BMW",
+    "p": 2.49,
+    "s": "XETR:BMW",
+    "why": "Kletterte um 2,49 % auf 60,00 EUR."
+   }
+  ]
+ },
+ "drawdown": {
+  "close": 27897.92,
+  "name": "Nasdaq 100",
+  "record": 31224.47,
+  "recordDate": "nicht belegt"
+ },
+ "experts": {
+  "items": [
+   {
+    "date": "22. Dezember 2026",
+    "kind": "Analyst",
+    "stance": "Skeptisch",
+    "src": "TradingView News",
+    "sym": "CRM",
+    "t": null,
+    "tv": "NYSE:CRM",
+    "url": "https://www.tradingview.com",
+    "who": "KeyBanc",
+    "why": "Stufte Salesforce auf Sell herab wegen Sorgen über die negativen Auswirkungen von Künstlicher Intelligenz auf das Geschäftsmodell."
+   },
+   {
+    "date": "22. Dezember 2026",
+    "kind": "Analyst",
+    "stance": "Kauf",
+    "src": "WeBull",
+    "sym": "TSN",
+    "t": 78.0,
+    "tv": "NYSE:TSN",
+    "url": "https://www.webull.com",
+    "who": "Bernstein (Alexia Howard)",
+    "why": "Stufte Tyson Foods von Market Perform auf Outperform hoch und hob das Kursziel von 72 auf 78 USD an."
+   },
+   {
+    "date": "21. Dezember 2026",
+    "kind": "Analyst",
+    "stance": "Kauf",
+    "src": "TIKR",
+    "sym": "RBLX",
+    "t": 84.0,
+    "tv": "NYSE:RBLX",
+    "url": "https://www.tikr.com",
+    "who": "Oppenheimer",
+    "why": "Hob das Kursziel auf 84 USD an und bewertete das Nutzerengagement über die Feiertage als das stärkste seit 2019."
+   },
+   {
+    "date": "22. Dezember 2026",
+    "kind": "Analyst",
+    "stance": "Kauf",
+    "src": "TradingView News",
+    "sym": "SFD",
+    "t": 23.06,
+    "tv": "NYSE:SFD",
+    "url": "https://www.tradingview.com",
+    "who": "Analystenkonsens",
+    "why": "Durchschnittliches 12-Monats-Kursziel für Smithfield Foods wurde von 22,81 auf 23,06 USD angehoben."
+   }
+  ],
+  "note": "Analysteneinschätzungen aus den vorliegenden Nachrichtenquellen.",
+  "updated": "22. Dezember 2026"
+ },
+ "feed": {
+  "ideas": [
+   {
+    "call": "Kaufidee prüfen",
+    "risk": "Lieferengpässe bei Komponenten könnten Auslieferungsziele für 2027 gefährden.",
+    "sym": "AIR",
+    "tv": "XETR:AIR",
+    "why": "Überwand am 21.12. die 100-Tage-Linie bei einem Tagesplus von 3,84 %; Analysten sehen mittleres Kursziel bei 239,85 EUR."
+   },
+   {
+    "call": "Beobachten",
+    "risk": "Mögliche Gegenmaßnahmen Chinas gegen US-Halbleiter-Exportbeschränkungen.",
+    "sym": "GOOGL",
+    "tv": "NASDAQ:GOOGL",
+    "why": "Starke Kursgewinne (+2,72 % am 21.12.) getrieben von neuen KI-Modellen und der Gemini-Plattform."
+   },
+   {
+    "call": "Eher meiden",
+    "risk": "Anhaltender Konkurrenzdruck und Disruption von Kernsoftware-Lösungen durch KI.",
+    "sym": "CRM",
+    "tv": "NYSE:CRM",
+    "why": "KeyBanc stufte die Aktie wegen zunehmender KI-Risiken für 2027 auf Sell herab."
+   },
+   {
+    "call": "Kaufidee prüfen",
+    "risk": "Volatile Agrar- und Fleischpreise sowie steigende Inputkosten.",
+    "sym": "TSN",
+    "tv": "NYSE:TSN",
+    "why": "Hochstufung auf Outperform durch Bernstein mit Erhöhung des Kursziels auf 78 USD."
+   }
+  ],
+  "items": [
+   {
+    "h": "US-Chip-Exportbeschränkungen belasten Halbleitersektor",
+    "mood": "neg",
+    "prio": 3,
+    "src": "MarketWatch",
+    "sum": "Verschärfte US-Exportregeln für Halbleiter schüren Sorgen über Reaktionen Chinas und belasten Chip-Aktien.",
+    "t": "Tue, 22 Dec 2026 18:10",
+    "tk": [
+     "NASDAQ:NVDA",
+     "NASDAQ:AMD"
+    ]
+   },
+   {
+    "h": "Capital One kauft Cars.com für rund 993 Millionen Dollar",
+    "mood": "pos",
+    "prio": 2,
+    "src": "CNBC",
+    "sum": "Die Übernahme baut das Automobil-Portfolio von Capital One Auto gezielt aus.",
+    "t": "Mon, 21 Dec 2026 21:05",
+    "tk": [
+     "NYSE:COF"
+    ]
+   },
+   {
+    "h": "Commerzbank-Übernahme: Vorstände bieten Rücktritt an",
+    "mood": "neu",
+    "prio": 2,
+    "src": "Tagesschau Wirtschaft",
+    "sum": "Vier Commerzbank-Vorstände boten Unterzeichnung von Aufhebungsverträgen an, um Hauptversammlungs-Eskalation mit UniCredit zu vermeiden.",
+    "t": "Tue, 22 Dec 2026 09:30",
+    "tk": [
+     "XETR:CBK"
+    ]
+   },
+   {
+    "h": "US-Exportkontrollen treffen auch europäische Firmen",
+    "mood": "neg",
+    "prio": 3,
+    "src": "Tagesschau Wirtschaft",
+    "sum": "Striktere US-Chip-Kontrollen betreffen auch europäische Zulieferer wie ASML und deren deutsche Partner.",
+    "t": "Tue, 22 Dec 2026 14:19",
+    "tk": [
+     "XETR:IFX"
+    ]
+   },
+   {
+    "h": "EZB-Aufseherin empfiehlt Bargeldreserve wegen Cyberattacken",
+    "mood": "neg",
+    "prio": 1,
+    "src": "Tagesschau Wirtschaft",
+    "sum": "Wegen Zunahme von Cyberangriffen auf Finanzinstitute rät Anneli Tuominen zu Bargeld für Notfälle im Haushalt.",
+    "t": "Mon, 21 Dec 2026 15:53",
+    "tk": []
+   },
+   {
+    "h": "ifo-Institut: Autoindustrie plant weiteren Stellenabbau",
+    "mood": "neg",
+    "prio": 2,
+    "src": "Tagesschau Wirtschaft",
+    "sum": "Die Einstellungsbereitschaft deutscher Firmen sinkt weiter; insbesondere die Automobilbranche plant Personalabbau.",
+    "t": "Mon, 21 Dec 2026 10:42",
+    "tk": [
+     "XETR:VOW3",
+     "XETR:MBG"
+    ]
+   }
+  ],
+  "note": "Aktuelle Nachrichten und Marktsignale der letzten 24 Stunden.",
+  "updated": "22. Dezember 2026"
+ },
  "indices": [
   {
    "n": "S&P 500",
@@ -29,25 +238,42 @@
    "v": "27897.92"
   }
  ],
- "drawdown": {
-  "close": 27897.92,
-  "name": "Nasdaq 100",
-  "record": 31224.47,
-  "recordDate": "nicht belegt"
- },
- "summary": "Die Wall Street schloss am Montag, 21. Dezember 2026, den vierten Handelstag in Folge höher und erreichte damit die längste Gewinnserie seit Oktober. Gestützt wurde der Markt durch Kursgewinne bei Alphabet und Meta sowie eine einsetzende Weihnachtsrally.",
- "today": [
+ "longterm": [
   {
-   "h": "Vierter Gewinntag in Folge an der Wall Street",
-   "x": "Die US-Indizes setzten ihre Gewinne fort; der S&P 500 verzeichnete seine längste Gewinnserie seit Oktober."
+   "r": "Hohe Bewertungen und regulatorische Risiken.",
+   "t": "Technologie und Software",
+   "tk": [
+    "NASDAQ:MSFT",
+    "NASDAQ:ADBE"
+   ],
+   "x": "Große Technologie- und Softwareunternehmen bleiben im Fokus, auch wenn Sektoren wie Technologie und zyklischer Konsum unter Druck stehen."
   },
   {
-   "h": "Alphabet und Meta treiben die Kurse",
-   "x": "Alphabet legte durch rasche KI-Launches (darunter Gemini Agent) zu, während Meta ebenfalls kletterte."
+   "r": "Exportbeschränkungen und geopolitische Spannungen.",
+   "t": "Künstliche Intelligenz und Chips",
+   "tk": [
+    "NASDAQ:NVDA",
+    "NASDAQ:AMD"
+   ],
+   "x": "Der weltweite KI-Boom treibt die Nachfrage nach Mikrochips, während Engpässe und politische Untersuchungen die Branche belasten."
   },
   {
-   "h": "DAX setzt Weihnachtsrally fort",
-   "x": "Der DAX verbuchte am Montag seinen dritten Gewinntag in Folge und stieg um 1,26 % auf 25.786,97 Punkte."
+   "r": "Regulatorische Eingriffe und Patentabläufe.",
+   "t": "Gesundheit und Pharma",
+   "tk": [
+    "NYSE:UNH",
+    "NYSE:JNJ"
+   ],
+   "x": "Defensive Bereiche bieten eine relative Stabilität in unruhigen Marktphasen."
+  },
+  {
+   "r": "Zinsänderungsrisiken und Konjunkturabkühlung.",
+   "t": "Finanzen und Versicherungen",
+   "tk": [
+    "NYSE:JPM",
+    "XETR:ALV"
+   ],
+   "x": "Banken und Versicherer reagieren sensibel auf Zinsentscheidungen der Notenbanken."
   }
  ],
  "movers": [
@@ -55,103 +281,149 @@
    "n": "BA",
    "p": 3.1,
    "s": "NYSE:BA",
-   "why": "Stärkster Wert im Korb mit einem Plus von 3,10 % auf 161,18 USD."
+   "why": "Gewann 3,10 % auf 161,18 USD und führte die Tagesgewinner im großen US-Korb an."
   },
   {
    "n": "GOOGL",
    "p": 2.72,
    "s": "NASDAQ:GOOGL",
-   "why": "Erhalten Rückenwind durch rapid-fire AI launches und Gemini Agent."
+   "why": "Stieg um 2,72 % auf 290,16 USD nach Impulsen durch KI-Launches rund um Gemini."
   },
   {
    "n": "NFLX",
    "p": 2.5,
    "s": "NASDAQ:NFLX",
-   "why": "Kräftiger Anstieg auf 63,07 USD (+2,50 %). "
+   "why": "Kletterte um 2,50 % auf 63,07 USD."
   },
   {
    "n": "AVGO",
    "p": 2.24,
    "s": "NASDAQ:AVGO",
-   "why": "Fester Kursverlauf bei 399,79 USD (+2,24 %). "
+   "why": "Legte um 2,24 % auf 399,79 USD zu."
   },
   {
    "n": "AMZN",
    "p": 1.98,
    "s": "NASDAQ:AMZN",
-   "why": "Solides Plus auf 269,62 USD (+1,98 %). "
+   "why": "Verbesserte sich um 1,98 % auf 269,62 USD."
   },
   {
    "n": "AMD",
    "p": -1.54,
    "s": "NASDAQ:AMD",
-   "why": "Verzeichnete Abgaben im Halbleiterbereich auf 504,94 USD (-1,54 %). "
+   "why": "Gab um 1,54 % auf 504,94 USD nach im Zuge von Sorgen über neue Chip-Exportbeschränkungen."
   },
   {
    "n": "PEP",
    "p": -1.82,
    "s": "NASDAQ:PEP",
-   "why": "Schwächerer Konsumwert mit einem Minus von 1,82 % auf 136,83 USD."
+   "why": "Sank um 1,82 % auf 136,83 USD wegen anhaltender Belastung im Nordamerika-Geschäft."
   },
   {
-   "n": "TSLA",
-   "p": -0.46,
-   "s": "NASDAQ:TSLA",
-   "why": "Leichter Rückgang auf 391,54 USD (-0,46 %). "
+   "n": "CRM",
+   "p": -1.47,
+   "s": "NYSE:CRM",
+   "why": "Verlor 1,47 % auf 155,35 USD nach einer Analystenabstufung auf Sell."
+  }
+ ],
+ "news": {
+  "items": [
+   {
+    "dir": "Halbleiter-Exporte",
+    "down": "Chip-Aktien und Ausrüster",
+    "h": "US-Chip-Exportkontrollen treffen globale Halbleiterwertschöpfungskette",
+    "reg": "USA / China / Europa",
+    "tk": [
+     "NASDAQ:NVDA",
+     "NASDAQ:AMD"
+    ],
+    "up": "Lokale Halbleiterfertigung",
+    "what": "Neue US-Regeln schränken den Export von Hochleistungschips weiter ein und betreffen auch europäische Maschinenbauer."
+   },
+   {
+    "dir": "Geopolitik & Energie",
+    "down": "Bitcoin und Gold",
+    "h": "Spannungen im Nahen Osten stützen WTI-Ölpreis",
+    "reg": "Global / Naher Osten",
+    "tk": [],
+    "up": "Rohöl WTI",
+    "what": "Angriffe im Roten Meer und geopolitische Risiken lassen WTI-Rohöl auf 81,94 USD steigen, während Gold konsolidiert."
+   }
+  ],
+  "note": "Entwicklungen an den Rohstoff- und Geopolitikmärkten.",
+  "updated": "22. Dezember 2026"
+ },
+ "radar": [
+  {
+   "n": "NVIDIA",
+   "r": "Verschärfte US-Exportbeschränkungen nach China.",
+   "s": "NASDAQ:NVDA",
+   "src": "MarketWatch, 22. Dez. 2026",
+   "th": "Der verabschiedete Match Act setzt Halbleiteraktien unter Druck."
+  },
+  {
+   "n": "Boeing",
+   "r": "Operative Ausführung und Cashflow-Generierung.",
+   "s": "NYSE:BA",
+   "src": "MarketWatch, 21. Dez. 2026",
+   "th": "Fokus richtet sich auf bevorstehende Unternehmensmeilensteine im Januar."
+  },
+  {
+   "n": "Salesforce",
+   "r": "Zunehmende Konkurrenz durch KI-Agenten.",
+   "s": "NYSE:CRM",
+   "src": "TradingView, 22. Dez. 2026",
+   "th": "KeyBanc stuft die Aktie wegen KI-Bedenken für 2027 herab."
   }
  ],
  "report": [
   {
-   "h": "Vierter in Folge: Wall Street baut Gewinnserie aus",
+   "h": "Vierter Gewinntag in Folge an der Wall Street",
    "p": [
-    "Zum Wochenstart am Montag, 21. Dezember 2026, zeigte sich die Wall Street von ihrer freundlichen Seite. Der S&P 500 legte um 0,66 % auf 7.349,16 Punkte zu und markierte damit den vierten Anstieg in Folge – die längste Gewinnserie des Index seit Oktober.",
-    "Auch der Dow Jones Industrial Average kletterte um 0,45 % auf 49.799,83 Punkte, während der technologielastige Nasdaq Composite um 0,52 % auf 25.017,28 Punkte stieg. Der Nasdaq 100 gewann 0,26 % auf 27.897,92 Punkte."
+    "Am Handelstag Montag, 21. Dezember 2026, setzten die US-Börsen ihre Erholung fort. Der S&P 500 legte um 0,66 % auf 7.349,16 Punkte zu und verzeichnete damit seine längste Gewinnserie seit Oktober.",
+    "Der Dow Jones Industrial Average kletterte um 0,45 % auf 49.799,83 Punkte, während der technologielastige Nasdaq Composite um 0,52 % auf 25.017,28 Punkte stieg. Der Nasdaq 100 verzeichnete ein Plus von 0,26 % auf 27.897,92 Punkte."
    ]
   },
   {
-   "h": "Alphabet und Meta als treibende Kräfte im Technologiesektor",
+   "h": "Alphabet und Boeing an der Spitze der Gewinner",
    "p": [
-    "Zu den auffälligsten Gewinnern des Tages zählten Alphabet und Meta, die den breiten Markt nach oben zogen. Alphabet profitierte insbesondere von positiven Impulsen durch die Einführung des Gemini Agent und neuer KI-Modelle, welche die dortige Wachstumsstory stützten.",
-    "Im S&P-500-Sektorenvergleich zeigte sich ein überwiegend positives Bild. Der Sektor Kommunikation (XLC) führte mit einem Plus von 1,09 % an, gefolgt von Energie (XLE) mit 0,83 % und Industrie (XLI) mit 0,46 %. Auf der Verliererseite stand vor allem der Basiskonsum (XLP), der um 2,11 % nachgab."
+    "Unter den Einzelwerten gehörten Alphabet (+2,72 %) und Boeing (+3,10 %) zu den auffälligsten Gewinnern. Alphabet profitierte von positiven Marktentscheidungen rund um Gemini und neue KI-Tools.",
+    "Auf der Kehrseite standen Chip-Aktien wie AMD (-1,54 %) unter Druck, da die Verabschiedung neuer US-Exportkontrollen für Halbleiter im US-Kongress Sorgen über die künftigen Umsätze in China auslöste."
    ]
   },
   {
-   "h": "DAX profitiert von KI-Fantasie und startet Weihnachtsrally",
+   "h": "Sektoren: Kommunikation stark, Basiskonsum schwach",
    "p": [
-    "Pünktlich zur Weihnachtswoche drehte auch an den deutschen Börsen der Wind. Der DAX verbuchte am 21. Dezember seinen dritten Gewinntag in Folge und legte um 1,26 % auf 25.786,97 Punkte zu.",
-    "Nachrichten deutscher Unternehmen sowie der anhaltende Fokus auf Technologiethemen und KI-Fantasie stützten die hiesigen Kurse. Unter den DAX-Werten zeigte sich unter anderem Adidas mit einem Plus von 3,11 % und Infineon mit einem Plus von 4,25 % stark."
+    "Im S&P-500-Sektorenvergleich führte die Kommunikation (XLC) mit einem Plus von 1,09 % den Markt an, gefolgt von Energie (XLE, +0,83 %) und Industrie (XLI, +0,46 %).",
+    "Am Ende des Tableaus rangierte der Basiskonsum (XLP) mit einem deutlichen Verlust von 2,11 %, während auch Immobilien (XLRE) mit -0,81 % schwächer schlossen."
    ]
   },
   {
-   "h": "Rohstoffe und Anleihen: US-Renditen steigen, Öl zieht an",
+   "h": "DAX setzt Weihnachtsrally fort – Ölpreis zieht an",
    "p": [
-    "An den US-Anleihenmärkten legte die 10-jährige US-Staatsanleihe-Rendite leicht um 0,62 % auf 5,01 % zu und hielt sich damit fest über der 5-Prozent-Marke.",
-    "Der Ölpreis für WTI-Rohöl stieg um 0,85 % auf 81,94 USD je Barrel, gestützt durch geopolitische Spannungen und Lieferrisiken. Gold gab hingegen leicht um 1,14 % auf 3.635,90 USD je Feinunze nach, während der Euro gegenüber dem US-Dollar um 0,47 % auf 1,07 USD sank."
+    "An den europäischen Märkten stieg der DAX am 21. Dezember um 1,26 % auf 25.786,97 Punkte. Gesucht waren vor allem Airbus (+3,84 %) und Automobilwerte wie Volkswagen (+3,25 %).",
+    "Am Rohstoffmarkt verteuerte sich WTI-Rohöl um 0,85 % auf 81,94 USD je Barrel. Die Rendite der 10-jährigen US-Staatsanleihe stieg leicht auf 5,01 %, während Gold um 1,14 % auf 3.635,90 USD nachgab."
    ]
   }
+ ],
+ "risks": [
+  "Verschärfung der US-Exportkontrollen für Halbleiterprodukte nach China.",
+  "Anhaltend hohe US 10-Jahres-Rendite von 5,01 % belastet zinsreagible Sektoren.",
+  "Geopolitische Spannungen im Nahen Osten stützen den Ölpreis und schüren Inflationssorgen."
  ],
  "scenarios": [
   {
    "t": "Fortsetzung der Weihnachtsrally",
-   "x": "Anhaltende Käufe im Technologiesektor und stabile Makrodaten könnten die Indizes zum Jahresende weiter nach oben treiben."
+   "x": "Anhaltende Zukäufe in großen Tech-Werten und eine positive Jahresschluss-Stimmung könnten die Indizes weiter nach oben treiben."
   },
   {
-   "t": "Zins- und Inflationsängste belasten",
-   "x": "Eine verbleibende 10-jährige Rendite von über 5 % und Diskussionen über geldpolitische Straffungen könnten kurzfristige Gewinnmitnahmen auslösen."
+   "t": "Eskalation des Handelsstreits um Chips",
+   "x": "Vergeltungsmaßnahmen Chinas auf die US-Exportkontrollen könnten Halbleiter- und Tech-Aktien erneut belasten."
   },
   {
-   "t": "Sektorrotation in defensive Werte",
-   "x": "Sollten Technologiewerte überkauft sein, könnte Kapital verstärkt in defensive Sektoren wie Gesundheit oder Basiskonsum abfließen."
-  },
-  {
-   "t": "Mögliche regulatorische Hürden",
-   "x": "Verschärfte Chip-Exportkontrollen und politische Debatten in Washington könnten hochbewertete Halbleiterkonzerne dämpfen."
+   "t": "Zinsdruck belastet Wachstumsaktien",
+   "x": "Ein Verharren der 10-jährigen US-Renditen über 5,0 % könnte zu Gewinnmitnahmen in hoch bewerteten Titeln führen."
   }
- ],
- "risks": [
-  "Anhaltend hohe Renditen 10-jähriger US-Staatsanleihen bei 5,01 %.",
-  "Geopolitische Risiken und Angriffe im Nahen Osten belasten den Rohölmarkt.",
-  "Regulatorische Eingriffe bei Halbleitern und Exportkontrollen."
  ],
  "sectors": [
   {
@@ -200,253 +472,44 @@
   }
  ],
  "sectorsNote": "1-Tages-Veränderung der S&P-500-Sektor-ETFs zum Stand 21. Dezember 2026.",
- "experts": {
-  "note": "Analysten- und Markteinschätzungen aus den aktuellen Berichten.",
-  "updated": "22. Dezember 2026",
-  "items": [
-   {
-    "date": "21. Dezember 2026",
-    "kind": "Analyst",
-    "stance": "Kauf",
-    "src": "Tikr.com",
-    "sym": "COST",
-    "t": 1225.0,
-    "tv": "NASDAQ:COST",
-    "url": "https://www.tikr.com",
-    "who": "TD Cowen",
-    "why": "Kursziel von 1.175 auf 1.225 USD angehoben und Kaufempfehlung beibehalten nach starkem Anstieg des bereinigten EPS im ersten Quartal."
-   },
-   {
-    "date": "21. Dezember 2026",
-    "kind": "Analyst",
-    "stance": "Skeptisch",
-    "src": "Bloomberg",
-    "sym": "NKE",
-    "tv": "NYSE:NKE",
-    "url": "https://www.bloomberg.com",
-    "who": "Williams Trading",
-    "why": "Herabstufung der Aktie wegen steigender Inputkosten und drohender Handelskölle in Nordamerika.",
-    "t": null
-   },
-   {
-    "date": "21. Dezember 2026",
-    "kind": "Analyst",
-    "stance": "Kauf",
-    "src": "Börse Online",
-    "sym": "NVDA",
-    "t": 180.0,
-    "tv": "NASDAQ:NVDA",
-    "url": "https://www.boerse-online.de",
-    "who": "Bank of America",
-    "why": "Kursziel von 280 auf 180 USD gesenkt, aber Kaufempfehlung beibehalten."
-   },
-   {
-    "date": "21. Dezember 2026",
-    "kind": "Analyst",
-    "stance": "Skeptisch",
-    "src": "TradingView News",
-    "sym": "CRM",
-    "tv": "NYSE:CRM",
-    "url": "https://www.tradingview.com",
-    "who": "KeyBanc",
-    "why": "Herabstufung auf 'Sell' wegen wachsender Bedenken bezüglich der Auswirkungen von künstlicher Intelligenz auf das Geschäftsmodell.",
-    "t": null
-   }
-  ]
- },
- "feed": {
-  "updated": "22. Dezember 2026",
-  "note": "Aktuelle Nachrichten und Analysen der letzten 24 Stunden.",
-  "items": [
-   {
-    "h": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
-    "mood": "pos",
-    "prio": 3,
-    "src": "MarketWatch",
-    "sum": "Die Markteinführung von Gemini Agent und neuen KI-Modellen hilft Google, eine träge Jahresstartphase umzukehren.",
-    "t": "Mon, 21 Dec 2026 21:30",
-    "tk": [
-     "NASDAQ:GOOGL"
-    ]
-   },
-   {
-    "h": "AST SpaceMobile’s stock just got a huge boost from America’s biggest wireless carriers",
-    "mood": "pos",
-    "prio": 3,
-    "src": "MarketWatch",
-    "sum": "Ein Joint Venture aus AT&T, Verizon und T-Mobile kooperiert mit Satelliten-Technologie-Rivale AST SpaceMobile.",
-    "t": "Mon, 21 Dec 2026 21:32",
-    "tk": []
-   },
-   {
-    "h": "Anthropic falls below the $2 trillion market-cap mark just one session after hitting the milestone",
-    "mood": "neg",
-    "prio": 2,
-    "src": "MarketWatch",
-    "sum": "Anthropic schloss am ersten Tag im Nasdaq-100 niedriger und fiel unter die Marke von 2 Billionen US-Dollar.",
-    "t": "Mon, 21 Dec 2026 21:47",
-    "tk": []
-   },
-   {
-    "h": "Capital One to buy Cars.com for about $993 million",
-    "mood": "pos",
-    "prio": 2,
-    "src": "CNBC",
-    "sum": "Die Übernahme soll das Portfolio von Capital One Auto über Auto Navigator hinaus erweitern.",
-    "t": "Mon, 21 Dec 2026 21:05",
-    "tk": []
-   },
-   {
-    "h": "ifo-Institut: Unternehmen planen weiteren Stellenabbau",
-    "mood": "neg",
-    "prio": 2,
-    "src": "Tagesschau Wirtschaft",
-    "sum": "Obwohl sich die Aussichten verbessern, sinkt die Einstellungsbereitschaft; vor allem die Autoindustrie will Personal abbauen.",
-    "t": "Mon, 21 Dec 2026 10:42",
-    "tk": [
-     "XETR:VOW3"
-    ]
-   },
-   {
-    "h": "IG Metall will zum Jahresanfang zu Warnstreiks bei VW aufrufen",
-    "mood": "neg",
-    "prio": 2,
-    "src": "Tagesschau Wirtschaft",
-    "sum": "Verhärtete Fronten im Tarifkonflikt bei Volkswagen; die Gewerkschaft will mit Warnstreiks Druck ausüben.",
-    "t": "Mon, 21 Dec 2026 16:29",
-    "tk": [
-     "XETR:VOW3"
-    ]
-   }
-  ],
-  "ideas": [
-   {
-    "call": "Kaufidee prüfen",
-    "risk": "Höhere Inputkosten und anhaltender Wettbewerbsdruck im Einzelhandel.",
-    "sym": "COST",
-    "tv": "NASDAQ:COST",
-    "why": "TD Cowen hob das Kursziel auf 1.225 USD an und verwies auf ein um 13,6 % gestiegenes bereinigtes EPS sowie robuste US-Vergleichsumsätze."
-   },
-   {
-    "call": "Kaufidee prüfen",
-    "risk": "Mögliche Verzögerungen bei der kommerziellen Skalierung von Satellitendiensten.",
-    "sym": "ASTS",
-    "tv": "NASDAQ:ASTS",
-    "why": "Massiver Rückenwind durch eine strategische Partnerschaft mit Amerikas größten Mobilfunkanbietern AT&T, Verizon und T-Mobile."
-   },
-   {
-    "call": "Beobachten",
-    "risk": "Hohe Abhängigkeit von erfolgreichen KI-Produktlaunches.",
-    "sym": "GOOGL",
-    "tv": "NASDAQ:GOOGL",
-    "why": "Erhalten deutlichen Auftrieb durch die Einführung von Gemini Agent und neuen KI-Modellen."
-   },
-   {
-    "call": "Eher meiden",
-    "risk": "Anhaltende Margenbelastung durch Zölle und steigende Betriebskosten im Nordamerika-Geschäft.",
-    "sym": "NKE",
-    "tv": "NYSE:NKE",
-    "why": "Williams Trading stufte die Aktie wegen einer 'shakier' Einschätzung des nordamerikanischen Marktes herab."
-   }
-  ]
- },
- "de": {
-  "updated": "21. Dezember 2026",
-  "summary": "Der DAX verbuchte am Montag, 21. Dezember 2026, seinen dritten Gewinntag in Folge und legte um 1,26 % auf 25.786,97 Punkte zu. Getragen wurde die Erholung von KI-Fantasie und zyklischen Werten.",
-  "winners": [
-   {
-    "n": "Infineon",
-    "p": 4.25,
-    "s": "XETR:IFX",
-    "why": "Gehörte zu den stärksten Werten im DAX mit einem Plus von 4,25 % im Zuge der Halbleiter- und KI-Fantasie."
-   },
-   {
-    "n": "Adidas",
-    "p": 3.11,
-    "s": "XETR:ADS",
-    "why": "Zählte zu den Top-Gewinnern mit einem Tagesplus von 3,11 %."
-   },
-   {
-    "n": "Dt. Telekom",
-    "p": 2.16,
-    "s": "XETR:DTE",
-    "why": "Fester Kursverlauf mit einem Plus von 2,16 %."
-   },
-   {
-    "n": "SAP",
-    "p": 2.11,
-    "s": "XETR:SAP",
-    "why": "Profitierte von positiver Software- und KI-Stimmung mit einem Plus von 2,11 %."
-   }
-  ],
-  "losers": [
-   {
-    "n": "Rheinmetall",
-    "p": -1.38,
-    "s": "XETR:RHM",
-    "why": "Verzeichnete leichte Gewinnmitnahmen mit einem Minus von 1,38 %."
-   }
-  ]
- },
- "longterm": [
+ "summary": "Die Wall Street schloss am Montag, 21. Dezember 2026, den vierten Handelstag in Folge im Plus. Alphabet, Meta und Boeing stützten die Indizes, während Bedenken bezüglich US-Exportkontrollen für Halbleiter auf Chipaktien lasteten.",
+ "ticker": [
+  "FOREXCOM:SPXUSD",
+  "NASDAQ:NDX",
+  "DJ:DJI",
+  "XETR:DAX",
+  "NASDAQ:GOOGL",
+  "NYSE:BA",
+  "BITSTAMP:BTCUSD"
+ ],
+ "tl": "Wall Street schließt am 21. Dezember höher; S&P 500 verbucht 4. Gewinntag in Folge. DAX klettert auf 25.786,97 Punkte.",
+ "today": [
   {
-   "r": "Hohe Bewertungen und regulatorische Risiken.",
-   "t": "Technologie und Software",
-   "tk": [
-    "NASDAQ:MSFT",
-    "NASDAQ:ADBE"
-   ],
-   "x": "Große Technologie- und Softwareunternehmen bleiben im Fokus, auch wenn Sektoren wie Technologie und zyklischer Konsum unter Druck stehen."
+   "h": "Vierter Gewinntag in Folge an der Wall Street",
+   "x": "Der S&P 500 legte um 0,66 % auf 7.349,16 Punkte zu und verzeichnete seine längste Gewinnserie seit Oktober."
   },
   {
-   "r": "Exportbeschränkungen und geopolitische Spannungen.",
-   "t": "Künstliche Intelligenz und Chips",
-   "tk": [
-    "NASDAQ:NVDA",
-    "NASDAQ:AMD"
-   ],
-   "x": "Der weltweite KI-Boom treibt die Nachfrage nach Mikrochips, während Engpässe und politische Untersuchungen die Branche belasten."
+   "h": "Big-Tech und Boeing führen den Markt",
+   "x": "Alphabet (+2,72 %) und Boeing (+3,10 %) verzeichneten deutliche Aufschläge."
   },
   {
-   "r": "Regulatorische Eingriffe und Patentabläufe.",
-   "t": "Gesundheit und Pharma",
-   "tk": [
-    "NYSE:UNH",
-    "NYSE:JNJ"
-   ],
-   "x": "Defensive Bereiche bieten eine relative Stabilität in unruhigen Marktphasen."
-  },
-  {
-   "r": "Zinsänderungsrisiken und Konjunkturabkühlung.",
-   "t": "Finanzen und Versicherungen",
-   "tk": [
-    "NYSE:JPM",
-    "XETR:ALV"
-   ],
-   "x": "Banken und Versicherer reagieren sensibel auf Zinsentscheidungen der Notenbanken."
+   "h": "Sorgen über Chip-Exportkontrollen",
+   "x": "AMD verlor 1,54 %, nachdem der US-Kongress striktere Halbleiter-Exportregeln verabschiedete."
   }
  ],
- "radar": [
+ "updated": "22. Dezember 2026",
+ "videos": [
   {
-   "n": "NVIDIA",
-   "r": "Finanzierungsengpässe bei Neocloud-Partnern.",
-   "s": "NASDAQ:NVDA",
-   "src": "MarketWatch, 14. Dez. 2026",
-   "th": "Analysten verweisen auf höheres Risiko für künftige Umsatzschätzungen."
+   "n": "CNBC",
+   "ch": "UCrp_UI8XtuYfpiqluWLD7Lw"
   },
   {
-   "n": "Boeing",
-   "r": "Produktionsengpässe und Triebwerksprobleme.",
-   "s": "NYSE:BA",
-   "src": "MarketWatch, 14. Dez. 2026",
-   "th": "Neue Verzögerungen bedrohen den Hochlauf des freien Cashflows."
+   "n": "Bloomberg",
+   "ch": "UCIALMKvObZNtJ6AmdCLP7Lg"
   },
   {
-   "n": "Oracle",
-   "r": "Hohe Kapazitätsausgaben für KI-Rechenzentren.",
-   "s": "NYSE:ORCL",
-   "src": "MarketWatch, 14. Dez. 2026",
-   "th": "Starkes Cloud-Wachstum trifft auf Sorgen über steigende Baukosten."
+   "n": "Yahoo Finance",
+   "ch": "UCEAZeUIeJs0IjQiqTCdVSIg"
   }
  ],
  "media": {
@@ -483,16 +546,6 @@
    ]
   ]
  },
- "ticker": [
-  "FOREXCOM:SPXUSD",
-  "NASDAQ:NDX",
-  "DJ:DJI",
-  "XETR:DAX",
-  "NASDAQ:GOOGL",
-  "NYSE:BA",
-  "BITSTAMP:BTCUSD"
- ],
- "tl": "Wall Street schließt am 21. Dezember den vierten Tag in Folge höher; S&P 500 mit längster Gewinnserie seit Oktober. DAX setzt Weihnachtsrally fort.",
  "track": {
   "updated": "22. Dezember 2026",
   "days": 5,
@@ -2115,6 +2168,84 @@
     "entry": 155.35,
     "spy0": 731.48,
     "verdict": "offen"
+   },
+   {
+    "id": "2026-12-22|Claude-Idee|AIR|Kaufidee prüfen",
+    "date": "2026-12-22",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "AIR",
+    "tv": "XETR:AIR",
+    "call": "Kaufidee prüfen",
+    "why": "Überwand am 21.12. die 100-Tage-Linie bei einem Tagesplus von 3,84 %; Analysten sehen mittleres Kursziel bei 239,85 EUR.",
+    "entry": 207.45,
+    "spy0": 727.28,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-22|Claude-Idee|CRM|Eher meiden",
+    "date": "2026-12-22",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "CRM",
+    "tv": "NYSE:CRM",
+    "call": "Eher meiden",
+    "why": "KeyBanc stufte die Aktie wegen zunehmender KI-Risiken für 2027 auf Sell herab.",
+    "entry": 154.405,
+    "spy0": 727.28,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-22|Claude-Idee|TSN|Kaufidee prüfen",
+    "date": "2026-12-22",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "TSN",
+    "tv": "NYSE:TSN",
+    "call": "Kaufidee prüfen",
+    "why": "Hochstufung auf Outperform durch Bernstein mit Erhöhung des Kursziels auf 78 USD.",
+    "entry": 62.275,
+    "spy0": 727.28,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-22|Bernstein (Alexia Howard)|TSN|Kauf",
+    "date": "2026-12-22",
+    "src": "Experte",
+    "who": "Bernstein (Alexia Howard)",
+    "sym": "TSN",
+    "tv": "NYSE:TSN",
+    "call": "Kauf",
+    "why": "Stufte Tyson Foods von Market Perform auf Outperform hoch und hob das Kursziel von 72 auf 78 USD an.",
+    "entry": 62.275,
+    "spy0": 727.28,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-22|Oppenheimer|RBLX|Kauf",
+    "date": "2026-12-22",
+    "src": "Experte",
+    "who": "Oppenheimer",
+    "sym": "RBLX",
+    "tv": "NYSE:RBLX",
+    "call": "Kauf",
+    "why": "Hob das Kursziel auf 84 USD an und bewertete das Nutzerengagement über die Feiertage als das stärkste seit 2019.",
+    "entry": 75.3,
+    "spy0": 727.28,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-22|Analystenkonsens|SFD|Kauf",
+    "date": "2026-12-22",
+    "src": "Experte",
+    "who": "Analystenkonsens",
+    "sym": "SFD",
+    "tv": "NYSE:SFD",
+    "call": "Kauf",
+    "why": "Durchschnittliches 12-Monats-Kursziel für Smithfield Foods wurde von 22,81 auf 23,06 USD angehoben.",
+    "entry": 18.445,
+    "spy0": 727.28,
+    "verdict": "offen"
    }
   ]
  },
@@ -3239,50 +3370,10 @@
  },
  "meta": {
   "engine": "gemini",
-  "model": "gemini-3.5-flash-lite",
+  "model": "gemini-3.5-flash",
   "search": false,
   "tavily": true,
   "ntfy": true,
-  "run": "2026-12-22T06:21Z"
- },
- "news": {
-  "updated": "21. Dezember 2026",
-  "note": "Wirtschaftsmeldungen aus Deutschland vom 21. Dezember 2026.",
-  "items": [
-   {
-    "dir": "Infrastruktur",
-    "down": "klassische Netze",
-    "h": "Telekom plant riesiges KI-Rechenzentrum in Bayern",
-    "reg": "Deutschland",
-    "tk": [
-     "XETR:DTE"
-    ],
-    "up": "KI-Infrastruktur",
-    "what": "Die Deutsche Telekom will in Bayern ihre erste 'KI-Gigafactory' errichten und setzt damit auf den wachsenden Rechenzentrumsbedarf."
-   },
-   {
-    "dir": "Bankenaufsicht",
-    "down": "Online-Banking-Sicherheit",
-    "h": "EZB-Aufseherin rät zu Bargeld für den Notfall",
-    "reg": "Europa / Deutschland",
-    "tk": [],
-    "up": "Bargeld",
-    "what": "Wegen zunehmender Cyberangriffe auf Finanzinstitute rät EZB-Bankenaufseherin Anneli Tuominen Verbrauchern zu ausreichend Bargeld im Haushalt."
-   }
-  ]
- },
- "videos": [
-  {
-   "n": "CNBC",
-   "ch": "UCrp_UI8XtuYfpiqluWLD7Lw"
-  },
-  {
-   "n": "Bloomberg",
-   "ch": "UCIALMKvObZNtJ6AmdCLP7Lg"
-  },
-  {
-   "n": "Yahoo Finance",
-   "ch": "UCEAZeUIeJs0IjQiqTCdVSIg"
-  }
- ]
+  "run": "2026-12-22T19:58Z"
+ }
 }
