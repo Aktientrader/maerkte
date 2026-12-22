@@ -118,3 +118,13 @@ Das Design ist jetzt neutral im Stil von Liquid Glass (Graphit statt Blau, keine
 Der Tab "Podcasts" (auf dem iPhone unter "Mehr", dazu ein Hinweis oben in der Analyse) zeigt, was aktuelle Finanzpodcasts sagen: Fazit, Themen, Termine, Ideen, Widersprüche zwischen den Quellen und Links zu den Folgen. Die Folgen schreibt Claude im Chat mit dem Konnektor Scriptivox ab (Apple-Podcasts- oder MP3-Links, keine Spotify-Links; Gratis-Tarif 3 Folgen pro Tag, höchstens 30 Minuten). Die Auswertung steht in `data.json` unter `podcasts`. Das tägliche Update überschreibt sie nicht. Neu erstellen: im Chat "Podcasts auswerten" sagen.
 
 Hinweis: Arbeiten zwei Claude-Sitzungen gleichzeitig am Repository, kann eine die Änderungen der anderen überschreiben. Lass Änderungen an `index.html` möglichst nur in einer Sitzung laufen.
+
+## Der Bot mit eigenem Depot
+
+- **Was er tut:** `bot.py` führt ein eigenes Depot mit virtuellem Geld und echten Kursen (Yahoo Finance, Xetra bis 15 Minuten verzögert). Er kauft, verkauft und zieht Stops nach, ohne dass ihr etwas tun müsst. Kein Broker, kein Echtgeld.
+- **Wann:** Montag bis Freitag stündlich von 08:17 bis 20:17 UTC (`.github/workflows/bot.yml`). Bei jedem Lauf prüft er Stops und Ziele, etwa alle zwei bis drei Stunden entscheidet er neu.
+- **Startgeld setzen:** Auf GitHub unter Actions, "Bot-Depot", "Run workflow". "Neu starten" wählen und den Betrag eintragen. Dort gibt es auch "Geld einzahlen", "Pause" und "Weiter".
+- **Kosten:** 1 Euro pro Order, Spread 0,05 bis 0,4 % (US-Aktien 0,1 % mehr), Abgeltungsteuer 26,375 % über 1.000 Euro Freibetrag mit Verlustverrechnung. Die Werte stehen oben in `bot.py`.
+- **Lernen:** Nach jedem Verkauf schreibt Gemini auf, woran es lag. Daraus werden Regeln, die spätere Trades bestätigen oder widerlegen. Schlechte Regeln fallen weg. Arten von Trades mit Verlust handelt der Bot kleiner (zwischen 50 und 125 % der Größe).
+- **Mitteilungen:** In ntfy das Thema mit der Endung `-bot` abonnieren.
+- **Dateien:** `bot.json` ist das Depot. `form.py` prüft die Tagesdaten, damit ein falsches Feld die Seite nicht mehr lahmlegt.

@@ -1,5 +1,10 @@
 {
- "calendar": "Donnerstag, 17. Dezember bis Dienstag, 22. Dezember 2026",
+ "calendar": [
+  {
+   "d": "Januar 2027",
+   "t": "Inkrafttreten neuer Handels- und Freihandelsabkommen (z. B. EU-Indien-Abkommen)"
+  }
+ ],
  "date": "Montag, 21. Dezember 2026",
  "updated": "22. Dezember 2026",
  "indices": [
@@ -220,7 +225,8 @@
     "tv": "NYSE:NKE",
     "url": "https://www.bloomberg.com",
     "who": "Williams Trading",
-    "why": "Herabstufung der Aktie wegen steigender Inputkosten und drohender Handelskölle in Nordamerika."
+    "why": "Herabstufung der Aktie wegen steigender Inputkosten und drohender Handelskölle in Nordamerika.",
+    "t": null
    },
    {
     "date": "21. Dezember 2026",
@@ -243,7 +249,8 @@
     "tv": "NYSE:CRM",
     "url": "https://www.tradingview.com",
     "who": "KeyBanc",
-    "why": "Herabstufung auf 'Sell' wegen wachsender Bedenken bezüglich der Auswirkungen von künstlicher Intelligenz auf das Geschäftsmodell."
+    "why": "Herabstufung auf 'Sell' wegen wachsender Bedenken bezüglich der Auswirkungen von künstlicher Intelligenz auf das Geschäftsmodell.",
+    "t": null
    }
   ]
  },
@@ -379,33 +386,7 @@
     "s": "XETR:RHM",
     "why": "Verzeichnete leichte Gewinnmitnahmen mit einem Minus von 1,38 %."
    }
-  ],
-  "news": {
-   "updated": "21. Dezember 2026",
-   "note": "Wirtschaftsmeldungen aus Deutschland vom 21. Dezember 2026.",
-   "items": [
-    {
-     "dir": "Infrastruktur",
-     "down": "klassische Netze",
-     "h": "Telekom plant riesiges KI-Rechenzentrum in Bayern",
-     "reg": "Deutschland",
-     "tk": [
-      "XETR:DTE"
-     ],
-     "up": "KI-Infrastruktur",
-     "what": "Die Deutsche Telekom will in Bayern ihre erste 'KI-Gigafactory' errichten und setzt damit auf den wachsenden Rechenzentrumsbedarf."
-    },
-    {
-     "dir": "Bankenaufsicht",
-     "down": "Online-Banking-Sicherheit",
-     "h": "EZB-Aufseherin rät zu Bargeld für den Notfall",
-     "reg": "Europa / Deutschland",
-     "tk": [],
-     "up": "Bargeld",
-     "what": "Wegen zunehmender Cyberangriffe auf Finanzinstitute rät EZB-Bankenaufseherin Anneli Tuominen Verbrauchern zu ausreichend Bargeld im Haushalt."
-    }
-   ]
-  }
+  ]
  },
  "longterm": [
   {
@@ -3263,5 +3244,45 @@
   "tavily": true,
   "ntfy": true,
   "run": "2026-12-22T06:21Z"
- }
+ },
+ "news": {
+  "updated": "21. Dezember 2026",
+  "note": "Wirtschaftsmeldungen aus Deutschland vom 21. Dezember 2026.",
+  "items": [
+   {
+    "dir": "Infrastruktur",
+    "down": "klassische Netze",
+    "h": "Telekom plant riesiges KI-Rechenzentrum in Bayern",
+    "reg": "Deutschland",
+    "tk": [
+     "XETR:DTE"
+    ],
+    "up": "KI-Infrastruktur",
+    "what": "Die Deutsche Telekom will in Bayern ihre erste 'KI-Gigafactory' errichten und setzt damit auf den wachsenden Rechenzentrumsbedarf."
+   },
+   {
+    "dir": "Bankenaufsicht",
+    "down": "Online-Banking-Sicherheit",
+    "h": "EZB-Aufseherin rät zu Bargeld für den Notfall",
+    "reg": "Europa / Deutschland",
+    "tk": [],
+    "up": "Bargeld",
+    "what": "Wegen zunehmender Cyberangriffe auf Finanzinstitute rät EZB-Bankenaufseherin Anneli Tuominen Verbrauchern zu ausreichend Bargeld im Haushalt."
+   }
+  ]
+ },
+ "videos": [
+  {
+   "n": "CNBC",
+   "ch": "UCrp_UI8XtuYfpiqluWLD7Lw"
+  },
+  {
+   "n": "Bloomberg",
+   "ch": "UCIALMKvObZNtJ6AmdCLP7Lg"
+  },
+  {
+   "n": "Yahoo Finance",
+   "ch": "UCEAZeUIeJs0IjQiqTCdVSIg"
+  }
+ ]
 }

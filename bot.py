@@ -111,7 +111,7 @@ def quote(sym):
     offen = per.get("start", 0) <= nun < per.get("end", 0) and nun - m.get("regularMarketTime", 0) < 40 * 60
     ev = r.get("events") or {}
     out = {"sym": sym, "px": px, "cur": m.get("currency"), "typ": m.get("instrumentType"), "offen": offen,
-           "name": text(m.get("shortName") or m.get("longName") or sym, 40),
+           "name": text(re.sub(r"\s*\(The\)", "", m.get("shortName") or m.get("longName") or sym), 40),
            "tv": f"{BOERSE.get(m.get('exchangeName'), '')}:{sym.replace('.DE', '').replace('-', '.')}",
            "div": sorted((int(x["date"]), float(x["amount"])) for x in (ev.get("dividends") or {}).values()),
            "split": sorted((int(x["date"]), float(x["numerator"]) / float(x["denominator"])) for x in (ev.get("splits") or {}).values() if x.get("denominator"))}
@@ -292,7 +292,7 @@ def bewerten(d, qs, eurusd):
     for p in d["pos"]:
         q = qs.get(p["sym"])
         if q:
-            p["px"] = q["px"]
+            p["px"], p["name"] = q["px"], q["name"]
         p["wert"] = round(p["stk"] * p["px"] * fx(p["cur"], eurusd), 2)
         pct = (p["px"] / p["px0"] - 1) * 100
         p["hi"], p["lo"] = round(max(p["hi"], pct), 1), round(min(p["lo"], pct), 1)
@@ -614,7 +614,7 @@ def ausfuehren(d, a, qs, kand, eurusd, bench, st):
             np = kaufen(d, q, betrag, eurusd, {
                 "stop_pct": round(stop, 1), "ziel_pct": min(100.0, max(0.0, zahl(x.get("ziel_pct")))), "tage": int(min(250, max(1, zahl(x.get("tage"), 20)))),
                 "setup": setup, "sicher": int(min(5, max(1, zahl(x.get("sicher"), 3)))), "these": text(x.get("these"), 350), "falsch": text(x.get("falsch"), 200),
-                "regeln": [text(r, 6) for r in (x.get("regeln") or [])][:5] if isinstance(x.get("regeln"), list) else [], "bench": bench})
+                "regeln": [r for r in x["regeln"] if re.fullmatch(r"R\d{1,4}", str(r))][:5] if isinstance(x.get("regeln"), list) else [], "bench": bench})
             if np:
                 kaeufe += 1
                 getan.append({"art": "kauf", "sym": s, "txt": f"{eur(np['kosten'])}, Stop {str(np['stop0']).replace('.', ',')} % darunter"})
@@ -691,6 +691,8 @@ def lauf(aktion="", betrag=0.0):
         d["status"] = "pause" if aktion == "Pause" else "an"
         notiz(d, "info", "", "Pausiert. Stops bleiben aktiv, neue Entscheidungen ruhen." if aktion == "Pause" else "Der Bot handelt wieder.")
 
+    for p in d["pos"]:
+        p["regeln"] = [r for r in p["regeln"] if re.fullmatch(r"R\d{1,4}", str(r))]
     # 1. Bestand: Ereignisse, Stops, Bewertung
     halte = [p["sym"] for p in d["pos"]]
     qs = quotes(halte)

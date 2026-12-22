@@ -1,6 +1,7 @@
 """Erzeugt jeden Tag eine neue Analyse und schreibt data.json.
 Benötigt die Umgebungsvariable ANTHROPIC_API_KEY. Nur Standardbibliothek."""
 import time, json, os, re, sys, urllib.request, urllib.parse, datetime
+import form
 
 MODEL = os.environ.get("CLAUDE_MODEL", "claude-sonnet-5-5")
 TODAY = datetime.date.today()
@@ -20,7 +21,8 @@ Antworte NUR mit einem JSON-Objekt, ohne Text davor oder danach, mit genau dense
 - experts: Objekt mit note, updated und items. Jeder Eintrag in items hat die Felder who, kind (Analyst, Video, Podcast oder Artikel), sym, tv (Symbol mit Börse, z. B. NASDAQ:NVDA), stance (Kauf, Neutral oder Skeptisch), t (Kursziel als Zahl oder null), date, why, src, url. Nur Einschätzungen, die du in den gesuchten Quellen mit Link belegen kannst, jeden Eintrag mit url. Videos und Podcasts nicht erfinden: nur über Artikel oder Zusammenfassungen belegte Aussagen, paraphrasiert statt zitiert. Bei Anthropic-Bezug den Interessenkonflikt vermerken (Anthropic stellt Claude her).
 - feed: Objekt mit updated, note und den Listen items und ideas. items: 6 bis 8 aktuelle Nachrichten der letzten 24 Stunden aus belegten Quellen (Felder t, src, h, sum, mood = pos, neg oder neu, prio = 3 sehr wichtig für Anleger, 2 normal, 1 Randthema, höchstens 2 Einträge mit 3, tk = Liste mit Börsensymbolen wie NASDAQ:NVDA). ideas: 4 bis 6 Aktienideen. Wähle die Kandidaten aus, die du nach der Recherche wirklich für am aussichtsreichsten hältst, jede Größe und Börse, nicht nur große bekannte Aktien und nicht nur die Tagesgewinner. Höchstens 1 bis 2 davon Eher meiden. Felder sym, tv (Symbol mit Börse, z. B. NASDAQ:NVDA oder XETR:SAP), call = Kaufidee prüfen, Beobachten oder Eher meiden, why (mit Beleg aus der Recherche), risk. Nutze die Lehren aus früheren Fehlern. Keine Kaufempfehlung, immer ein Risiko nennen. X/Twitter wird nicht ausgewertet, nur Nachrichtenseiten.
 - de: DAX-Überblick mit updated, summary, winners, losers (Felder n, p, why, s mit Symbol wie XETR:SAP), nur belegte Zahlen. news: Weltlage mit updated, note, items (h, reg, dir, what, up, down, tk).
-- longterm, radar, media, videos, ticker: unverändert aus der Vorlage übernehmen
+- calendar: Liste aus Objekten mit d (Datum) und t (Termin), nur kommende Termine. news ist ein eigenes Feld auf oberster Ebene, nicht in de.
+- longterm, radar, ticker: unverändert aus der Vorlage übernehmen. media und videos weglassen
 Erfinde keine Zahlen. Wenn du einen Wert nicht findest, lass ihn weg oder kennzeichne ihn.
 Vorlage:
 @@VORLAGE@@"""
@@ -338,7 +340,7 @@ for _try in range(3):
         new = jsonof(text)
     except Exception as e:
         print(f"JSON ungültig (Versuch {_try + 1}/3):", str(e)[:90]); new = None
-    if new:
+    if new and (isinstance(new, list) or "indices" in new):
         break
 if not new:
     sys.exit("Keine JSON-Antwort erhalten:\n" + text[:500])
@@ -347,27 +349,12 @@ if NOSEARCH and _CTX:
     if _m:
         _d = datetime.date(int(_m[1]), int(_m[2]), int(_m[3]))
         new["date"] = f"{TAGE[_d.weekday()]}, {_d.day}. {MONATE[_d.month]} {_d.year}"
-# Falsche Form reparieren: Das Modell liefert manchmal eine Liste statt eines Objekts (Absturz am 19.12.2026).
-if isinstance(new, list):
-    new = next((x for x in new if isinstance(x, dict) and "indices" in x), {})
-for k, alt in template.items():
-    if k not in new or alt is None or isinstance(new[k], type(alt)):
-        continue
-    if isinstance(alt, dict) and isinstance(new[k], list) and "items" in alt:
-        new[k] = {**alt, "items": [x for x in new[k] if isinstance(x, dict)], "updated": updated}
-    elif isinstance(alt, (dict, list)):
-        new[k] = alt
-    else:
-        continue
-    print("Feld repariert:", k)
-for k in ("feed", "experts", "news"):  # die Seite braucht diese Listen
-    if isinstance(new.get(k), dict) and isinstance(template.get(k), dict):
-        for u in ("items", "ideas"):
-            if u in template[k]:
-                v = new[k].get(u)
-                new[k][u] = [x for x in v if isinstance(x, dict)] if isinstance(v, list) else template[k][u]
+# Falsche Form reparieren, damit die Seite nie an einem falschen Feld scheitert (Abstürze am 19. und 22.12.2026).
+new, _rep = form.pruefen(new, prev, updated)
+if _rep:
+    print("Repariert:", ", ".join(_rep))
 for k in ("date", "indices", "report", "today"):
-    if k not in new:
+    if not new.get(k):
         sys.exit(f"Antwort unvollständig, Feld fehlt: {k}")
 
 # ---- Trefferquote: neue Tipps erfassen, alte prüfen, Fehler erklären ----
