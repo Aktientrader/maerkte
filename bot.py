@@ -789,7 +789,8 @@ def wochenzahlen(d, von, bis):
     vor, drin = [k for k in d["kurve"] if k[0] < a], [k for k in d["kurve"] if a <= k[0] < z]
     if not drin:
         return None
-    s, e = (vor or drin)[-1 if vor else 0], drin[-1]
+    e = drin[-1]
+    s = vor[-1] if vor else [a, e[3], e[3], e[3]] if d["seit"] >= a else drin[0]   # in der Startwoche zählt das Startgeld, also auch die Kaufkosten
     tr = [t for t in d["trades"] if a <= t["zu"] < z and t["depot"] == d["nr"]]
     kz = lambda t: {"sym": t["sym"], "name": t["name"], "pct": t["pct"], "gv": round(t["gv"] + t["divs"], 2), "ursache": (t.get("post") or {}).get("ursache", "")}
     tr.sort(key=lambda t: t["gv"] + t["divs"])

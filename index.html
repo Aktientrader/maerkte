@@ -1606,7 +1606,7 @@ var MEM={},LS=(function(){try{localStorage.setItem('_t','1');localStorage.remove
 function store(k,v){k=((window.GL||[]).indexOf(k)>=0?'':(window.PFX||''))+k;if(LS){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);return}catch(e){}}
   if(v===undefined)return MEM[k]===undefined?null:MEM[k];MEM[k]=v}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function fmt(p){return (p>0?'+':'')+p.toFixed(1).replace('.',',')+' %'}
+function fmt(p){if(Math.abs(p)<.05)p=0;return (p>0?'+':'')+p.toFixed(1).replace('.',',')+' %'}
 function cls(p){return p>=0?'up':'dn'}
 function money(n){return n.toLocaleString('de-DE',{minimumFractionDigits:2,maximumFractionDigits:2})+' $'}
 function dark(){return root.dataset.theme==='dark'}
@@ -2346,7 +2346,7 @@ function zeichne(){Object.keys(CH).forEach(function(id){var el=$(id);if(!el||!el
   tp.hidden=false;tp.innerHTML='<div class="k" style="font-size:.75rem">'+wann(q)+'</div>'+ser.map(function(s){var v=bei(s,q);return v===null?'':'<div><i style="border-top:'+(s.dash?'2px dashed ':'3px solid ')+s.c+'"></i>'+esc(s.k||s.n)+' <b>'+fy(v)+'</b></div>'}).join('');tp.style.left=Math.max(0,Math.min(W-tp.offsetWidth,X(q)-tp.offsetWidth/2))+'px'}
  function weg(){tp.hidden=true;cx.style.display='none'}
  sv.addEventListener('pointerdown',mv);sv.addEventListener('pointermove',mv);sv.addEventListener('pointerleave',weg);sv.addEventListener('pointercancel',weg)})}
-function pz(v,kurz){return kurz?de(v,2)+' %':(v>0?'+':'')+Number(v).toLocaleString('de-DE',{minimumFractionDigits:1,maximumFractionDigits:1})+' %'}
+function pz(v,kurz){if(Math.abs(v)<.05&&!kurz)v=0;return kurz?de(v,2)+' %':(v>0?'+':'')+Number(v).toLocaleString('de-DE',{minimumFractionDigits:1,maximumFractionDigits:1})+' %'}
 /* ---- Duell ---- */
 function duell(){var r=rang(),al=(Date.now()-new Date(B.meta.lauf))/36e5,erst=alle().slice().sort(function(a,b){return a.seit<b.seit?-1:1})[0];
  var h='<div class="card" style="padding-bottom:.4rem"><div class="k">Drei Bots, gleiches Startgeld, unterschiedliches Risiko. Virtuelles Geld, echte Kurse.</div>'
