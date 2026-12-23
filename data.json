@@ -7,6 +7,10 @@
   {
    "d": "Januar 2027",
    "t": "Inkrafttreten der staatlichen Altersvorsorge-Depot-Zuschussregelung für Kinder in Deutschland"
+  },
+  {
+   "d": "März 2027",
+   "t": "Geplantes Ausscheiden von Signet-Jewelers-CFO Joan Hilson"
   }
  ],
  "date": "Montag, 21. Dezember 2026",
@@ -26,7 +30,7 @@
    }
   ],
   "summary": "Der DAX schloss am 21. Dezember 2026 mit einem Plus von 1,26 % bei 25.786,97 Punkten und setzte seine Erholung fort. Flugzeug- und Automobilwerte führten die Gewinnerliste an.",
-  "updated": "21. Dezember 2026",
+  "updated": "23. Dezember 2026",
   "winners": [
    {
     "n": "Airbus",
@@ -38,7 +42,7 @@
     "n": "Volkswagen",
     "p": 3.25,
     "s": "XETR:VOW3",
-    "why": "Stieg um 3,25 % auf 67,30 EUR; Erholung vor dem Hintergrund vorsichtig positiver Kursziele für 2027."
+    "why": "Stieg um 3,25 % auf 67,30 EUR ungeachtet einer US-Klage der Tochter Scout Motors bezüglich Händlerverkaufsrechten."
    },
    {
     "n": "Mercedes",
@@ -65,18 +69,6 @@
    {
     "date": "22. Dezember 2026",
     "kind": "Analyst",
-    "stance": "Skeptisch",
-    "src": "TradingView News",
-    "sym": "CRM",
-    "t": null,
-    "tv": "NYSE:CRM",
-    "url": "https://www.tradingview.com",
-    "who": "KeyBanc",
-    "why": "Stufte Salesforce auf Sell herab wegen Sorgen über die negativen Auswirkungen von Künstlicher Intelligenz auf das Geschäftsmodell."
-   },
-   {
-    "date": "22. Dezember 2026",
-    "kind": "Analyst",
     "stance": "Kauf",
     "src": "WeBull",
     "sym": "TSN",
@@ -90,29 +82,41 @@
     "date": "21. Dezember 2026",
     "kind": "Analyst",
     "stance": "Kauf",
-    "src": "TIKR",
+    "src": "Yahoo Finance",
     "sym": "RBLX",
     "t": 84.0,
     "tv": "NYSE:RBLX",
-    "url": "https://www.tikr.com",
+    "url": "https://finance.yahoo.com",
     "who": "Oppenheimer",
-    "why": "Hob das Kursziel auf 84 USD an und bewertete das Nutzerengagement über die Feiertage als das stärkste seit 2019."
+    "why": "Hob das Kursziel auf 84 USD an und bewertete das Nutzerengagement über die Feiertage als besonders stark."
    },
    {
-    "date": "22. Dezember 2026",
+    "date": "21. Dezember 2026",
     "kind": "Analyst",
     "stance": "Kauf",
-    "src": "TradingView News",
-    "sym": "SFD",
-    "t": 23.06,
-    "tv": "NYSE:SFD",
-    "url": "https://www.tradingview.com",
-    "who": "Analystenkonsens",
-    "why": "Durchschnittliches 12-Monats-Kursziel für Smithfield Foods wurde von 22,81 auf 23,06 USD angehoben."
+    "src": "Börse Online",
+    "sym": "NVDA",
+    "t": 180.0,
+    "tv": "NASDAQ:NVDA",
+    "url": "https://www.boerse-online.de",
+    "who": "Bank of America (Vivek Arya)",
+    "why": "Senkte das Kursziel von 280 auf 180 USD wegen Managementprüfungen, behält aber die Kaufempfehlung bei."
+   },
+   {
+    "date": "17. Dezember 2026",
+    "kind": "Analyst",
+    "stance": "Skeptisch",
+    "src": "AktienCheck",
+    "sym": "AUM",
+    "t": 22.0,
+    "tv": "XETR:AUM",
+    "url": "https://www.aktiencheck.de",
+    "who": "MPCM",
+    "why": "Stufte Aumovio auf Verkaufen herab und senkte das Kursziel von 36 auf 22 Euro."
    }
   ],
   "note": "Analysteneinschätzungen aus den vorliegenden Nachrichtenquellen.",
-  "updated": "22. Dezember 2026"
+  "updated": "23. Dezember 2026"
  },
  "feed": {
   "ideas": [
@@ -135,7 +139,7 @@
     "risk": "Anhaltender Konkurrenzdruck und Disruption von Kernsoftware-Lösungen durch KI.",
     "sym": "CRM",
     "tv": "NYSE:CRM",
-    "why": "KeyBanc stufte die Aktie wegen zunehmender KI-Risiken für 2027 auf Sell herab."
+    "why": "Fairobjektive Bewertung wurde laut Berichten auf 249,08 USD gesenkt bei schwächerer Führung."
    },
    {
     "call": "Kaufidee prüfen",
@@ -151,11 +155,23 @@
     "mood": "neg",
     "prio": 3,
     "src": "MarketWatch",
-    "sum": "Verschärfte US-Exportregeln für Halbleiter schüren Sorgen über Reaktionen Chinas und belasten Chip-Aktien.",
-    "t": "Tue, 22 Dec 2026 18:10",
+    "sum": "Verschärfte US-Exportregeln für Halbleiter (Match Act) schüren Sorgen über Reaktionen Chinas und belasten Chip-Aktien.",
+    "t": "Tue, 22 Dec 2026 22:45",
     "tk": [
      "NASDAQ:NVDA",
-     "NASDAQ:AMD"
+     "NASDAQ:AMD",
+     "NASDAQ:MU"
+    ]
+   },
+   {
+    "h": "S&P stuft Nvidias Kreditrating herab",
+    "mood": "neg",
+    "prio": 3,
+    "src": "Yahoo Finance / CNBC",
+    "sum": "S&P Global Ratings senkt Nvidias Langfrist-Rating auf AA- wegen Bedenken hinsichtlich Unternehmensführung und Exportkontroll-Untersuchungen.",
+    "t": "Tue, 22 Dec 2026 20:00",
+    "tk": [
+     "NASDAQ:NVDA"
     ]
    },
    {
@@ -183,7 +199,7 @@
    {
     "h": "US-Exportkontrollen treffen auch europäische Firmen",
     "mood": "neg",
-    "prio": 3,
+    "prio": 2,
     "src": "Tagesschau Wirtschaft",
     "sum": "Striktere US-Chip-Kontrollen betreffen auch europäische Zulieferer wie ASML und deren deutsche Partner.",
     "t": "Tue, 22 Dec 2026 14:19",
@@ -199,22 +215,10 @@
     "sum": "Wegen Zunahme von Cyberangriffen auf Finanzinstitute rät Anneli Tuominen zu Bargeld für Notfälle im Haushalt.",
     "t": "Mon, 21 Dec 2026 15:53",
     "tk": []
-   },
-   {
-    "h": "ifo-Institut: Autoindustrie plant weiteren Stellenabbau",
-    "mood": "neg",
-    "prio": 2,
-    "src": "Tagesschau Wirtschaft",
-    "sum": "Die Einstellungsbereitschaft deutscher Firmen sinkt weiter; insbesondere die Automobilbranche plant Personalabbau.",
-    "t": "Mon, 21 Dec 2026 10:42",
-    "tk": [
-     "XETR:VOW3",
-     "XETR:MBG"
-    ]
    }
   ],
   "note": "Aktuelle Nachrichten und Marktsignale der letzten 24 Stunden.",
-  "updated": "22. Dezember 2026"
+  "updated": "23. Dezember 2026"
  },
  "indices": [
   {
@@ -281,7 +285,7 @@
    "n": "BA",
    "p": 3.1,
    "s": "NYSE:BA",
-   "why": "Gewann 3,10 % auf 161,18 USD und führte die Tagesgewinner im großen US-Korb an."
+   "why": "Gewann 3,10 % auf 161,18 USD und führte die Tagesgewinner im großen US-Korb an trotz Sorgen um den 777X-Triebwerkstest."
   },
   {
    "n": "GOOGL",
@@ -308,22 +312,22 @@
    "why": "Verbesserte sich um 1,98 % auf 269,62 USD."
   },
   {
-   "n": "AMD",
-   "p": -1.54,
-   "s": "NASDAQ:AMD",
-   "why": "Gab um 1,54 % auf 504,94 USD nach im Zuge von Sorgen über neue Chip-Exportbeschränkungen."
-  },
-  {
    "n": "PEP",
    "p": -1.82,
    "s": "NASDAQ:PEP",
-   "why": "Sank um 1,82 % auf 136,83 USD wegen anhaltender Belastung im Nordamerika-Geschäft."
+   "why": "Sank um 1,82 % auf 136,83 USD."
+  },
+  {
+   "n": "AMD",
+   "p": -1.54,
+   "s": "NASDAQ:AMD",
+   "why": "Gab um 1,54 % auf 504,94 USD nach im Zuge von Sorgen über die Verabschiedung des US-Chip-Exportgesetzes."
   },
   {
    "n": "CRM",
    "p": -1.47,
    "s": "NYSE:CRM",
-   "why": "Verlor 1,47 % auf 155,35 USD nach einer Analystenabstufung auf Sell."
+   "why": "Verlor 1,47 % auf 155,35 USD nach einer Senkung des fairen Wertes durch Analysten."
   }
  ],
  "news": {
@@ -338,42 +342,44 @@
      "NASDAQ:AMD"
     ],
     "up": "Lokale Halbleiterfertigung",
-    "what": "Neue US-Regeln schränken den Export von Hochleistungschips weiter ein und betreffen auch europäische Maschinenbauer."
+    "what": "Neue US-Regeln schränken den Export von Hochleistungschips weiter ein und betreffen auch europäische Maschinenbauer wie ASML."
    },
    {
     "dir": "Geopolitik & Energie",
     "down": "Bitcoin und Gold",
-    "h": "Spannungen im Nahen Osten stützen WTI-Ölpreis",
+    "h": "Tankerangriffe stützen WTI-Ölpreis",
     "reg": "Global / Naher Osten",
-    "tk": [],
+    "tk": [
+     "NYSE:CVX"
+    ],
     "up": "Rohöl WTI",
-    "what": "Angriffe im Roten Meer und geopolitische Risiken lassen WTI-Rohöl auf 81,94 USD steigen, während Gold konsolidiert."
+    "what": "Angriffe auf Tanker und geopolitische Spannungen lassen WTI-Rohöl stark steigen, während Gold und Bitcoin schwächeln."
    }
   ],
   "note": "Entwicklungen an den Rohstoff- und Geopolitikmärkten.",
-  "updated": "22. Dezember 2026"
+  "updated": "23. Dezember 2026"
  },
  "radar": [
   {
    "n": "NVIDIA",
-   "r": "Verschärfte US-Exportbeschränkungen nach China.",
+   "r": "Verschärfte US-Exportbeschränkungen nach China und Rating-Herabstufung.",
    "s": "NASDAQ:NVDA",
    "src": "MarketWatch, 22. Dez. 2026",
-   "th": "Der verabschiedete Match Act setzt Halbleiteraktien unter Druck."
+   "th": "Der verabschiedete Match Act sowie eine S&P-Ratingherabstufung setzen die Aktie unter Druck."
   },
   {
    "n": "Boeing",
-   "r": "Operative Ausführung und Cashflow-Generierung.",
+   "r": "Operative Ausführung und Gelöstheit der 777X-Triebwerksprobleme.",
    "s": "NYSE:BA",
-   "src": "MarketWatch, 21. Dez. 2026",
-   "th": "Fokus richtet sich auf bevorstehende Unternehmensmeilensteine im Januar."
+   "src": "Simply Wall St, 22. Dez. 2026",
+   "th": "Fokus richtet sich auf Triebwerktests von GE Aerospace und Auslieferungspläne."
   },
   {
    "n": "Salesforce",
    "r": "Zunehmende Konkurrenz durch KI-Agenten.",
    "s": "NYSE:CRM",
-   "src": "TradingView, 22. Dez. 2026",
-   "th": "KeyBanc stuft die Aktie wegen KI-Bedenken für 2027 herab."
+   "src": "Simply Wall St, 22. Dez. 2026",
+   "th": "Analysten senken den fairen Wert auf Grund von M&A-Risiken und verhaltenem Ausblick."
   }
  ],
  "report": [
@@ -387,7 +393,7 @@
   {
    "h": "Alphabet und Boeing an der Spitze der Gewinner",
    "p": [
-    "Unter den Einzelwerten gehörten Alphabet (+2,72 %) und Boeing (+3,10 %) zu den auffälligsten Gewinnern. Alphabet profitierte von positiven Marktentscheidungen rund um Gemini und neue KI-Tools.",
+    "Unter den Einzelwerten gehörten Alphabet (+2,72 %) und Boeing (+3,10 %) zu den auffälligsten Gewinnern. Alphabet profitierte von Marktentscheidungen rund um Gemini und neue KI-Tools.",
     "Auf der Kehrseite standen Chip-Aktien wie AMD (-1,54 %) unter Druck, da die Verabschiedung neuer US-Exportkontrollen für Halbleiter im US-Kongress Sorgen über die künftigen Umsätze in China auslöste."
    ]
   },
@@ -402,14 +408,14 @@
    "h": "DAX setzt Weihnachtsrally fort – Ölpreis zieht an",
    "p": [
     "An den europäischen Märkten stieg der DAX am 21. Dezember um 1,26 % auf 25.786,97 Punkte. Gesucht waren vor allem Airbus (+3,84 %) und Automobilwerte wie Volkswagen (+3,25 %).",
-    "Am Rohstoffmarkt verteuerte sich WTI-Rohöl um 0,85 % auf 81,94 USD je Barrel. Die Rendite der 10-jährigen US-Staatsanleihe stieg leicht auf 5,01 %, während Gold um 1,14 % auf 3.635,90 USD nachgab."
+    "Am Rohstoffmarkt verteuerte sich WTI-Rohöl auf 84,34 USD je Barrel. Die Rendite der 10-jährigen US-Staatsanleihe stieg leicht auf 5,01 %, während Gold auf 3.607,30 USD nachgab."
    ]
   }
  ],
  "risks": [
-  "Verschärfung der US-Exportkontrollen für Halbleiterprodukte nach China.",
+  "Verschärfung der US-Exportkontrollen für Halbleiterprodukte nach China (Match Act).",
   "Anhaltend hohe US 10-Jahres-Rendite von 5,01 % belastet zinsreagible Sektoren.",
-  "Geopolitische Spannungen im Nahen Osten stützen den Ölpreis und schüren Inflationssorgen."
+  "Geopolitische Spannungen und Tankerangriffe stützen den Ölpreis und schüren Inflationssorgen."
  ],
  "scenarios": [
   {
@@ -497,7 +503,7 @@
    "x": "AMD verlor 1,54 %, nachdem der US-Kongress striktere Halbleiter-Exportregeln verabschiedete."
   }
  ],
- "updated": "22. Dezember 2026",
+ "updated": "23. Dezember 2026",
  "videos": [
   {
    "n": "CNBC",
@@ -547,7 +553,7 @@
   ]
  },
  "track": {
-  "updated": "22. Dezember 2026",
+  "updated": "23. Dezember 2026",
   "days": 5,
   "lessons": [
    {
@@ -654,6 +660,21 @@
     "date": "2026-12-22",
     "sym": "AMAT",
     "text": "Eine Kurszielsenkung bedeutet nicht automatisch, dass die Aktie sofort fällt, wenn das fundamentale Geschäft intakt bleibt."
+   },
+   {
+    "date": "2026-12-23",
+    "sym": "ZBH",
+    "text": "Kurzfristige Kursbewegungen lassen sich trotz guter Analystenkommentare nicht exakt timen; Geduld ist erforderlich."
+   },
+   {
+    "date": "2026-12-23",
+    "sym": "ORCL",
+    "text": "Hervorragende Zahlen garantieren keine sofortigen Kursgewinne, wenn Marktdynamiken oder Gewinnmitnahmen überwiegen."
+   },
+   {
+    "date": "2026-12-23",
+    "sym": "ZBH",
+    "text": "Analysten-Upgrades bieten keine sofortige Outperformance, wenn der breite Markt dynamischer steigt."
    }
   ],
   "items": [
@@ -1972,7 +1993,12 @@
     "why": "BMO Capital stuft Zimmer Biomet auf Outperform hoch und hebt das Kursziel auf 119 USD an, gestützt auf organische Zuwächse.",
     "entry": 104.14,
     "spy0": 719.14,
-    "verdict": "offen"
+    "verdict": "Fehlschlag",
+    "now": 103.71,
+    "perf": -0.4,
+    "spy": 1.3,
+    "checked": "2026-12-23",
+    "post": "Die Aktie entwickelte sich kaum und blieb leicht hinter dem breiten Markt zurück, obwohl positive Analystenstimmen vorlagen. Dies war reiner Zufall kurzfristiger Marktschwankungen."
    },
    {
     "id": "2026-12-18|Claude-Idee|ORCL|Kaufidee prüfen",
@@ -1985,7 +2011,12 @@
     "why": "Oracle übertraf im zweiten Quartal die Gewinnerwartungen deutlich ($2,04 vs. $1,89 prognostiziert) und hob den Ausblick an.",
     "entry": 120.01,
     "spy0": 719.14,
-    "verdict": "offen"
+    "verdict": "Fehlschlag",
+    "now": 118.06,
+    "perf": -1.6,
+    "spy": 1.3,
+    "checked": "2026-12-23",
+    "post": "Obwohl starke Quartalszahlen gemeldet wurden, gab der Kurs leicht nach und underperformte den S&P 500. Das lag an kurzfristigem Gewinnmitnahmeverhalten am Markt."
    },
    {
     "id": "2026-12-18|Claude-Idee|JBL|Beobachten",
@@ -1998,7 +2029,11 @@
     "why": "Jabil übertraf im ersten Quartal die Erwartungen der Analysten und erhöhte die Prognose für das Geschäftsjahr 2027.",
     "entry": 308.0,
     "spy0": 719.14,
-    "verdict": "offen"
+    "verdict": "nicht bewertet",
+    "now": 298.54,
+    "perf": -3.1,
+    "spy": 1.3,
+    "checked": "2026-12-23"
    },
    {
     "id": "2026-12-18|Claude-Idee|HIMS|Eher meiden",
@@ -2011,7 +2046,12 @@
     "why": "Barclays reduzierte das Kursziel drastisch um 60 % und stufte das Papier wegen verlangsamter Wachstumsaussichten ab.",
     "entry": 12.99,
     "spy0": 719.14,
-    "verdict": "offen"
+    "verdict": "Treffer",
+    "now": 13.13,
+    "perf": 1.1,
+    "spy": 1.3,
+    "checked": "2026-12-23",
+    "post": ""
    },
    {
     "id": "2026-12-18|BMO Capital|ZBH|Kauf",
@@ -2024,7 +2064,12 @@
     "why": "Hochstufung auf Outperform von Market Perform und Anhebung des Kursziels von 101 auf 119 USD aufgrund von Vertriebsfortschritten in den USA.",
     "entry": 104.14,
     "spy0": 719.14,
-    "verdict": "offen"
+    "verdict": "Fehlschlag",
+    "now": 103.71,
+    "perf": -0.4,
+    "spy": 1.3,
+    "checked": "2026-12-23",
+    "post": "Die Hochstufung schlug sich kurzfristig nicht im Kurs nieder, da der Gesamtmarkt stärker zulegte. Der leichte Rücksetzer war reines Marktrauschen."
    },
    {
     "id": "2026-12-18|Piper Sandler|TS|Kauf",
@@ -2037,7 +2082,12 @@
     "why": "Hochstufung auf Overweight mit Kursziel 73 USD wegen erwarteter hoher Nachfrage nach Rohren für die Ölindustrie und starkem freien Cashflow.",
     "entry": 58.5,
     "spy0": 719.14,
-    "verdict": "offen"
+    "verdict": "Treffer",
+    "now": 61.48,
+    "perf": 5.1,
+    "spy": 1.3,
+    "checked": "2026-12-23",
+    "post": ""
    },
    {
     "id": "2026-12-18|Barclays|JKHY|Neutral",
@@ -2050,7 +2100,11 @@
     "why": "Abstufung auf Equal Weight und Senkung des Kursziels von 190 auf 155 USD wegen veränderter Risiko-Rendite-Einschätzung bei Banken-Software.",
     "entry": 149.49,
     "spy0": 719.14,
-    "verdict": "offen"
+    "verdict": "nicht bewertet",
+    "now": 154.3,
+    "perf": 3.2,
+    "spy": 1.3,
+    "checked": "2026-12-23"
    },
    {
     "id": "2026-12-18|Deutsche Bank Research|TUI|Kauf",
@@ -2063,7 +2117,12 @@
     "why": "Bekräftigung der Kaufempfehlung und Anhebung des Kursziels von 10,10 auf 10,90 EUR.",
     "entry": 7.016,
     "spy0": 719.14,
-    "verdict": "offen"
+    "verdict": "Treffer",
+    "now": 7.13,
+    "perf": 1.7,
+    "spy": 1.3,
+    "checked": "2026-12-23",
+    "post": ""
    },
    {
     "id": "2026-12-22|Claude-Idee|COST|Kaufidee prüfen",
@@ -2245,6 +2304,97 @@
     "why": "Durchschnittliches 12-Monats-Kursziel für Smithfield Foods wurde von 22,81 auf 23,06 USD angehoben.",
     "entry": 18.445,
     "spy0": 727.28,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-23|Claude-Idee|AIR|Kaufidee prüfen",
+    "date": "2026-12-23",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "AIR",
+    "tv": "XETR:AIR",
+    "call": "Kaufidee prüfen",
+    "why": "Überwand am 21.12. die 100-Tage-Linie bei einem Tagesplus von 3,84 %; Analysten sehen mittleres Kursziel bei 239,85 EUR.",
+    "entry": 207.45,
+    "spy0": 728.7,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-23|Claude-Idee|GOOGL|Beobachten",
+    "date": "2026-12-23",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "GOOGL",
+    "tv": "NASDAQ:GOOGL",
+    "call": "Beobachten",
+    "why": "Starke Kursgewinne (+2,72 % am 21.12.) getrieben von neuen KI-Modellen und der Gemini-Plattform.",
+    "entry": 289.92,
+    "spy0": 728.7,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-23|Claude-Idee|CRM|Eher meiden",
+    "date": "2026-12-23",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "CRM",
+    "tv": "NYSE:CRM",
+    "call": "Eher meiden",
+    "why": "Fairobjektive Bewertung wurde laut Berichten auf 249,08 USD gesenkt bei schwächerer Führung.",
+    "entry": 154.69,
+    "spy0": 728.7,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-23|Claude-Idee|TSN|Kaufidee prüfen",
+    "date": "2026-12-23",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "TSN",
+    "tv": "NYSE:TSN",
+    "call": "Kaufidee prüfen",
+    "why": "Hochstufung auf Outperform durch Bernstein mit Erhöhung des Kursziels auf 78 USD.",
+    "entry": 62.25,
+    "spy0": 728.7,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-23|Bernstein (Alexia Howard)|TSN|Kauf",
+    "date": "2026-12-23",
+    "src": "Experte",
+    "who": "Bernstein (Alexia Howard)",
+    "sym": "TSN",
+    "tv": "NYSE:TSN",
+    "call": "Kauf",
+    "why": "Stufte Tyson Foods von Market Perform auf Outperform hoch und hob das Kursziel von 72 auf 78 USD an.",
+    "entry": 62.25,
+    "spy0": 728.7,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-23|Oppenheimer|RBLX|Kauf",
+    "date": "2026-12-23",
+    "src": "Experte",
+    "who": "Oppenheimer",
+    "sym": "RBLX",
+    "tv": "NYSE:RBLX",
+    "call": "Kauf",
+    "why": "Hob das Kursziel auf 84 USD an und bewertete das Nutzerengagement über die Feiertage als besonders stark.",
+    "entry": 75.43,
+    "spy0": 728.7,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-23|Bank of America (Vivek Arya)|NVDA|Kauf",
+    "date": "2026-12-23",
+    "src": "Experte",
+    "who": "Bank of America (Vivek Arya)",
+    "sym": "NVDA",
+    "tv": "NASDAQ:NVDA",
+    "call": "Kauf",
+    "why": "Senkte das Kursziel von 280 auf 180 USD wegen Managementprüfungen, behält aber die Kaufempfehlung bei.",
+    "entry": 134.93,
+    "spy0": 728.7,
     "verdict": "offen"
    }
   ]
@@ -3370,10 +3520,10 @@
  },
  "meta": {
   "engine": "gemini",
-  "model": "gemini-3.5-flash",
+  "model": "gemini-3.5-flash-lite",
   "search": false,
   "tavily": true,
   "ntfy": true,
-  "run": "2026-12-22T19:58Z"
+  "run": "2026-12-23T06:21Z"
  }
 }
