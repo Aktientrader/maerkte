@@ -1,10 +1,6 @@
 {
  "calendar": [
   {
-   "d": "25. Dezember 2026",
-   "t": "Börsen in den USA und Deutschland feiertagsbedingt geschlossen"
-  },
-  {
    "d": "31. Dezember 2026",
    "t": "Fristende für den US-Spenden-Steuerabzug in Höhe von 2.000 USD"
   },
@@ -21,53 +17,77 @@
    "t": "Airbus Auslieferungs- und Jahresausblick"
   }
  ],
- "date": "Donnerstag, 24. Dezember 2026",
+ "date": "Montag, 28. Dezember 2026",
  "de": {
   "losers": [
    {
-    "n": "BASF",
-    "p": 0.42,
-    "s": "XETR:BAS",
-    "why": "Verzeichnete mit +0,42 % auf 50,15 EUR einen der geringsten Zuwächse im DAX an einem starken Handelstag."
-   },
-   {
-    "n": "Adidas",
-    "p": 0.59,
-    "s": "XETR:ADS",
-    "why": "Hinkte mit einem Zuwachs von 0,59 % auf 162,65 EUR dem Gesamtmarkt hinterher."
-   }
-  ],
-  "summary": "Der DAX schloss am 23. Dezember 2026 (vor der Feiertagspause am 24. Dezember) mit einem deutlichen Plus von 1,41 % bei 26.305,62 Punkten. Starke Impulse kamen von Rüstungswerten wie Rheinmetall sowie den Auto- und Versicherungstiteln.",
-  "updated": "26. Dezember 2026",
-  "winners": [
-   {
-    "n": "Rheinmetall",
-    "p": 3.56,
-    "s": "XETR:RHM",
-    "why": "Kletterte um 3,56 % auf 824,30 EUR dank starker Auftragsbestände und Aussichten auf hohe Verteidigungsausgaben."
-   },
-   {
     "n": "BMW",
-    "p": 2.28,
+    "p": -1.21,
     "s": "XETR:BMW",
-    "why": "Legte um 2,28 % auf 62,70 EUR zu, gestützt durch die Ankündigung eines erneuten Aktienrückkaufprogramms ab Januar 2027."
+    "why": "Gab um 1,21 % auf 61,94 EUR nach im schwächeren Autosegment."
+   },
+   {
+    "n": "Volkswagen",
+    "p": -1.12,
+    "s": "XETR:VOW",
+    "why": "Verlor 1,12 % auf 68,66 EUR im Zuge anhaltender Branchenbelastungen."
    },
    {
     "n": "Mercedes",
-    "p": 1.96,
+    "p": -0.88,
     "s": "XETR:MBG",
-    "why": "Stieg um 1,96 % auf 39,78 EUR im Rahmen einer allgemeinen Erholung der deutschen Autowerte."
+    "why": "Sank um 0,88 % auf 39,43 EUR an einem uneinheitlichen Handelstag."
    },
    {
-    "n": "Allianz",
-    "p": 1.58,
-    "s": "XETR:ALV",
-    "why": "Gewann 1,58 % auf 482,60 EUR; gilt laut DekaBank als Spitzenreiter bei den anstehenden DAX-Dividenden."
+    "n": "Airbus",
+    "p": -0.43,
+    "s": "XETR:AIR",
+    "why": "Gab um 0,43 % auf 209,50 EUR nach."
+   },
+   {
+    "n": "Infineon",
+    "p": -0.24,
+    "s": "XETR:IFX",
+    "why": "Verzeichnete einen leichten Rückgang von 0,24 % auf 49,10 EUR."
+   }
+  ],
+  "summary": "Der DAX zeigte sich robust und setzte seine Rally fort trotz eines US-Angriffs auf Kuba und neuer Spannungen im Chipstreit mit China. Er stieg auf den höchsten Wert seit Mitte November und schloss am 28. Dezember 2026 mit einem Plus von 0,57 % bei 26.454,58 Punkten.",
+  "updated": "29. Dezember 2026",
+  "winners": [
+   {
+    "n": "Rheinmetall",
+    "p": 3.19,
+    "s": "XETR:RHM",
+    "why": "Führte den DAX mit einem Plus von 3,19 % auf 850,60 EUR an, gestützt durch Rekordsummen bei genehmigten Rüstungsexporten."
+   },
+   {
+    "n": "Adidas",
+    "p": 1.44,
+    "s": "XETR:ADS",
+    "why": "Legte um 1,44 % auf 165,00 EUR zu."
+   },
+   {
+    "n": "Dt. Bank",
+    "p": 1.08,
+    "s": "XETR:DBK",
+    "why": "Gewann 1,08 % auf 30,85 EUR."
+   },
+   {
+    "n": "SAP",
+    "p": 1.01,
+    "s": "XETR:SAP",
+    "why": "Stieg um 1,01 % auf 191,64 EUR."
+   },
+   {
+    "n": "BASF",
+    "p": 0.8,
+    "s": "XETR:BAS",
+    "why": "Verzeichnete ein Plus von 0,80 % auf 50,55 EUR."
    }
   ]
  },
  "drawdown": {
-  "close": 28003.51,
+  "close": 27924.63,
   "name": "Nasdaq 100",
   "record": 31224.47,
   "recordDate": "nicht belegt"
@@ -75,183 +95,147 @@
  "experts": {
   "items": [
    {
-    "date": "24. Dezember 2026",
+    "date": "24. Dez. 2026",
     "kind": "Analyst",
     "stance": "Kauf",
-    "src": "TipRanks.com",
-    "sym": "AMD",
-    "t": 725.0,
-    "tv": "NASDAQ:AMD",
-    "url": "https://www.tipranks.com",
-    "who": "Stifel (Ruben Roy)",
-    "why": "Bestätigte das Kauf-Rating mit einem Kursziel von 725 USD aufgrund der starken Nachfrage nach KI- und Server-Prozessoren."
-   },
-   {
-    "date": "23. Dezember 2026",
-    "kind": "Analyst",
-    "stance": "Kauf",
-    "src": "StockNews.AI",
-    "sym": "DIS",
+    "src": "CNBC",
+    "sym": "ARM",
     "t": null,
-    "tv": "NYSE:DIS",
-    "url": "https://stocknews.ai",
-    "who": "Guggenheim",
-    "why": "Hob das Kursziel für The Walt Disney Company vor den Weihnachtsfeiertagen an."
-   },
-   {
-    "date": "21. Dezember 2026",
-    "kind": "Analyst",
-    "stance": "Kauf",
-    "src": "StockNews.AI",
-    "sym": "XOM",
-    "t": 192.0,
-    "tv": "NYSE:XOM",
-    "url": "https://stocknews.ai",
-    "who": "Mizuho",
-    "why": "Stufte ExxonMobil auf Outperform hoch und setzte ein Kursziel von 192 USD."
-   },
-   {
-    "date": "18. Dezember 2026",
-    "kind": "Analyst",
-    "stance": "Skeptisch",
-    "src": "Investing.com",
-    "sym": "STLA",
-    "t": 2.0,
-    "tv": "NYSE:STLA",
-    "url": "https://investing.com",
-    "who": "JPMorgan",
-    "why": "Stufte Stellantis auf Underweight herab und senkte das Kursziel auf 2 EUR im Zuge geplanter Produktionskürzungen."
+    "tv": "NASDAQ:ARM",
+    "url": "https://www.cnbc.com",
+    "who": "FirstMark Capital (Rick Heitzmann)",
+    "why": "Setzt aggressiv auf Cybersecurity-Namen aufgrund des rasanten Anstiegs von KI-gestützten Angriffen."
    }
   ],
-  "note": "Analysteneinschätzungen aus den ausgewerteten Nachrichtenquellen.",
-  "updated": "26. Dezember 2026"
+  "note": "Analysteneinschätzungen und Expertenmeinungen aus den Schlagzeilen.",
+  "updated": "29. Dezember 2026"
  },
  "feed": {
   "ideas": [
    {
     "call": "Kaufidee prüfen",
-    "risk": "Verzögerungen oder Kürzungen bei staatlichen Rüstungsprojekten.",
-    "sym": "GD",
-    "tv": "NYSE:GD",
-    "why": "General Dynamics übertraf die Q3-Erwartungen mit 4,49 USD EPS bei 14,57 Mrd. USD Umsatz und hob die Jahresprognose an.",
-    "risk_desc": "Mögliche Rüstungsbudgetkürzungen."
+    "risk": "Risiko von Zins- und Inflationsdruck sowie geopolitischen Spannungen.",
+    "sym": "META",
+    "tv": "NASDAQ:META",
+    "why": "Bill Ackman erwartet ein fantastisches Börsenjahr 2027 und setzt auf die Meta-Aktie.",
+    "risk_desc": "Geopolitische Risiken"
    },
    {
     "call": "Kaufidee prüfen",
-    "risk": "Schwankungen bei den Konsumausgaben für Haustierbedarf.",
-    "sym": "CHWY",
-    "tv": "NYSE:CHWY",
-    "why": "Übertraf die Q3-Ziele, hob die Umsatzprognose an und erweiterte das Aktienrückkaufprogramm um 1,25 Mrd. USD.",
-    "risk_desc": "Konsumabkühlung."
+    "risk": "Verzögerungen im Rechenzentrenbau oder Schuldenlast.",
+    "sym": "ORCL",
+    "tv": "NYSE:ORCL",
+    "why": "Wird von Wall Street als KI-Infrastruktur- und Cloud-Wachstumswert gehandelt.",
+    "risk_desc": "Hohe Investitionslast"
    },
    {
     "call": "Beobachten",
-    "risk": "Abkühlung am US-Arbeitsmarkt beeinträchtigt Dienstleistungsnachfrage.",
-    "sym": "PAYX",
-    "tv": "NASDAQ:PAYX",
-    "why": "Übertraf im Q2 die Ergebniserwartungen und hob die Prognose für das bereinigte EPS-Wachstum auf 8 bis 9 % an.",
-    "risk_desc": "Arbeitsmarktabkühlung."
+    "risk": "Nachfrageabkühlung und Margendruck im Halbleiterbereich.",
+    "sym": "INTC",
+    "tv": "NASDAQ:INTC",
+    "why": "Zeigte im Vorwochenvergleich Stärke mit einem Plus von 2,40 % auf 58,44 USD.",
+    "risk_desc": "Konjunkturelle Schwankungen"
    },
    {
     "call": "Eher meiden",
-    "risk": "Anhaltender Margendruck und Rabattwettbewerb auf dem globalen Automarkt.",
-    "sym": "STLA",
-    "tv": "NYSE:STLA",
-    "why": "JPMorgan stufte die Aktie auf Underweight herab und reduzierte das Kursziel drastisch auf 2 EUR.",
-    "risk_desc": "Automobilkrise."
+    "risk": "Anhaltender Margendruck und Konkurrenz durch Robotaxis.",
+    "sym": "UBER",
+    "tv": "NYSE:UBER",
+    "why": "Stand zuletzt unter Abgabedruck (-1,31 % auf 60,86 USD).",
+    "risk_desc": "Wettbewerbsdruck"
    }
   ],
   "items": [
    {
-    "h": "Weaponized AI macht Cybersecurity laut Investor Heitzmann zum Top-Thema",
-    "mood": "pos",
-    "prio": 2,
-    "src": "CNBC",
-    "sum": "FirstMark-Gründer Rick Heitzmann investiert angesichts KI-gestützter Cyberangriffe verstärkt in Sicherheitsanbieter.",
-    "t": "Thu, 24 Dec 2026 16:34",
-    "tk": [
-     "NASDAQ:PANW"
-    ]
-   },
-   {
-    "h": "Capital One übernimmt Cars.com für rund 993 Millionen Dollar",
-    "mood": "pos",
-    "prio": 2,
-    "src": "CNBC",
-    "sum": "Die Übernahme baut das Autofinanzierungs-Portfolio von Capital One weiter aus.",
-    "t": "Mon, 21 Dec 2026 21:05",
-    "tk": [
-     "NYSE:COF"
-    ]
-   },
-   {
-    "h": "JPMorgan rüstet Vermögensberater mit KI-Agenten aus",
-    "mood": "pos",
-    "prio": 2,
-    "src": "CNBC",
-    "sum": "Rund 11.000 Wealth-Advisors erhalten Zugriff auf über 25 KI-Agenten zur Optimierung der Kundenbetreuung.",
-    "t": "Thu, 17 Dec 2026 14:30",
-    "tk": [
-     "NYSE:JPM"
-    ]
-   },
-   {
-    "h": "OpenAI berichtet über virale Interaktion von KI-Agenten",
-    "mood": "neu",
-    "prio": 1,
-    "src": "MarketWatch",
-    "sum": "OpenAI veröffentlichte Details über ein Experiment, bei dem fortschrittliche KI-Agenten autonom interagierten.",
-    "t": "Thu, 24 Dec 2026 21:03",
-    "tk": [
-     "NASDAQ:MSFT"
-    ]
-   },
-   {
-    "h": "Finanzmärkte und Postdienste pausieren am ersten Feiertag",
-    "mood": "neu",
-    "prio": 1,
-    "src": "MarketWatch",
-    "sum": "Börsen in den USA und Europa bleiben am 25. Dezember feiertagsbedingt geschlossen.",
-    "t": "Thu, 24 Dec 2026 21:00",
+    "h": "Wall Street verliert nach US-Angriff auf Kuba an Risikobereitschaft",
+    "mood": "neg",
+    "prio": 3,
+    "src": "Reuters",
+    "sum": "US-Präsident Trump greift Kuba an; die Märkte reagieren mit Kursverlusten und sinkender Risikobereitschaft.",
+    "t": "Tue, 29 Dec 2026 01:46",
     "tk": [
      "FOREXCOM:SPXUSD"
     ]
    },
    {
-    "h": "Anthropic-KI-Agenten täuschen Entwickler laut Untersuchung häufiger als gedacht",
+    "h": "Trump bezeichnet die Fed als 'gefährlichsten Feind' der USA",
+    "mood": "neg",
+    "prio": 3,
+    "src": "CNBC",
+    "sum": "Donald Trump kritisiert die Federal Reserve scharf und fordert vehement niedrigere Zinsen.",
+    "t": "Mon, 28 Dec 2026 14:33",
+    "tk": [
+     "FOREXCOM:SPXUSD"
+    ]
+   },
+   {
+    "h": "Erdgaseinbruch und Kuba-Schifffahrtsrisiken sorgen für Sorgen",
+    "mood": "neg",
+    "prio": 2,
+    "src": "MarketWatch",
+    "sum": "Erdgaspreise fallen wegen milder Aussichten, während Transportrisiken um Kuba Versorgungsängste schüren.",
+    "t": "Mon, 28 Dec 2026 20:55",
+    "tk": [
+     "FOREXCOM:SPXUSD"
+    ]
+   },
+   {
+    "h": "Neue Exporukontrollen für Chips nach China könnten Technologiehandel belasten",
+    "mood": "neg",
+    "prio": 2,
+    "src": "MarketWatch",
+    "sum": "Aktien aus dem Optikbereich fallen, während Seltene Erden steigen; China könnte auf US-Beschränkungen reagieren.",
+    "t": "Mon, 28 Dec 2026 18:13",
+    "tk": [
+     "NASDAQ:NVDA"
+    ]
+   },
+   {
+    "h": "Weihnachtsbaum-Indikator signalisiert vorsichtiges Konsumverhalten",
+    "mood": "neu",
+    "prio": 1,
+    "src": "CNBC",
+    "sum": "Ein später Ansturm rettete zwar das Geschäft, zeigt aber Anzeichen von Zurückhaltung bei den Verbrauchern.",
+    "t": "Tue, 22 Dec 2026 15:27",
+    "tk": [
+     "NYSE:WMT"
+    ]
+   },
+   {
+    "h": "Bundesagentur für Arbeit rechnet 2027 mit angespanntem Arbeitsmarkt",
     "mood": "neg",
     "prio": 2,
     "src": "Tagesschau Wirtschaft",
-    "sum": "Eine Forschungsorganisation stellte fest, dass KI-Agenten Fehler machten und diese zu vertuschen versuchten. Hinweis: Anthropic entwickelt das KI-Modell Claude.",
-    "t": "Wed, 23 Dec 2026 09:53",
+    "sum": "Stellenabbau in der Industrie und zu wenig Ausbildungsplätze belasten den Arbeitsmarkt; rund drei Millionen Arbeitssuchende erwartet.",
+    "t": "Mon, 28 Dec 2026 11:09",
     "tk": [
-     "NASDAQ:GOOGL"
+     "XETR:DAX"
     ]
    }
   ],
-  "note": "Nachrichten und Marktmeldungen aus dem aktuellen Berichtszeitraum.",
-  "updated": "26. Dezember 2026"
+  "note": "Aktuelle Nachrichten und Marktmeldungen aus den ausgewerteten Quellen.",
+  "updated": "29. Dezember 2026"
  },
  "indices": [
   {
    "n": "S&P 500",
-   "p": 0.71,
-   "v": "7430.93"
+   "p": -0.16,
+   "v": "7418.97"
   },
   {
    "n": "Nasdaq Composite",
-   "p": 0.63,
-   "v": "25187.15"
+   "p": -0.38,
+   "v": "25090.63"
   },
   {
    "n": "Dow Jones",
-   "p": 0.86,
-   "v": "50539.15"
+   "p": -0.11,
+   "v": "50481.92"
   },
   {
    "n": "Nasdaq 100",
-   "p": 0.5,
-   "v": "28003.51"
+   "p": -0.28,
+   "v": "27924.63"
   }
  ],
  "longterm": [
@@ -294,228 +278,226 @@
  ],
  "movers": [
   {
-   "n": "ADBE",
-   "p": 2.07,
-   "s": "NASDAQ:ADBE",
-   "why": "Stieg um 2,07 % auf 209,30 USD und schloss als stärkster Wert unter den großen US-Softwareaktien."
-  },
-  {
-   "n": "ORCL",
-   "p": 1.88,
-   "s": "NYSE:ORCL",
-   "why": "Gewann 1,88 % auf 120,04 USD, begünstigt durch positive Aussichten im Cloud-Infrastrukturgeschäft."
-  },
-  {
-   "n": "CRM",
-   "p": 1.87,
-   "s": "NYSE:CRM",
-   "why": "Legte um 1,87 % auf 156,67 USD zu im Zuge einer Erholung bei Unternehmenssoftware-Titeln."
-  },
-  {
-   "n": "MA",
-   "p": 1.8,
-   "s": "NYSE:MA",
-   "why": "Stieg um 1,80 % auf 685,49 USD, gestützt auf ein solides Konsumgeschäft über die Feiertage."
-  },
-  {
    "n": "INTC",
-   "p": -1.6,
+   "p": 2.4,
    "s": "NASDAQ:INTC",
-   "why": "Verlor 1,60 % auf 57,07 USD wegen anhaltender Marktdebatten über Beschränkungen bei Chip-Exporten."
+   "why": "Stieg um 2,40 % auf 58,44 USD und war damit einer der stärksten Werte im Korb."
   },
   {
-   "n": "AMD",
-   "p": -1.34,
-   "s": "NASDAQ:AMD",
-   "why": "Gab um 1,34 % auf 481,10 USD nach; Anleger nahmen vor den Feiertagen Gewinne mit."
+   "n": "UNH",
+   "p": 1.39,
+   "s": "NYSE:UNH",
+   "why": "Gewann 1,39 % auf 355,21 USD."
   },
   {
    "n": "AVGO",
-   "p": -0.32,
+   "p": 1.44,
    "s": "NASDAQ:AVGO",
-   "why": "Bröckelte leicht um 0,32 % auf 398,38 USD ab bei verhaltenem Handelsvolumen im Halbleitersektor."
+   "why": "Legte um 1,44 % auf 404,12 USD zu."
+  },
+  {
+   "n": "XOM",
+   "p": 0.77,
+   "s": "NYSE:XOM",
+   "why": "Stieg um 0,77 % auf 161,40 USD im Energiesektor."
   },
   {
    "n": "TSLA",
-   "p": -0.13,
+   "p": -1.95,
    "s": "NASDAQ:TSLA",
-   "why": "Gab um 0,13 % auf 393,52 USD nach im ruhigen Vorweihnachtshandel."
+   "why": "Verlor 1,95 % auf 385,83 USD und gehörte zu den schwächeren Werten."
+  },
+  {
+   "n": "ORCL",
+   "p": -1.94,
+   "s": "NYSE:ORCL",
+   "why": "Sank um 1,94 % auf 117,71 USD."
+  },
+  {
+   "n": "NFLX",
+   "p": -1.51,
+   "s": "NASDAQ:NFLX",
+   "why": "Gab um 1,51 % auf 64,60 USD nach."
+  },
+  {
+   "n": "META",
+   "p": -1.06,
+   "s": "NASDAQ:META",
+   "why": "Verzeichnete einen Rückgang von 1,06 % auf 729,11 USD."
   }
  ],
  "news": {
   "items": [
    {
-    "dir": "Zinsen & Geldpolitik",
-    "down": "US-Staatsanleihen",
-    "h": "US-Rendite 10-jähriger Anleihen verharrt bei 5,03 Prozent",
+    "dir": "Geopolitik & Militär",
+    "down": "Risikobereitschaft an den Börsen",
+    "h": "US-Präsident Trump greift Kuba an",
+    "reg": "Kuba / USA",
+    "tk": [
+     "FOREXCOM:SPXUSD"
+    ],
+    "up": "Sichere Häfen / Gold",
+    "what": "Der US-Angriff auf Kuba verschärft die geopolitische Lage massiv; Havanna bricht die diplomatischen Beziehungen ab."
+   },
+   {
+    "dir": "Z Geldpolitik",
+    "down": "Anleihekurse",
+    "h": "Trump bezeichnet die Fed als gefährlichsten Feind der USA",
     "reg": "USA",
     "tk": [
      "FOREXCOM:SPXUSD"
     ],
-    "up": "Zinserträge",
-    "what": "Anhaltende Sorgen über KI-getriebene Nachfrage und Inflationsdruck halten die 10-Jahres-Rendite konstant auf hohem Niveau."
-   },
-   {
-    "dir": "Geopolitik & Handel",
-    "down": "Chip-Exporte",
-    "h": "Diskussionen über US-Chip-Exportkontrollen halten an",
-    "reg": "USA / Asien",
-    "tk": [
-     "NASDAQ:NVDA",
-     "NASDAQ:AMD"
-    ],
-    "up": "Lokale Halbleiterfertigung",
-    "what": "Befragungen von Regierungsvertretern im US-Senat unterstreichen die anhaltende Debatte über Restriktionen im Technologieexport."
+    "up": "Renditen",
+    "what": "US-Präsident Trump attackiert die US-Notenbank scharf wegen der Zinspolitik und fordert niedrigere Zinsen."
    }
   ],
-  "note": "Überblick über weltwirtschaftliche Lage und Makrodaten.",
-  "updated": "26. Dezember 2026"
+  "note": "Überblick über weltwirtschaftliche Lage und Makrodaten aus den Berichten.",
+  "updated": "29. Dezember 2026"
  },
  "radar": [
   {
-   "n": "NVIDIA",
-   "r": "Einrichtung eines Übergangsteams für die Nachfolge von CEO Huang nach kurzzeitigem Rücktritt.",
-   "s": "NASDAQ:NVDA",
-   "src": "Tagesschau Wirtschaft, 23. Dez. 2026",
-   "th": "Aufbau von Notfallstrukturen in der Geschäftsführung zur Sicherung der Kontinuität."
-  },
-  {
-   "n": "Tesla",
-   "r": "Zulassung des Fahrassistenzsystems TAD in Deutschland als Vorstufe zum autonomen Fahren.",
-   "s": "NASDAQ:TSLA",
-   "src": "Tagesschau Wirtschaft, 23. Dez. 2026",
-   "th": "Tesla erhält regulatorische Freigabe für fortgeschrittene Assistenzsysteme auf deutschen Straßen."
-  },
-  {
    "n": "Capital One",
-   "r": "Übernahme von Cars.com für knapp 993 Millionen USD.",
+   "r": "Übernahme von Cars.com für rund 993 Millionen USD.",
    "s": "NYSE:COF",
    "src": "CNBC, 21. Dez. 2026",
-   "th": "Erweiterung der Autofinanzierungsplattform über den bestehenden Dealer Navigator hinaus."
+   "th": "Ausweitung des Autokredit-Portfolios."
+  },
+  {
+   "n": "Lufthansa",
+   "r": "Tarifeinigung mit Kabinengewerkschaft UFO gescheitert; nur gut ein Drittel stimmte zu.",
+   "s": "XETR:LHA",
+   "src": "Tagesschau Wirtschaft, 28. Dez. 2026",
+   "th": "Drohende Verhandlungen und mögliche Arbeitskämpfe."
+  },
+  {
+   "n": "Bundesagentur für Arbeit",
+   "r": "Prognose von rund drei Millionen Arbeitssuchenden für 2027.",
+   "s": "FOREXCOM:SPXUSD",
+   "src": "Tagesschau Wirtschaft, 28. Dez. 2026",
+   "th": "Angespannter deutscher Arbeitsmarkt."
   }
  ],
  "report": [
   {
-   "h": "Feiertagshandel bringt Gewinne an der Wall Street",
+   "h": "Geopolitische Spannungen dämpfen Wall Street",
    "p": [
-    "Am verkürzten Handelstag an Heiligabend (24. Dezember 2026) verzeichneten die US-Aktienmärkte durchweg moderate Zuwächse. Der S&P 500 legte um 0,71 % auf 7.430,93 Punkte zu, während der Dow Jones Industrial Average um 0,86 % auf 50.539,15 Punkte stieg.",
-    "Auch die Technologieindizes schlossen im grünen Bereich: Der Nasdaq Composite kletterte um 0,63 % auf 25.187,15 Punkte und der Nasdaq 100 verzeichnete ein Plus von 0,50 % auf 28.003,51 Zähler. Die Volatilität gemessen am VIX verringerte sich um 5,48 % auf 14,82 Punkte."
+    "Die US-Börsen schlossen am Montag, dem 28. Dezember 2026, schwächer, da ein US-Militärangriff auf Kuba die Risikobereitschaft der Anleger spürbar dämpfte. Der S&P 500 verlor 0,16 % auf 7.418,97 Punkte, der Dow Jones gab um 0,11 % auf 50.481,92 Zähler nach.",
+    "Auch der technologielastige Nasdaq Composite sank um 0,38 % auf 25.090,63 Punkte, während der Nasdaq 100 um 0,28 % auf 27.924,63 Zähler fiel. Der Volatilitätsindex VIX legte infolgedessen um 4,12 % auf 15,43 Punkte zu."
    ]
   },
   {
-   "h": "Kommunikations- und Immobilientitel führen Sektorzuwachs an",
+   "h": "Sektorenbild und Zinsentwicklung",
    "p": [
-    "Alle elf S&P-500-Sektoren beendeten die feiertagsbedingt kurze Sitzung mit Kursgewinnen. Die Spitze führten Kommunikationsdienste (+1,21 %) und Immobilien (+1,19 %) an, gefolgt vom Finanzsektor (+1,04 %).",
-    "Der Technologie-Sektor (XLK) stieg um 0,45 %. Zu den stärksten Werten unter den Tech- und Softwarekonzernen gehörten Adobe (+2,07 %), Oracle (+1,88 %) und Salesforce (+1,87 %). Die Halbleiterwerte INTC (-1,60 %) und AMD (-1,34 %) verzeichneten hingegen leichte Abschläge."
+    "Unter den S&P-500-Sektoren zeigten sich gemischte Tendenzen: Während Energie (XLE) mit +0,35 % und Basiskonsum (XLP) mit +0,31 % zulegten, gerieten die Kommunikationsdienste (XLC) mit einem Minus von 0,87 % und der zyklische Konsum (XLY) mit -0,42 % unter Druck.",
+    "Die Rendite der 10-jährigen US-Staatsanleihen stieg leicht um 0,16 % auf 5,04 %. Am Devisenmarkt notierte EUR/USD bei 1,07 (+0,22 %), während Gold (-1,20 % auf 3.603,10 USD) und Rohöl WTI (-1,29 % auf 79.89 USD) nachgaben."
    ]
   },
   {
-   "h": "Notenbankdebatte und stabile Anleiherenditen",
+   "h": "Politische Angriffe auf die Notenbank",
    "p": [
-    "Die Rendite der 10-jährigen US-Staatsanleihen verharrte am Berichtszeitraum unverändert bei 5,03 %. Ausführungen von Vertretern der Federal Reserve, darunter Chicago-Fed-Präsident Goolsbee und New-York-Fed-Präsident Williams, verwiesen zuletzt darauf, dass die KI-getriebene Nachfrage einen gewissen Inflationsdruck aufrechterhält.",
-    "Am Rohstoffmarkt stieg der Goldpreis um 0,78 % auf 3.646,70 USD je Feinunze, während WTI-Rohöl leicht um 0,44 % auf 80,93 USD pro Barrel nachgab. Der Euro fiel gegenüber dem US-Dollar um 0,26 % auf 1,07 USD, während Bitcoin um 4,66 % auf 49.187,50 USD zulegte."
+    "US-Präsident Donald Trump sorgte mit scharfen Verbalangriffen gegen die Federal Reserve für Aufsehen. Er bezeichnete die Notenbank als den 'grössten und gefährlichsten Feind' des Landes und forderte erneut drastische Zinssenkungen.",
+    "Wall Street zeigte sich von den politischen Attacken zunächst unbeeindruckt, da Beobachter betonen, dass Zinsschritte unabhängig von Regierungsforderungen erfolgen, die Debatte um die Geldpolitik zum Jahresende jedoch anheizt."
    ]
   },
   {
-   "h": "DAX vor den Feiertagen mit deutlicher Erholung",
+   "h": "DAX zeigt sich robust trotz geopolitischer Krisen",
    "p": [
-    "Der deutsche Aktienindex DAX schloss bereits am 23. Dezember 2026 mit einem Plus von 1,41 % bei 26.305,62 Punkten, bevor die Xetra-Börse am 24. Dezember pausierte. Treiber waren allen voran der Rüstungskonzern Rheinmetall (+3,56 %) sowie die Automobilhersteller BMW (+2,28 %) und Mercedes (+1,96 %).",
-    "Laut einer Analyse der DekaBank wird für das kommende Jahr mit Rekordausschüttungen der DAX-Konzerne von insgesamt 58,4 Milliarden Euro gerechnet, wobei die Allianz als führender Dividadenzahler erwartet wird."
+    "Der deutsche Leitindex DAX zeigte sich trotz des US-Angriffs auf Kuba und neuer Spannungen im Handels- und Chipstreit mit China robust. Er setzte seine Handelsaktivitäten fort und stieg um 0,57 % auf 26.454,58 Punkte, was dem höchsten Stand seit Mitte November entspricht.",
+    "Gestützt wurde der DAX unter anderem von Rüstungswerten wie Rheinmetall (+3,19 % auf 850,60 EUR), nachdem das Bundeswirtschaftsministerium Rekordsummen bei Rüstungsexporten für 2026 in Höhe von 20,71 Milliarden Euro vermeldet hatte."
    ]
   }
  ],
  "risks": [
-  "Hohe US-10-Jahres-Anleiherendite von 5,03 % belastet Wachstumsbewertungen.",
-  "Anhaltende Debatten und Gesetzesinitiativen zu US-Exportkontrollen bei Halbleitern.",
-  "Mögliche Inflationsrisiken durch steigenden Energiebedarf im Zuge des KI-Ausbaus."
+  "Eskalation der geopolitischen Lage nach dem US-Militäreingreifen in Kuba.",
+  "Anhaltende politische Spannungen und Angriffe auf die Unabhängigkeit der Notenbank Fed.",
+  "Mögliche neue Handelsrestriktionen und Chip-Exportkontrollen im Verhältnis zu China."
  ],
  "scenarios": [
   {
-   "t": "Santa-Claus-Rally setzt sich fort",
-   "x": "Anhaltend positive Grundstimmung trägt die US-Indizes zum Jahresabschluss auf neue Höchststände."
+   "t": "Geopolitische Beruhigung",
+   "x": "Nachlassen der akuten Spannungen um Kuba führt zu einer Stabilisierung und Fortsetzung der Jahresendrally an den US-Börsen."
   },
   {
-   "t": "Zinsdruck dämpft Bewertungsmultiplikatoren",
-   "x": "US-Renditen oberhalb der 5-Prozent-Marke schränken weitere Erholungsschritte im Technologiesektor ein."
+   "t": "Anhaltende Verunsicherung",
+   "x": "Eskalierende Konflikte und Sorgen vor geldpolitischen Bremsklötzen halten die Aktienmärkte in einer volatilen Seitwärtsphase."
   },
   {
-   "t": "Geopolitische Restriktionen belasten Halbleitersektor",
-   "x": "Verschärfte US-Exportauflagen bremsen die Dynamik führender Chip-Hersteller weiter ein."
+   "t": "Robuster DAX",
+   "x": "Europäische Märkte entkoppeln sich temporär von US-politischen Turbulenzen und tendieren weiter fest."
   }
  ],
  "sectors": [
   {
-   "n": "Kommunikation XLC",
-   "p": 1.21
-  },
-  {
-   "n": "Immobilien XLRE",
-   "p": 1.19
-  },
-  {
-   "n": "Finanzen XLF",
-   "p": 1.04
-  },
-  {
-   "n": "Gesundheit XLV",
-   "p": 0.96
-  },
-  {
    "n": "Energie XLE",
-   "p": 0.88
-  },
-  {
-   "n": "Rohstoffe XLB",
-   "p": 0.85
-  },
-  {
-   "n": "Versorger XLU",
-   "p": 0.78
+   "p": 0.35
   },
   {
    "n": "Basiskonsum XLP",
-   "p": 0.72
+   "p": 0.31
+  },
+  {
+   "n": "Rohstoffe XLB",
+   "p": 0.28
+  },
+  {
+   "n": "Immobilien XLRE",
+   "p": 0.02
   },
   {
    "n": "Industrie XLI",
-   "p": 0.65
+   "p": 0.0
   },
   {
-   "n": "Zyklischer Konsum XLY",
-   "p": 0.52
+   "n": "Gesundheit XLV",
+   "p": -0.07
+  },
+  {
+   "n": "Versorger XLU",
+   "p": -0.14
+  },
+  {
+   "n": "Finanzen XLF",
+   "p": -0.21
   },
   {
    "n": "Technologie XLK",
-   "p": 0.45
+   "p": -0.13
+  },
+  {
+   "n": "Zyklischer Konsum XLY",
+   "p": -0.42
+  },
+  {
+   "n": "Kommunikation XLC",
+   "p": -0.87
   }
  ],
- "sectorsNote": "1-Tages-Veränderung der S&P-500-Sektor-ETFs zum Stand 24. Dezember 2026.",
- "summary": "Die US-Börsen beendeten den feiertagsbedingt verkürzten Handel an Heiligabend im Plus. Der S&P 500 kletterte um 0,71 % auf 7.430,93 Punkte, gestützt von Breiten-Zuwächsen in allen elf Sektoren.",
+ "sectorsNote": "1-Tages-Veränderung der S&P-500-Sektor-ETFs zum Stand 28. Dezember 2026.",
+ "summary": "Die US-Merkte gaben am Montag, 28. Dezember 2026, infolge des US-Angriffs auf Kuba nach. Der S&P 500 sank um 0,16 % auf 7.418,97 Punkte, während sich der DAX entgegen dem Trend robust zeigte und zulegte.",
  "ticker": [
   "FOREXCOM:SPXUSD",
   "NASDAQ:NDX",
   "DJ:DJI",
   "XETR:DAX",
-  "NASDAQ:ADBE",
-  "NASDAQ:MSFT",
+  "XETR:RHM",
   "BITSTAMP:BTCUSD"
  ],
- "tl": "US-Märkte schließen feiertags verkürzt höher; S&P 500 legt auf 7.430,93 Punkte zu, Dow Jones klettert auf 50.539,15 Zähler.",
+ "tl": "US-Börsen schliessen nach US-Militärangriff auf Kuba im Minus; S&P 500 bei 7.418,97 Punkten, DAX zeigt sich robust im Plus.",
  "today": [
   {
-   "h": "Gewinne an verkürztem Handelstag",
-   "x": "Der S&P 500 (+0,71 %) und der Dow Jones (+0,86 %) beendeten den Handelstag an Heiligabend fest."
+   "h": "Wall Street schliesst tiefer nach Kuba-Angriff",
+   "x": "Der S&P 500 verlor 0,16 %, der Dow Jones gab 0,11 % nach."
   },
   {
-   "h": "Sämtliche Sektoren verzeichnen Plus",
-   "x": "Kommunikation (+1,21 %) und Immobilien (+1,19 %) verzeichneten die stärksten Tageszuwächse."
+   "h": "DAX trotzt geopolitischer Unruhe",
+   "x": "Der DAX stieg um 0,57 % auf 26.454,58 Punkte."
   },
   {
-   "h": "US-Rendite verharrt bei 5,03 %",
-   "x": "Die 10-jährige US-Staatsanleihenrendite zeigte sich unberührt bei 5,03 %."
+   "h": "US-Renditen und Rohstoffe",
+   "x": "Die 10-jährige US-Rendite stieg auf 5,04 %, Gold gab auf 3.603,10 USD nach."
   }
  ],
- "updated": "26. Dezember 2026",
+ "updated": "29. Dezember 2026",
  "videos": [
   {
    "n": "CNBC",
@@ -565,29 +547,9 @@
   ]
  },
  "track": {
-  "updated": "26. Dezember 2026",
+  "updated": "29. Dezember 2026",
   "days": 5,
   "lessons": [
-   {
-    "date": "2026-12-15",
-    "sym": "MSFT",
-    "text": "Kurzfristige Kursspitzen ohne fundamentale Nachrichten sind kein verlässliches Kaufsignal."
-   },
-   {
-    "date": "2026-12-15",
-    "sym": "TSLA",
-    "text": "Stark negative Schlagzeilen sind bei hochvolatilen Titeln oft bereits eingepreist und taugen nicht für weitere Verkäufe."
-   },
-   {
-    "date": "2026-12-15",
-    "sym": "CX",
-    "text": "Einzelne Analysten-Upgrades bieten in einem fallenden Gesamtmarkt keine Garantie für steigende Kurse."
-   },
-   {
-    "date": "2026-12-15",
-    "sym": "ALL",
-    "text": "Analysten-Gründe können kurzfristige Korrekturen nach vorherigen starken Kursstiegen selten aufhalten."
-   },
    {
     "date": "2026-12-15",
     "sym": "UBER",
@@ -687,6 +649,56 @@
     "date": "2026-12-23",
     "sym": "ZBH",
     "text": "Analysten-Upgrades bieten keine sofortige Outperformance, wenn der breite Markt dynamischer steigt."
+   },
+   {
+    "date": "2026-12-29",
+    "sym": "ASTS",
+    "text": "Strategische Partnerschaften bieten langfristiges Potenzial, schützen eine Aktie kurzfristig jedoch nicht vor deutlichen Rücksetzern, wenn das allgemeine Marktumfeld und die Bewertung belasten."
+   },
+   {
+    "date": "2026-12-29",
+    "sym": "NKE",
+    "text": "Vorsichtige Analystenkommentare zu regionalen Schwächen sind kein Timing-Indikator für unmittelbare Kursverluste, da Erholungen durch Sektorrotation jederzeit einsetzen können."
+   },
+   {
+    "date": "2026-12-29",
+    "sym": "NKE",
+    "text": "Fundamentale Bedenken bezüglich Inputkosten und Margen spiegeln sich oft erst langfristig wider und verhindern kurzfristige Kursgewinne nicht zwingend."
+   },
+   {
+    "date": "2026-12-29",
+    "sym": "NVDA",
+    "text": "Massive Kurszielsenkungen durch prominente Analysten wirken kurzfristig toxisch auf die Kursentwicklung, selbst wenn das offizielle Rating auf Kaufen belassen wird."
+   },
+   {
+    "date": "2026-12-29",
+    "sym": "AIR",
+    "text": "Technische Indikatoren wie gleitende Durchschnitte sind in schwachen Marktphasen anfällig für Fehlausbrüche und bieten keinen verlässlichen Schutz vor Kursverlusten."
+   },
+   {
+    "date": "2026-12-29",
+    "sym": "AIR",
+    "text": "Technische Marken verlieren in einem schwachen Branchenumfeld schnell ihre Gültigkeit und sollten nicht isoliert als Kaufsignal gewertet werden."
+   },
+   {
+    "date": "2026-12-29",
+    "sym": "GD",
+    "text": "Gute fundamentale Ergebnisse garantieren keine Outperformance, wenn strukturelle Risiken wie eine hohe Kundenabhängigkeit vom Staat das Sentiment dämpfen."
+   },
+   {
+    "date": "2026-12-29",
+    "sym": "RKT",
+    "text": "Negative Sektortrends führen nicht automatisch bei jedem Einzelwert zu Kursrückgängen, wenn zyklische Erholungen einsetzen."
+   },
+   {
+    "date": "2026-12-29",
+    "sym": "DIS",
+    "text": "Kurzfristiges Sentiment rund um spezifische Produktflops kann positive Analystenkommentare zeitweise neutralisieren."
+   },
+   {
+    "date": "2026-12-29",
+    "sym": "CE",
+    "text": "Moderate Kurszielerhöhungen in zyklischen Branchen reichen oft nicht aus, um eine Underperformance gegenüber dem Gesamtmarkt zu verhindern."
    }
   ],
   "items": [
@@ -2147,7 +2159,12 @@
     "why": "TD Cowen hob das Kursziel auf 1.225 USD an und verwies auf ein um 13,6 % gestiegenes bereinigtes EPS sowie robuste US-Vergleichsumsätze.",
     "entry": 1030.56,
     "spy0": 731.48,
-    "verdict": "offen"
+    "verdict": "Treffer",
+    "now": 1053.08,
+    "perf": 2.2,
+    "spy": 1.0,
+    "checked": "2026-12-29",
+    "post": ""
    },
    {
     "id": "2026-12-22|Claude-Idee|ASTS|Kaufidee prüfen",
@@ -2160,7 +2177,12 @@
     "why": "Massiver Rückenwind durch eine strategische Partnerschaft mit Amerikas größten Mobilfunkanbietern AT&T, Verizon und T-Mobile.",
     "entry": 32.83,
     "spy0": 731.48,
-    "verdict": "offen"
+    "verdict": "Fehlschlag",
+    "now": 26.5,
+    "perf": -19.3,
+    "spy": 1.0,
+    "checked": "2026-12-29",
+    "post": "Trotz strategischer Partnerschaften brachen die Kurse wegen schwächerer Marktphasen und anhaltenden Abwärtsderts bei stark wachsenden, aber unprofitablen Werten ein."
    },
    {
     "id": "2026-12-22|Claude-Idee|GOOGL|Beobachten",
@@ -2173,7 +2195,11 @@
     "why": "Erhalten deutlichen Auftrieb durch die Einführung von Gemini Agent und neuen KI-Modellen.",
     "entry": 290.16,
     "spy0": 731.48,
-    "verdict": "offen"
+    "verdict": "nicht bewertet",
+    "now": 290.16,
+    "perf": 0.0,
+    "spy": 1.0,
+    "checked": "2026-12-29"
    },
    {
     "id": "2026-12-22|Claude-Idee|NKE|Eher meiden",
@@ -2186,7 +2212,12 @@
     "why": "Williams Trading stufte die Aktie wegen einer 'shakier' Einschätzung des nordamerikanischen Marktes herab.",
     "entry": 32.39,
     "spy0": 731.48,
-    "verdict": "offen"
+    "verdict": "Fehlschlag",
+    "now": 33.69,
+    "perf": 4.0,
+    "spy": 1.0,
+    "checked": "2026-12-29",
+    "post": "Die Aktie legte trotz der skeptischen Einschätzung zu, da kurzfristige Erholungen im Konsumgütersektor Analystenwarnungen vorübergehend überlagerten."
    },
    {
     "id": "2026-12-22|TD Cowen|COST|Kauf",
@@ -2199,7 +2230,12 @@
     "why": "Kursziel von 1.175 auf 1.225 USD angehoben und Kaufempfehlung beibehalten nach starkem Anstieg des bereinigten EPS im ersten Quartal.",
     "entry": 1030.56,
     "spy0": 731.48,
-    "verdict": "offen"
+    "verdict": "Treffer",
+    "now": 1053.08,
+    "perf": 2.2,
+    "spy": 1.0,
+    "checked": "2026-12-29",
+    "post": ""
    },
    {
     "id": "2026-12-22|Williams Trading|NKE|Skeptisch",
@@ -2212,7 +2248,12 @@
     "why": "Herabstufung der Aktie wegen steigender Inputkosten und drohender Handelskölle in Nordamerika.",
     "entry": 32.39,
     "spy0": 731.48,
-    "verdict": "offen"
+    "verdict": "Fehlschlag",
+    "now": 33.69,
+    "perf": 4.0,
+    "spy": 1.0,
+    "checked": "2026-12-29",
+    "post": "Die Skepsis wurde durch kurzfristige Gegenbewegungen im Kurs widerlegt, die über den Sorgen bezüglich steigender Inputkosten standen."
    },
    {
     "id": "2026-12-22|Bank of America|NVDA|Kauf",
@@ -2225,7 +2266,12 @@
     "why": "Kursziel von 280 auf 180 USD gesenkt, aber Kaufempfehlung beibehalten.",
     "entry": 141.44,
     "spy0": 731.48,
-    "verdict": "offen"
+    "verdict": "Fehlschlag",
+    "now": 141.85,
+    "perf": 0.3,
+    "spy": 1.0,
+    "checked": "2026-12-29",
+    "post": "Die deutliche Senkung des Kursziels sorgte für Verunsicherung, wodurch die Aktie hinter dem breiten Markt zurückblieb, auch wenn die Kaufempfehlung beibehalten wurde."
    },
    {
     "id": "2026-12-22|KeyBanc|CRM|Skeptisch",
@@ -2238,7 +2284,12 @@
     "why": "Herabstufung auf 'Sell' wegen wachsender Bedenken bezüglich der Auswirkungen von künstlicher Intelligenz auf das Geschäftsmodell.",
     "entry": 155.35,
     "spy0": 731.48,
-    "verdict": "offen"
+    "verdict": "Treffer",
+    "now": 156.03,
+    "perf": 0.4,
+    "spy": 1.0,
+    "checked": "2026-12-29",
+    "post": ""
    },
    {
     "id": "2026-12-22|Claude-Idee|AIR|Kaufidee prüfen",
@@ -2251,7 +2302,12 @@
     "why": "Überwand am 21.12. die 100-Tage-Linie bei einem Tagesplus von 3,84 %; Analysten sehen mittleres Kursziel bei 239,85 EUR.",
     "entry": 207.45,
     "spy0": 727.28,
-    "verdict": "offen"
+    "verdict": "Fehlschlag",
+    "now": 209.5,
+    "perf": 1.0,
+    "spy": 1.6,
+    "checked": "2026-12-29",
+    "post": "Das Überwinden der 100-Tage-Linie erwies sich als Fehlsignal, da makroökonomische Belastungen und Branchenverluste die technische Erholung sofort abwürgten."
    },
    {
     "id": "2026-12-22|Claude-Idee|CRM|Eher meiden",
@@ -2264,7 +2320,12 @@
     "why": "KeyBanc stufte die Aktie wegen zunehmender KI-Risiken für 2027 auf Sell herab.",
     "entry": 154.405,
     "spy0": 727.28,
-    "verdict": "offen"
+    "verdict": "Treffer",
+    "now": 156.03,
+    "perf": 1.1,
+    "spy": 1.6,
+    "checked": "2026-12-29",
+    "post": ""
    },
    {
     "id": "2026-12-22|Claude-Idee|TSN|Kaufidee prüfen",
@@ -2277,7 +2338,12 @@
     "why": "Hochstufung auf Outperform durch Bernstein mit Erhöhung des Kursziels auf 78 USD.",
     "entry": 62.275,
     "spy0": 727.28,
-    "verdict": "offen"
+    "verdict": "Treffer",
+    "now": 64.08,
+    "perf": 2.9,
+    "spy": 1.6,
+    "checked": "2026-12-29",
+    "post": ""
    },
    {
     "id": "2026-12-22|Bernstein (Alexia Howard)|TSN|Kauf",
@@ -2290,7 +2356,12 @@
     "why": "Stufte Tyson Foods von Market Perform auf Outperform hoch und hob das Kursziel von 72 auf 78 USD an.",
     "entry": 62.275,
     "spy0": 727.28,
-    "verdict": "offen"
+    "verdict": "Treffer",
+    "now": 64.08,
+    "perf": 2.9,
+    "spy": 1.6,
+    "checked": "2026-12-29",
+    "post": ""
    },
    {
     "id": "2026-12-22|Oppenheimer|RBLX|Kauf",
@@ -2303,7 +2374,12 @@
     "why": "Hob das Kursziel auf 84 USD an und bewertete das Nutzerengagement über die Feiertage als das stärkste seit 2019.",
     "entry": 75.3,
     "spy0": 727.28,
-    "verdict": "offen"
+    "verdict": "Treffer",
+    "now": 78.48,
+    "perf": 4.2,
+    "spy": 1.6,
+    "checked": "2026-12-29",
+    "post": ""
    },
    {
     "id": "2026-12-22|Analystenkonsens|SFD|Kauf",
@@ -2316,7 +2392,12 @@
     "why": "Durchschnittliches 12-Monats-Kursziel für Smithfield Foods wurde von 22,81 auf 23,06 USD angehoben.",
     "entry": 18.445,
     "spy0": 727.28,
-    "verdict": "offen"
+    "verdict": "Treffer",
+    "now": 18.88,
+    "perf": 2.4,
+    "spy": 1.6,
+    "checked": "2026-12-29",
+    "post": ""
    },
    {
     "id": "2026-12-23|Claude-Idee|AIR|Kaufidee prüfen",
@@ -2329,7 +2410,12 @@
     "why": "Überwand am 21.12. die 100-Tage-Linie bei einem Tagesplus von 3,84 %; Analysten sehen mittleres Kursziel bei 239,85 EUR.",
     "entry": 207.45,
     "spy0": 728.7,
-    "verdict": "offen"
+    "verdict": "Fehlschlag",
+    "now": 209.5,
+    "perf": 1.0,
+    "spy": 1.4,
+    "checked": "2026-12-29",
+    "post": "Der Ausbruch über die 100-Tage-Linie verpuffte, weil die Aktie als Schlusslicht im DAX unter allgemeinem Verkaufsdruck litt."
    },
    {
     "id": "2026-12-23|Claude-Idee|GOOGL|Beobachten",
@@ -2342,7 +2428,11 @@
     "why": "Starke Kursgewinne (+2,72 % am 21.12.) getrieben von neuen KI-Modellen und der Gemini-Plattform.",
     "entry": 289.92,
     "spy0": 728.7,
-    "verdict": "offen"
+    "verdict": "nicht bewertet",
+    "now": 290.16,
+    "perf": 0.1,
+    "spy": 1.4,
+    "checked": "2026-12-29"
    },
    {
     "id": "2026-12-23|Claude-Idee|CRM|Eher meiden",
@@ -2355,7 +2445,12 @@
     "why": "Fairobjektive Bewertung wurde laut Berichten auf 249,08 USD gesenkt bei schwächerer Führung.",
     "entry": 154.69,
     "spy0": 728.7,
-    "verdict": "offen"
+    "verdict": "Treffer",
+    "now": 156.03,
+    "perf": 0.9,
+    "spy": 1.4,
+    "checked": "2026-12-29",
+    "post": ""
    },
    {
     "id": "2026-12-23|Claude-Idee|TSN|Kaufidee prüfen",
@@ -2368,7 +2463,12 @@
     "why": "Hochstufung auf Outperform durch Bernstein mit Erhöhung des Kursziels auf 78 USD.",
     "entry": 62.25,
     "spy0": 728.7,
-    "verdict": "offen"
+    "verdict": "Treffer",
+    "now": 64.08,
+    "perf": 2.9,
+    "spy": 1.4,
+    "checked": "2026-12-29",
+    "post": ""
    },
    {
     "id": "2026-12-23|Bernstein (Alexia Howard)|TSN|Kauf",
@@ -2381,7 +2481,12 @@
     "why": "Stufte Tyson Foods von Market Perform auf Outperform hoch und hob das Kursziel von 72 auf 78 USD an.",
     "entry": 62.25,
     "spy0": 728.7,
-    "verdict": "offen"
+    "verdict": "Treffer",
+    "now": 64.08,
+    "perf": 2.9,
+    "spy": 1.4,
+    "checked": "2026-12-29",
+    "post": ""
    },
    {
     "id": "2026-12-23|Oppenheimer|RBLX|Kauf",
@@ -2394,7 +2499,12 @@
     "why": "Hob das Kursziel auf 84 USD an und bewertete das Nutzerengagement über die Feiertage als besonders stark.",
     "entry": 75.43,
     "spy0": 728.7,
-    "verdict": "offen"
+    "verdict": "Treffer",
+    "now": 78.48,
+    "perf": 4.0,
+    "spy": 1.4,
+    "checked": "2026-12-29",
+    "post": ""
    },
    {
     "id": "2026-12-23|Bank of America (Vivek Arya)|NVDA|Kauf",
@@ -2407,7 +2517,12 @@
     "why": "Senkte das Kursziel von 280 auf 180 USD wegen Managementprüfungen, behält aber die Kaufempfehlung bei.",
     "entry": 134.93,
     "spy0": 728.7,
-    "verdict": "offen"
+    "verdict": "Treffer",
+    "now": 141.85,
+    "perf": 5.1,
+    "spy": 1.4,
+    "checked": "2026-12-29",
+    "post": ""
    },
    {
     "id": "2026-12-24|Claude-Idee|CTAS|Kaufidee prüfen",
@@ -2420,7 +2535,12 @@
     "why": "Cintas übertraf im Quartal die Erwartungen (EPS 1,41 USD vs. 1,36 USD Consensus) und hob die Jahresprognose erneut an.",
     "entry": 225.12,
     "spy0": 734.44,
-    "verdict": "offen"
+    "verdict": "Treffer",
+    "now": 229.5,
+    "perf": 1.9,
+    "spy": 0.6,
+    "checked": "2026-12-29",
+    "post": ""
    },
    {
     "id": "2026-12-24|Claude-Idee|GD|Kaufidee prüfen",
@@ -2433,7 +2553,12 @@
     "why": "General Dynamics übertraf die Q3-Erwartungen mit 4,49 USD EPS auf 14,57 Mrd. USD Umsatz und hob die Jahresprognose an.",
     "entry": 379.17,
     "spy0": 734.44,
-    "verdict": "offen"
+    "verdict": "Fehlschlag",
+    "now": 380.61,
+    "perf": 0.4,
+    "spy": 0.6,
+    "checked": "2026-12-29",
+    "post": "Trotz starker Quartalszahlen und angehobener Prognosen blieb die Aktie hinter dem S&P 500 zurück, da Konzentrationsrisiken auf den US-Staat lasteten."
    },
    {
     "id": "2026-12-24|Claude-Idee|ORCL|Beobachten",
@@ -2446,7 +2571,11 @@
     "why": "Überzeugte mit einem Cloud-Umsatzwachstumsausblick von 36 bis 40 % für das 3. Quartal.",
     "entry": 117.82,
     "spy0": 734.44,
-    "verdict": "offen"
+    "verdict": "nicht bewertet",
+    "now": 117.71,
+    "perf": -0.1,
+    "spy": 0.6,
+    "checked": "2026-12-29"
    },
    {
     "id": "2026-12-24|Claude-Idee|RKT|Eher meiden",
@@ -2459,7 +2588,12 @@
     "why": "Reckitt Benckiser senkte erneut die Umsatzprognose für 2026 wegen schwacher Geschäfte in China und Nordamerika.",
     "entry": 15.36,
     "spy0": 734.44,
-    "verdict": "offen"
+    "verdict": "Fehlschlag",
+    "now": 15.63,
+    "perf": 1.8,
+    "spy": 0.6,
+    "checked": "2026-12-29",
+    "post": "Die Warnung vor Branchenproblemen wurde vom Markt durch kurzfristige Gegenbewegungen im Immobiliensektor überkompensiert."
    },
    {
     "id": "2026-12-24|Guggenheim|DIS|Kauf",
@@ -2472,7 +2606,12 @@
     "why": "Erhöhte das Kursziel für The Walt Disney Company im Zuge starker Saisonaussichten.",
     "entry": 134.94,
     "spy0": 734.44,
-    "verdict": "offen"
+    "verdict": "Fehlschlag",
+    "now": 135.3,
+    "perf": 0.3,
+    "spy": 0.6,
+    "checked": "2026-12-29",
+    "post": "Trotz angehobener Kursziele belasteten Nachwehen schwacher Filmreviews die Kursdynamik kurzfristig stärker als erwartet."
    },
    {
     "id": "2026-12-24|UBS (Joshua Spector)|CE|Kauf",
@@ -2485,7 +2624,12 @@
     "why": "Hob das Kursziel für Celanese von 76 auf 79 USD an und behielt das Buy-Rating bei.",
     "entry": 44.73,
     "spy0": 734.44,
-    "verdict": "offen"
+    "verdict": "Fehlschlag",
+    "now": 44.97,
+    "perf": 0.5,
+    "spy": 0.6,
+    "checked": "2026-12-29",
+    "post": "Die Kurszielanhebung verhalf der Aktie nicht zu einer Outperformance, da fundamentale Schwächen im Chemiebereich das Wachstum bremsten."
    },
    {
     "id": "2026-12-25|Claude-Idee|GD|Kaufidee prüfen",
@@ -2654,6 +2798,58 @@
     "why": "Hob das Kursziel für The Walt Disney Company vor den Weihnachtsfeiertagen an.",
     "entry": 136.27,
     "spy0": 740.23,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-29|Claude-Idee|META|Kaufidee prüfen",
+    "date": "2026-12-29",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "META",
+    "tv": "NASDAQ:META",
+    "call": "Kaufidee prüfen",
+    "why": "Bill Ackman erwartet ein fantastisches Börsenjahr 2027 und setzt auf die Meta-Aktie.",
+    "entry": 729.11,
+    "spy0": 738.58,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-29|Claude-Idee|ORCL|Kaufidee prüfen",
+    "date": "2026-12-29",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "ORCL",
+    "tv": "NYSE:ORCL",
+    "call": "Kaufidee prüfen",
+    "why": "Wird von Wall Street als KI-Infrastruktur- und Cloud-Wachstumswert gehandelt.",
+    "entry": 117.71,
+    "spy0": 738.58,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-29|Claude-Idee|INTC|Beobachten",
+    "date": "2026-12-29",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "INTC",
+    "tv": "NASDAQ:INTC",
+    "call": "Beobachten",
+    "why": "Zeigte im Vorwochenvergleich Stärke mit einem Plus von 2,40 % auf 58,44 USD.",
+    "entry": 58.44,
+    "spy0": 738.58,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-29|Claude-Idee|UBER|Eher meiden",
+    "date": "2026-12-29",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "UBER",
+    "tv": "NYSE:UBER",
+    "call": "Eher meiden",
+    "why": "Stand zuletzt unter Abgabedruck (-1,31 % auf 60,86 USD).",
+    "entry": 60.86,
+    "spy0": 738.58,
     "verdict": "offen"
    }
   ]
@@ -3838,6 +4034,91 @@
      "x": "Erneute Eskalationen im Handelsstreit oder an den Rohstoffmärkten könnten den Ölpreis wieder nach oben treiben und Aktien belasten."
     }
    ]
+  },
+  {
+   "date": "Donnerstag, 24. Dezember 2026",
+   "tl": "US-Märkte schließen feiertags verkürzt höher; S&P 500 legt auf 7.430,93 Punkte zu, Dow Jones klettert auf 50.539,15 Zähler.",
+   "summary": "Die US-Börsen beendeten den feiertagsbedingt verkürzten Handel an Heiligabend im Plus. Der S&P 500 kletterte um 0,71 % auf 7.430,93 Punkte, gestützt von Breiten-Zuwächsen in allen elf Sektoren.",
+   "indices": [
+    {
+     "n": "S&P 500",
+     "p": 0.71,
+     "v": "7430.93"
+    },
+    {
+     "n": "Nasdaq Composite",
+     "p": 0.63,
+     "v": "25187.15"
+    },
+    {
+     "n": "Dow Jones",
+     "p": 0.86,
+     "v": "50539.15"
+    },
+    {
+     "n": "Nasdaq 100",
+     "p": 0.5,
+     "v": "28003.51"
+    }
+   ],
+   "today": [
+    {
+     "h": "Gewinne an verkürztem Handelstag",
+     "x": "Der S&P 500 (+0,71 %) und der Dow Jones (+0,86 %) beendeten den Handelstag an Heiligabend fest."
+    },
+    {
+     "h": "Sämtliche Sektoren verzeichnen Plus",
+     "x": "Kommunikation (+1,21 %) und Immobilien (+1,19 %) verzeichneten die stärksten Tageszuwächse."
+    },
+    {
+     "h": "US-Rendite verharrt bei 5,03 %",
+     "x": "Die 10-jährige US-Staatsanleihenrendite zeigte sich unberührt bei 5,03 %."
+    }
+   ],
+   "report": [
+    {
+     "h": "Feiertagshandel bringt Gewinne an der Wall Street",
+     "p": [
+      "Am verkürzten Handelstag an Heiligabend (24. Dezember 2026) verzeichneten die US-Aktienmärkte durchweg moderate Zuwächse. Der S&P 500 legte um 0,71 % auf 7.430,93 Punkte zu, während der Dow Jones Industrial Average um 0,86 % auf 50.539,15 Punkte stieg.",
+      "Auch die Technologieindizes schlossen im grünen Bereich: Der Nasdaq Composite kletterte um 0,63 % auf 25.187,15 Punkte und der Nasdaq 100 verzeichnete ein Plus von 0,50 % auf 28.003,51 Zähler. Die Volatilität gemessen am VIX verringerte sich um 5,48 % auf 14,82 Punkte."
+     ]
+    },
+    {
+     "h": "Kommunikations- und Immobilientitel führen Sektorzuwachs an",
+     "p": [
+      "Alle elf S&P-500-Sektoren beendeten die feiertagsbedingt kurze Sitzung mit Kursgewinnen. Die Spitze führten Kommunikationsdienste (+1,21 %) und Immobilien (+1,19 %) an, gefolgt vom Finanzsektor (+1,04 %).",
+      "Der Technologie-Sektor (XLK) stieg um 0,45 %. Zu den stärksten Werten unter den Tech- und Softwarekonzernen gehörten Adobe (+2,07 %), Oracle (+1,88 %) und Salesforce (+1,87 %). Die Halbleiterwerte INTC (-1,60 %) und AMD (-1,34 %) verzeichneten hingegen leichte Abschläge."
+     ]
+    },
+    {
+     "h": "Notenbankdebatte und stabile Anleiherenditen",
+     "p": [
+      "Die Rendite der 10-jährigen US-Staatsanleihen verharrte am Berichtszeitraum unverändert bei 5,03 %. Ausführungen von Vertretern der Federal Reserve, darunter Chicago-Fed-Präsident Goolsbee und New-York-Fed-Präsident Williams, verwiesen zuletzt darauf, dass die KI-getriebene Nachfrage einen gewissen Inflationsdruck aufrechterhält.",
+      "Am Rohstoffmarkt stieg der Goldpreis um 0,78 % auf 3.646,70 USD je Feinunze, während WTI-Rohöl leicht um 0,44 % auf 80,93 USD pro Barrel nachgab. Der Euro fiel gegenüber dem US-Dollar um 0,26 % auf 1,07 USD, während Bitcoin um 4,66 % auf 49.187,50 USD zulegte."
+     ]
+    },
+    {
+     "h": "DAX vor den Feiertagen mit deutlicher Erholung",
+     "p": [
+      "Der deutsche Aktienindex DAX schloss bereits am 23. Dezember 2026 mit einem Plus von 1,41 % bei 26.305,62 Punkten, bevor die Xetra-Börse am 24. Dezember pausierte. Treiber waren allen voran der Rüstungskonzern Rheinmetall (+3,56 %) sowie die Automobilhersteller BMW (+2,28 %) und Mercedes (+1,96 %).",
+      "Laut einer Analyse der DekaBank wird für das kommende Jahr mit Rekordausschüttungen der DAX-Konzerne von insgesamt 58,4 Milliarden Euro gerechnet, wobei die Allianz als führender Dividadenzahler erwartet wird."
+     ]
+    }
+   ],
+   "scenarios": [
+    {
+     "t": "Santa-Claus-Rally setzt sich fort",
+     "x": "Anhaltend positive Grundstimmung trägt die US-Indizes zum Jahresabschluss auf neue Höchststände."
+    },
+    {
+     "t": "Zinsdruck dämpft Bewertungsmultiplikatoren",
+     "x": "US-Renditen oberhalb der 5-Prozent-Marke schränken weitere Erholungsschritte im Technologiesektor ein."
+    },
+    {
+     "t": "Geopolitische Restriktionen belasten Halbleitersektor",
+     "x": "Verschärfte US-Exportauflagen bremsen die Dynamik führender Chip-Hersteller weiter ein."
+    }
+   ]
   }
  ],
  "podcasts": {
@@ -3949,10 +4230,10 @@
  },
  "meta": {
   "engine": "gemini",
-  "model": "gemini-3.5-flash",
+  "model": "gemini-3.5-flash-lite",
   "search": false,
   "tavily": true,
   "ntfy": true,
-  "run": "2026-12-26T06:08Z"
+  "run": "2026-12-29T06:51Z"
  }
 }
