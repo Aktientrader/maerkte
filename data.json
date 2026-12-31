@@ -18,80 +18,80 @@
   },
   {
    "d": "21. Januar 2027",
-   "t": "Netflix veröffentlicht Ergebnisse des vierte Quartals 2026"
+   "t": "Netflix veröffentlicht Ergebnisse des vierten Quartals 2026"
   }
  ],
- "date": "Dienstag, 29. Dezember 2026",
+ "date": "Mittwoch, 30. Dezember 2026",
  "de": {
   "losers": [
    {
-    "n": "BMW",
-    "p": -1.21,
-    "s": "XETR:BMW",
-    "why": "Gab um 1,21 % auf 61,94 EUR nach im schwächeren Automobilsektor."
-   },
-   {
-    "n": "Volkswagen",
-    "p": -1.12,
-    "s": "XETR:VOW",
-    "why": "Verlor 1,12 % auf 68,66 EUR im Zuge anhaltender Branchenbelastungen."
-   },
-   {
-    "n": "Mercedes",
-    "p": -0.88,
-    "s": "XETR:MBG",
-    "why": "Sank um 0,88 % auf 39,43 EUR an einem verhaltenen Handelstag."
-   },
-   {
-    "n": "Airbus",
-    "p": -0.43,
-    "s": "XETR:AIR",
-    "why": "Gab um 0,43 % auf 209,50 EUR nach."
-   },
-   {
-    "n": "Infineon",
-    "p": -0.24,
-    "s": "XETR:IFX",
-    "why": "Verzeichnete ein leichtes Minus von 0,24 % auf 49,10 EUR."
-   }
-  ],
-  "summary": "Der DAX zeigte sich am vorletzten Handelstag des Jahres stabil und legte leicht um 0,15 % auf 26.493,64 Punkte zu. Die Jahresendrally setzte sich damit auf Sparflamme fort, während geforderte Fed-Impulse und steigende US-Renditen das Tempo bremsten.",
-  "updated": "30. Dezember 2026",
-  "winners": [
-   {
-    "n": "Rheinmetall",
-    "p": 3.19,
-    "s": "XETR:RHM",
-    "why": "Führte die Gewinnerliste im DAX mit +3,19 % auf 850,60 EUR an, getrieben von technischer Erholung nach starker Jahreskorrektur."
+    "n": "Bayer",
+    "p": -1.04,
+    "s": "XETR:BAYN",
+    "why": "Gab um 1,04 % auf 55,38 EUR nach."
    },
    {
     "n": "Adidas",
-    "p": 1.44,
+    "p": -0.52,
     "s": "XETR:ADS",
-    "why": "Legte um 1,44 % auf 165,00 EUR zu, gestützt von einem operativ erfolgreichen Geschäftsjahr."
+    "why": "Sank um 0,52 % auf 164,15 EUR."
    },
    {
-    "n": "Dt. Bank",
-    "p": 1.08,
-    "s": "XETR:DBK",
-    "why": "Gewann 1,08 % auf 30,85 EUR im Bankensektor."
+    "n": "Munich Re",
+    "p": -0.23,
+    "s": "XETR:MUV2",
+    "why": "Verlor 0,23 % auf 598,40 EUR."
+   },
+   {
+    "n": "Airbus",
+    "p": -0.21,
+    "s": "XETR:AIR",
+    "why": "Gab um 0,21 % auf 209,05 EUR nach."
+   },
+   {
+    "n": "Siemens",
+    "p": -0.13,
+    "s": "XETR:SIE",
+    "why": "Verzeichnete ein leichtes Minus von 0,13 % auf 264,55 EUR."
+   }
+  ],
+  "summary": "Der DAX beendete den Handelstag am 30. Dezember 2026 mit einem Plus von 0,35 % bei 26.585,06 Punkten. Auf Jahressicht schließt der deutsche Leitindex das Börsenjahr 2026 mit einem Gewinn von gut 8,5 % ab.",
+  "updated": "31. Dezember 2026",
+  "winners": [
+   {
+    "n": "Volkswagen",
+    "p": 1.34,
+    "s": "XETR:VOW3",
+    "why": "Legte um 1,34 % auf 69,58 EUR zu im Rahmen einer technischen Erholung zum Jahresende."
+   },
+   {
+    "n": "Rheinmetall",
+    "p": 1.33,
+    "s": "XETR:RHM",
+    "why": "Stieg um 1,33 % auf 861.90 EUR und setzte die Erholung nach vorangegangenen Jahresverlusten fort."
+   },
+   {
+    "n": "BMW",
+    "p": 1.19,
+    "s": "XETR:BMW",
+    "why": "Gewann 1,19 % auf 62,68 EUR."
    },
    {
     "n": "SAP",
-    "p": 1.01,
+    "p": 0.79,
     "s": "XETR:SAP",
-    "why": "Stieg um 1,01 % auf 191,64 EUR, unbeeindruckt von Berichten über weltweiten Platzverlust im EY-Ranking."
+    "why": "Rückte um 0,79 % auf 193,16 EUR vor."
    },
    {
-    "n": "BASF",
-    "p": 0.8,
-    "s": "XETR:BAS",
-    "why": "Verzeichnete ein Plus von 0,80 % auf 50,55 EUR."
+    "n": "Dt. Bank",
+    "p": 0.63,
+    "s": "XETR:DBK",
+    "why": "Verzeichnete ein Plus von 0,63 % auf 31,05 EUR."
    }
   ]
  },
  "drawdown": {
-  "close": 27755.77,
+  "close": 27555.18,
   "name": "Nasdaq 100",
   "record": 31224.47,
   "recordDate": "nicht belegt"
@@ -103,157 +103,153 @@
     "kind": "Analyst",
     "stance": "Kauf",
     "src": "CNBC",
-    "sym": "ARM",
+    "sym": "CYBR",
     "t": null,
-    "tv": "NASDAQ:ARM",
-    "url": "https://www.cnbc.com",
-    "who": "FirstMark Capital (Rick Heitzmann)",
-    "why": "Setzt wegen des rasanten Anstiegs KI-gestützter Angriffe aggressiv auf Cybersecurity-Namen."
+    "tv": "NASDAQ:CRWD",
+    "url": "https://www.cnbc.com/2026/12/24/weaponized-ai-cybersecurity-top-play-2027-rick-heitzmann.html",
+    "who": "Rick Heitzmann (FirstMark Capital)",
+    "why": "Investiert wegen des rasanten Anstiegs KI-gestützter Angriffe aggressiv in Cybersecurity-Aktien."
    },
    {
-    "date": "18. Dez. 2026",
+    "date": "30. Dez. 2026",
     "kind": "Analyst",
-    "stance": "Skeptisch",
-    "src": "CNBC",
-    "sym": "SPX",
+    "stance": "Kauf",
+    "src": "MarketWatch",
+    "sym": "PLTR",
     "t": null,
-    "tv": "FOREXCOM:SPXUSD",
-    "url": "https://www.cnbc.com",
-    "who": "New York Fed Präsident John Williams",
-    "why": "Betont, dass KI-getriebene Nachfrage die Preise treibt und wahrscheinlich höhere Zinsen erfordern wird."
+    "tv": "NASDAQ:PLTR",
+    "url": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says",
+    "who": "Louie DiPalma (William Blair)",
+    "why": "Erwartet eine Verdopplung der Umsätze mit dem Mavin-AI-Schlachtfeldmanagementsystem des US-Verteidigungsministeriums auf 2 Milliarden USD im Jahr 2027."
    }
   ],
   "note": "Analysteneinschätzungen aus den vorliegenden Schlagzeilen.",
-  "updated": "30. Dezember 2026"
+  "updated": "31. Dezember 2026"
  },
  "feed": {
   "ideas": [
    {
     "call": "Kaufidee prüfen",
-    "risk": "Fremdkapitalquote und hohes Investitionsvolumen.",
-    "sym": "ORCL",
-    "tv": "NYSE:ORCL",
-    "why": "Cloud-Software-Riese verzeichnet starkes Wachstum im Rechenzentrenbau, Aktie nach Rücksetzer Bewertungsausgleich unterworfen.",
-    "risk_desc": "Hohe Schuldenlast"
+    "risk": "Hoher Bewertungsaufschlag und Abhängigkeit von Rüstungsbudgets.",
+    "risk_desc": "Bewertungsrisiko",
+    "sym": "PLTR",
+    "tv": "NASDAQ:PLTR",
+    "why": "Analysten verweisen auf stark steigende Umsätze im US-Verteidigungssektor; Run-Rate für Mavin AI überschreitet 1 Mrd. USD."
+   },
+   {
+    "call": "Kaufidee prüfen",
+    "risk": "Regulatorische Restriktionen und makroökonomische Schwankungen.",
+    "risk_desc": "Marktkonkurrenz",
+    "sym": "IBM",
+    "tv": "NYSE:IBM",
+    "why": "Citi und Barclays hoben das Kursziel auf neue Rekordstände an, getrieben von starker Nachfrage nach Cybersecurity-Lösungen."
    },
    {
     "call": "Beobachten",
-    "risk": "Technologischer Wettbewerb und Abgleiten in globalen Rankings.",
-    "sym": "SAP",
-    "tv": "XETR:SAP",
-    "why": "Cloud-Sparte wächst um 26 %, Aktie stabilisiert sich über der Marke von 190 EUR.",
-    "risk_desc": "Rückstand im KI-Sektor"
-   },
-   {
-    "call": "Beobachten",
-    "risk": "Umsatzverzögerungen bei Großaufträgen.",
-    "sym": "RHM",
-    "tv": "XETR:RHM",
-    "why": "Rückkehr über die Marke von 850 EUR mit bullischen Chart-Signalen nach 50%-Korrektur im Jahresverlauf.",
-    "risk_desc": "Volatilität im Rüstungsbereich"
+    "risk": "Umsatzverzögerung durch anhaltende Lieferkettenprobleme im Verteidigungssektor.",
+    "risk_desc": "Lieferkettenengpässe",
+    "sym": "CRWV",
+    "tv": "NASDAQ:CRWV",
+    "why": "Cantor Fitzgerald stufte die Aktie auf Overweight mit neuem Kursziel von 104 USD hoch."
    },
    {
     "call": "Eher meiden",
-    "risk": "Mögliche regulatorische Hürden und Druck auf Fahrpreis-Margen.",
-    "sym": "UBER",
-    "tv": "NYSE:UBER",
-    "why": "Aktie verzeichnete am Handelstag ein deutliches Minus von 3,29 % auf 58,86 USD und leidet unter anhaltendem Ausverkaufsdruck.",
-    "risk_desc": "Konkurrenzdruck und Kursschwäche"
+    "risk": "Nachlassende Nachfrage und Kundenverlust im Luxussegment.",
+    "risk_desc": "Druck auf Margen und Markenimage",
+    "sym": "KER",
+    "tv": "EPA:KER",
+    "why": "Aussagen des Managements über Kundengruppen lösten Kritik und Verunsicherung bei Anlegern aus."
    }
   ],
   "items": [
    {
-    "h": "Dow Jones und S&P 500 verzeichnen erste 'Death Crosses' seit April 2025",
+    "h": "Fed-Protokoll signalisiert Bereitschaft zu weiteren Zinserhöhungen",
+    "mood": "neg",
+    "prio": 3,
+    "src": "CNBC",
+    "sum": "Das Sitzungsprotokoll der Fed zeigt, dass Notenbanker weitere Zinsschritte zur Bekämpfung der hartnäckigen Inflation für wahrscheinlich halten.",
+    "t": "Wed, 30 Dec 2026 19:43",
+    "tk": [
+     "FOREXCOM:SPXUSD"
+    ]
+   },
+   {
+    "h": "US-Börsen schließen dritten Handelstag in Folge im Minus",
     "mood": "neg",
     "prio": 3,
     "src": "MarketWatch",
-    "sum": "Gleitende Durchschnitte signalisieren ein 'Death Cross', das trotz nachlaufendem Charakter von Analysten aufmerksam beobachtet wird.",
-    "t": "Wed, 30 Dec 2026 01:33",
+    "sum": "Unsicherheiten im KI-Sektor und falkenhafte Fed-Signale drückten die US-Aktienmärkte am vorletzten Handelstag des Jahres 2026 ins Minus.",
+    "t": "Wed, 30 Dec 2026 22:01",
     "tk": [
      "FOREXCOM:SPXUSD",
+     "NASDAQ:NDX",
      "DJ:DJI"
     ]
    },
    {
-    "h": "Anklage gegen Cloud-Anbieter Megaspeed wegen Nvidia-Chip-Exporten nach China",
-    "mood": "neg",
-    "prio": 3,
-    "src": "Tagesschau Wirtschaft",
-    "sum": "Singapur erhebt weltweit erstmals Anklage gegen Megaspeed wegen mutmaßlicher Schmuggelhilfe bei Nvidia-Chips.",
-    "t": "Tue, 29 Dec 2026 10:04",
+    "h": "Palantir vertieft US-Verteidigungspartnerschaft",
+    "mood": "pos",
+    "prio": 2,
+    "src": "MarketWatch",
+    "sum": "Die Umsätze mit dem Mavin-AI-System für das US-Militär haben die Marke von 1 Milliarde USD überschritten und könnten sich 2027 verdoppeln.",
+    "t": "Wed, 30 Dec 2026 20:11",
     "tk": [
-     "NASDAQ:NVDA"
+     "NASDAQ:PLTR"
     ]
    },
    {
-    "h": "Tankstellenverband rechnet mit spürbarem Preissprung nach Silvester",
+    "h": "Asiatisches Unternehmen Ehang erhält erste Flugtaxi-Lizenz außerhalb Chinas",
+    "mood": "pos",
+    "prio": 2,
+    "src": "CNBC",
+    "sum": "Sri Lanka erteilte Ehang die Genehmigung für den Passagierbetrieb von Flugtaxis.",
+    "t": "Wed, 30 Dec 2026 23:13",
+    "tk": []
+   },
+   {
+    "h": "Tankstellenverband warnt vor spürbarem Preissprung ab Januar",
     "mood": "neg",
     "prio": 2,
     "src": "Tagesschau Wirtschaft",
-    "sum": "Verbraucher sollten vor dem Jahreswechsel volltanken, da Diesel und Benzin ab Januar teurer werden dürften.",
+    "sum": "Mit dem Jahreswechsel dürften die Preise für Benzin und Diesel in Deutschland steigen.",
     "t": "Wed, 30 Dec 2026 05:10",
     "tk": [
      "NYSE:XOM"
     ]
    },
    {
-    "h": "Staatliche Förderung für Wertpapiersparpläne startet ab 2027",
-    "mood": "pos",
-    "prio": 2,
-    "src": "Tagesschau Wirtschaft",
-    "sum": "Das staatlich geförderte Aktiensparen ersetzt ab Januar die Riester-Rente als neue Säule der Altersvorsorge.",
-    "t": "Tue, 29 Dec 2026 12:47",
-    "tk": [
-     "XETR:DAX"
-    ]
-   },
-   {
-    "h": "AI-CEOs stehen vor Anhörungen im US-Kongress zu neuen Sicherheitsregeln",
+    "h": "Wirtschaftsweise erwarten anhaltende Steuerdebatte für den Haushalt 2027",
     "mood": "neu",
-    "prio": 2,
-    "src": "MarketWatch",
-    "sum": "Strengere KI-Sicherheitsauflagen könnten Big Tech begünstigen, da sie die Eintrittsbarrieren und Kosten für Konkurrenten erhöhen.",
-    "t": "Tue, 29 Dec 2026 23:11",
-    "tk": [
-     "NASDAQ:MSFT",
-     "NASDAQ:GOOGL"
-    ]
-   },
-   {
-    "h": "US-Wirtschaft droht Wachstumsstillstand im vierten Quartal 2026",
-    "mood": "neg",
-    "prio": 2,
-    "src": "MarketWatch",
-    "sum": "Nach starkem Vorquartal deutet das US-BIP zum Jahresende 2026 auf eine temporäre Stagnation hin.",
-    "t": "Tue, 29 Dec 2026 18:43",
-    "tk": [
-     "FOREXCOM:SPXUSD"
-    ]
+    "prio": 1,
+    "src": "Tagesschau Wirtschaft",
+    "sum": "Aufgrund absehbarer Milliardenlücken in der Finanzplanung hält der Wirtschaftsweise Truger künftige Steuererhöhungen für möglich.",
+    "t": "Wed, 30 Dec 2026 08:06",
+    "tk": []
    }
   ],
-  "note": "Ausgewählte Nachrichten und Marktmeldungen aus belegten Quellen.",
-  "updated": "30. Dezember 2026"
+  "note": "Ausgewählte Nachrichtenschlagzeilen aus belegten Quellen.",
+  "updated": "31. Dezember 2026"
  },
  "indices": [
   {
    "n": "S&P 500",
-   "p": -0.34,
-   "v": "7393.40"
+   "p": -0.84,
+   "v": "7331.44"
   },
   {
    "n": "Nasdaq Composite",
-   "p": -0.61,
-   "v": "24936.33"
+   "p": -0.83,
+   "v": "24729.82"
   },
   {
    "n": "Dow Jones",
-   "p": -0.05,
-   "v": "50455.94"
+   "p": -0.98,
+   "v": "49962.51"
   },
   {
    "n": "Nasdaq 100",
-   "p": -0.6,
-   "v": "27755.77"
+   "p": -0.72,
+   "v": "27555.18"
   }
  ],
  "longterm": [
@@ -296,54 +292,80 @@
  ],
  "movers": [
   {
-   "n": "XOM",
-   "p": 0.89,
-   "s": "NYSE:XOM",
-   "why": "Stieg um 0,89 % auf 162,84 USD im festen Energiesektor."
-  },
-  {
    "n": "PLTR",
-   "p": 0.83,
+   "p": 2.11,
    "s": "NASDAQ:PLTR",
-   "why": "Legte um 0,83 % auf 208,53 USD zu."
+   "why": "Stieg um 2,11 % auf 212,92 USD nach positiven Analystenkommentaren zum Ausbau der US-Militäraufträge."
   },
   {
-   "n": "COST",
-   "p": 0.36,
-   "s": "NASDAQ:COST",
-   "why": "Gewann 0,36 % auf 1056,83 USD."
+   "n": "TSLA",
+   "p": 0.86,
+   "s": "NASDAQ:TSLA",
+   "why": "Legte um 0,86 % auf 387,54 USD zu und zählte zu den wenigen Gewinnern im S&P 500."
   },
   {
-   "n": "LLY",
-   "p": 0.31,
-   "s": "NYSE:LLY",
-   "why": "Verbesserte sich um 0,31 % auf 1350,39 USD."
+   "n": "MSFT",
+   "p": 0.07,
+   "s": "NASDAQ:MSFT",
+   "why": "Schloss mit einem leichten Plus von 0,07 % auf 462,17 USD nahezu unverändert."
   },
   {
-   "n": "UBER",
-   "p": -3.29,
-   "s": "NYSE:UBER",
-   "why": "Sank um 3,29 % auf 58,86 USD und gehörte zu den schwächsten Werten."
+   "n": "BA",
+   "p": -0.17,
+   "s": "NYSE:BA",
+   "why": "Verlor leicht um 0,17 % auf 160,59 USD."
   },
   {
-   "n": "NFLX",
-   "p": -2.43,
-   "s": "NASDAQ:NFLX",
-   "why": "Gab um 2,43 % auf 63,03 USD im Kommunikationssektor nach."
+   "n": "NVDA",
+   "p": -2.46,
+   "s": "NASDAQ:NVDA",
+   "why": "Fiel um 2,46 % auf 136,67 USD infolge breiter Abgaben bei Halbleitern."
   },
   {
-   "n": "ORCL",
-   "p": -2.08,
-   "s": "NYSE:ORCL",
-   "why": "Fiel um 2,08 % auf 115,26 USD."
+   "n": "META",
+   "p": -2.34,
+   "s": "NASDAQ:META",
+   "why": "Gab um 2,34 % auf 705,19 USD im schwachen Big-Tech-Umfeld nach."
   },
   {
-   "n": "INTC",
-   "p": -1.61,
-   "s": "NASDAQ:INTC",
-   "why": "Verlor 1,61 % auf 57,50 USD im Zuge der Korrektur bei Halbleiterwerten."
+   "n": "PEP",
+   "p": -2.16,
+   "s": "NASDAQ:PEP",
+   "why": "Verlor 2,16 % auf 138,78 USD."
+  },
+  {
+   "n": "CRM",
+   "p": -2.14,
+   "s": "NYSE:CRM",
+   "why": "Sank um 2,14 % auf 152,95 USD."
   }
  ],
+ "news": {
+  "items": [
+   {
+    "dir": "Geldpolitik & Zinsen",
+    "down": "Aktienmärkte",
+    "h": "Fed-Protokoll deutet auf weitere Zinserhöhungen hin",
+    "reg": "USA",
+    "tk": [
+     "FOREXCOM:SPXUSD"
+    ],
+    "up": "US-Dollar",
+    "what": "Die Federal Reserve signalisierte laut Sitzungsprotokoll Bereitschaft für weitere Zinsschritte im Jahr 2027 zur Bekämpfung der Inflation."
+   },
+   {
+    "dir": "Politik & Regulierung",
+    "down": "Prognosemärkte",
+    "h": "Trump unterzeichnet Gesetz gegen Kriegswetten auf Prognosemärkten",
+    "reg": "USA",
+    "tk": [],
+    "up": "Konventionelle Märkte",
+    "what": "US-Präsident Trump hat ein Gesetz unterzeichnet, das Wetten auf geopolitische Konflikte auf Handelsplattformen verbietet."
+   }
+  ],
+  "note": "Wichtige globale Entwicklungen auf Basis veröffentlichter Schlagzeilen.",
+  "updated": "31. Dezember 2026"
+ },
  "radar": [
   {
    "n": "Capital One",
@@ -353,11 +375,11 @@
    "th": "Erweiterung des Autokredit-Portfolios."
   },
   {
-   "n": "Megaspeed",
-   "r": "Anklage in Singapur wegen Hilfe beim Schmuggel von Nvidia-Chips nach China.",
-   "s": "NASDAQ:NVDA",
-   "src": "Tagesschau Wirtschaft, 29. Dez. 2026",
-   "th": "Verschärfung globaler Chip-Exportkontrollen."
+   "n": "Ehang",
+   "r": "Erste Lizenz für Passagierbetrieb von Flugtaxis außerhalb Chinas erteilt.",
+   "s": "NASDAQ:EH",
+   "src": "CNBC, 30. Dez. 2026",
+   "th": "Kommerzialisierung von Lufttaxidiensten."
   },
   {
    "n": "Galeria",
@@ -369,153 +391,125 @@
  ],
  "report": [
   {
-   "h": "Wall Street gibt nach Kursrücksetzern bei Big Tech nach",
+   "h": "Wall Street gibt am vorletzten Handelstag des Jahres erneut nach",
    "p": [
-    "Die US-Aktienmärkte schlossen am Dienstag, dem 29. Dezember 2026, durchweg im Minus. Grund dafür waren erneute Abgaben bei großen Technologieaktien sowie steigende Anleiherenditen, die die Marktstimmung belasteten.",
-    "Der S&P 500 verlor 0,34 % auf 7.393,40 Punkte. Der technologielastige Nasdaq Composite gab um 0,61 % auf 24.936,33 Zähler nach, während der Dow Jones mit -0,05 % auf 50.455,94 Punkte nahezu unverändert schloss."
+    "Die US-Börsen verzeichneten am Mittwoch, dem 30. Dezember 2026, den dritten Verlusttag in Folge. Falkenhafte Signale aus dem jüngsten Fed-Sitzungsprotokoll sowie anhaltende Unsicherheiten bezüglich der KI-Infrastrukturausgaben belasteten die Stimmung der Anleger deutlich.",
+    "Der Dow Jones fiel um 0,98 % auf 49.962,51 Punkte und schloss damit knapp unter der Marke von 50.000 Zählern. Der S&P 500 sank um 0,84 % auf 7.331,44 Punkte, während der technologielastige Nasdaq Composite um 0,83 % auf 24.729,82 Zähler nachgab."
    ]
   },
   {
-   "h": "Sektorenentwicklung und Anleiherenditen",
+   "h": "Fed-Protokoll dämpft Zinshoffnungen für 2027",
    "p": [
-    "Unter den S&P-500-Sektoren stach Energie (XLE) mit einem Anstieg von 1,30 % als stärkster Gewinner hervor, gefolgt von Rohstoffen (+0,22 %) und Gesundheit (+0,20 %). Die größten Verluste verzeichneten die Sektoren Kommunikation (-0,84 %), Immobilien (-0,69 %) und Technologie (-0,62 %).",
-    "Parallel dazu kletterte die Rendite der 10-jährigen US-Staatsanleihen um 0,56 % auf 5,06 %, was zinsempfindliche Marktsegmente bremste. Rohöl der Sorte WTI fiel um 1,20 % auf 78,93 USD, Gold verbilligte sich um 1,08 % auf 3.564,20 USD."
+    "Aus den am Mittwoch veröffentlichten Mitschriften der Fed-Sitzung geht hervor, dass Notenbanker angesichts einer stockenden Inflationsabkühlung weitere Zinserhöhungen im kommenden Jahr erwägen.",
+    "Am Rentenmarkt gab die Rendite der 10-jährigen US-Staatsanleihe leicht auf 5,06 % nach. Rohöl der Sorte WTI verbilligte sich um 3,26 % auf 76,36 USD pro Barrel, und auch Gold gab um 0,86 % auf 3.533,60 USD nach."
    ]
   },
   {
-   "h": "Rücksetzer bei Halbleitern und Tech-Schwergewichten",
+   "h": "Sektorenentwicklung und Einzelwerte",
    "p": [
-    "Ein erneut schwächerer Handel bei Halbleitern drückte auf die Indizes. Broadcom (-1,52 %), Alphabet (-1,59 %) und Nvidia (-1,23 %) gerieten unter Verkaufsdruck.",
-    "Zusätzlich sorgte die Anklage gegen den Cloud-Anbieter Megaspeed in Singapur wegen mutmaßlicher Umgehung von US-Exportkontrollen für Nvidia-Chips nach China für Gesprächsstoff am Markt."
+    "Sämtliche elf S&P-500-Sektoren schlossen im roten Bereich. Die stärksten Abgaben verzeichneten Rohstoffe (-1,70 %), Versorger (-1,35 %), Kommunikation (-1,31 %) sowie Immobilien (-1,29 %).",
+    "Unter den Einzelwerten gehörten Nvidia (-2,46 %) und Meta Platforms (-2,34 %) zu den Verlierern im Big-Tech-Segment. Gegen den Markttrend stieg Palantir um 2,11 %, nachdem Analysten auf ein starkes Wachstum der Rüstungs-KI-Umsätze hinwiesen."
    ]
   },
   {
-   "h": "Verhaltene Dynamik im DAX zur Jahresendrally",
+   "h": "DAX behauptet sich zum Jahresausklang",
    "p": [
-    "Der deutsche Leitindex DAX schloss am 29. Dezember mit einem verhaltenen Plus von 0,15 % bei 26.493,64 Punkten. Die Jahresendrally setzte sich damit verhalten fort.",
-    "Angetrieben wurde der Index von Erholungsgewinnen bei Rheinmetall (+3,19 %) und Adidas (+1,44 %), während Papiere der Automobilhersteller wie BMW (-1,21 %) und Volkswagen (-1,12 %) den Markt bremsten."
+    "Der deutsche Leitindex DAX zeigte sich zum Handelsschluss am 30. Dezember stabil und schloss mit einem Plus von 0,35 % bei 26.585,06 Punkten. Damit beendet der DAX das Börsenjahr 2026 mit einem Gesamtplus von rund 8,5 %.",
+    "Starke Impulse kamen vor allem von Automobil- und Rüstungswerten wie Volkswagen (+1,34 %) und Rheinmetall (+1,33 %)."
    ]
   }
  ],
  "risks": [
-  "Steigende US-Anleiherenditen über der Marke von 5 % belasten Tech-Bewertungen.",
-  "Verschärfung regulatorischer Streitigkeiten und Ermittlungen bezüglich Chip-Exportkontrollen nach China.",
-  "Mögliche Enttäuschung, falls eine ausgeprägte Jahresendrally an den Märkten ausbleibt."
+  "Falkenhafte Notenbankpolitik der Fed könnte die Aktienmärkte im Frühjahr 2027 weiter belasten.",
+  "Anhaltender Abverkaufsdruck bei Schwergewichten aus dem Technologie- und Halbleitersektor.",
+  "Enttäuschung über das Ausbleiben einer ausgeprägten Jahresendrally."
  ],
  "scenarios": [
   {
-   "t": "Anleiherenditen stabilisieren sich",
-   "x": "Ein Rückgang der 10-jährigen US-Renditen unter 5 % nimmt den Druck von Big Tech und begünstigt eine Erholung zum Jahresstart 2027."
+   "t": "Zinsängste belasten den Jahresstart 2027",
+   "x": "Erneute Zinserhöhungserwartungen der Fed halten die Anleiherenditen hoch und bremsen Tech-Bewertungen weiter ab."
   },
   {
-   "t": "Anhaltende Sektorenrotation",
-   "x": "Anleger schichten weiter aus hochbewerteten Tech-Werten in Substanzwerte wie Energie und Basiskonsum um."
+   "t": "Sektorenrotation setzt sich fort",
+   "x": "Anleger weichen von hochbewerteten Tech-Werten in zyklische Industriewerte und Verteidigungsaktien aus."
   },
   {
-   "t": "Regulatorischer Druck nimmt zu",
-   "x": "Neue Untersuchungsergebnisse zu Chip-Schmuggel oder Exportkontrollen dämpfen die Stimmung im Halbleitersektor nachhaltig."
+   "t": "Stabilisierung nach Silvester",
+   "x": "Nach den Abgaben zum Jahresende setzen zum Start des neuen Handelsjahres wieder Käufe bei fundamental starken Titeln ein."
   }
  ],
  "sectors": [
   {
-   "n": "Energie XLE",
-   "p": 1.3
-  },
-  {
-   "n": "Rohstoffe XLB",
-   "p": 0.22
-  },
-  {
    "n": "Gesundheit XLV",
-   "p": 0.2
-  },
-  {
-   "n": "Finanzen XLF",
-   "p": -0.02
-  },
-  {
-   "n": "Basiskonsum XLP",
-   "p": -0.06
+   "p": -0.56
   },
   {
    "n": "Zyklischer Konsum XLY",
-   "p": -0.08
-  },
-  {
-   "n": "Versorger XLU",
-   "p": -0.09
-  },
-  {
-   "n": "Industrie XLI",
-   "p": -0.31
-  },
-  {
-   "n": "Technologie XLK",
    "p": -0.62
   },
   {
+   "n": "Technologie XLK",
+   "p": -0.63
+  },
+  {
+   "n": "Energie XLE",
+   "p": -0.7
+  },
+  {
+   "n": "Industrie XLI",
+   "p": -0.73
+  },
+  {
+   "n": "Finanzen XLF",
+   "p": -0.96
+  },
+  {
+   "n": "Basiskonsum XLP",
+   "p": -1.28
+  },
+  {
    "n": "Immobilien XLRE",
-   "p": -0.69
+   "p": -1.29
   },
   {
    "n": "Kommunikation XLC",
-   "p": -0.84
+   "p": -1.31
+  },
+  {
+   "n": "Versorger XLU",
+   "p": -1.35
+  },
+  {
+   "n": "Rohstoffe XLB",
+   "p": -1.7
   }
  ],
- "sectorsNote": "1-Tages-Veränderung der S&P-500-Sektor-ETFs zum Stand 29. Dezember 2026.",
- "summary": "Die US-Börsen schlossen am Dienstag, dem 29. Dezember 2026, durch Abgaben im Tech-Sektor und kletternde Anleiherenditen im Minus. Der S&P 500 gab um 0,34 % auf 7.393,40 Punkte nach, während der DAX ein leichtes Plus von 0,15 % erzielte.",
+ "sectorsNote": "1-Tages-Veränderung der S&P-500-Sektor-ETFs zum Stand 30. Dezember 2026.",
+ "summary": "Die US-Märkte gaben am Mittwoch, dem 30. Dezember 2026, den dritten Tag in Folge nach. Das Sitzungsprotokoll der Fed nährte Zinsängste für 2027. Der S&P 500 fiel um 0,84 %, während der DAX mit einem leichten Plus von 0,35 % aus dem Handel ging.",
  "ticker": [
   "FOREXCOM:SPXUSD",
   "NASDAQ:NDX",
   "DJ:DJI",
   "XETR:DAX",
-  "XETR:RHM",
-  "NASDAQ:NVDA"
+  "NASDAQ:NVDA",
+  "NASDAQ:PLTR"
  ],
- "tl": "US-Märkte schließen nach Tech-Dämpfer und Renditeanstieg tiefer; S&P 500 fällt auf 7.393,40 Punkte, DAX legt leicht zu.",
+ "tl": "US-Märkte sinken nach Fed-Protokoll am dritten Verlusttag in Folge; S&P 500 fällt auf 7331,44 Punkte, DAX schließt im Plus.",
  "today": [
   {
-   "h": "US-Indizes geben nach Tech-Abgaben nach",
-   "x": "Der S&P 500 sank um 0,34 %, der Nasdaq Composite gab um 0,61 % nach."
+   "h": "US-Börsen verzeichnen dritten Verlusttag in Folge",
+   "x": "Der S&P 500 sank um 0,84 %, der Nasdaq Composite verlor 0,83 %."
   },
   {
-   "h": "US-Rendite klettert über 5 %",
-   "x": "Die 10-jährige US-Staatsanleihe stieg auf 5,06 %."
+   "h": "Fed-Minutes signalisieren weitere Zinsschritte",
+   "x": "Notenbanker sehen Anlass für Zinserhöhungen im Jahr 2027."
   },
   {
-   "h": "DAX schließt mit leichtem Plus",
-   "x": "Der DAX stieg am vorletzten Handelstag des Jahres um 0,15 % auf 26.493,64 Punkte."
+   "h": "DAX behauptet leichtes Plus zum Jahresabschluss",
+   "x": "Der DAX stieg um 0,35 % auf 26.585,06 Punkte."
   }
  ],
- "updated": "30. Dezember 2026",
- "news": {
-  "items": [
-   {
-    "dir": "Geopolitik & Technologie",
-    "down": "Tech-Lieferketten",
-    "h": "Singapur erhebt Anklage wegen Nvidia-Chip-Schmuggel",
-    "reg": "Singapur / China / USA",
-    "tk": [
-     "NASDAQ:NVDA"
-    ],
-    "up": "Cybersecurity-Werte",
-    "what": "Der Cloud-Anbieter Megaspeed wurde beschuldigt, beim Schmuggel hochmoderner Nvidia-Chips nach China geholfen zu haben."
-   },
-   {
-    "dir": "Geldpolitik & Politik",
-    "down": "US-Anleihen",
-    "h": "Trump greift Federal Reserve erneut scharf an",
-    "reg": "USA",
-    "tk": [
-     "FOREXCOM:SPXUSD"
-    ],
-    "up": "Renditen",
-    "what": "Präsident Donald Trump nannte die Notenbank den 'gefährlichsten Feind' der USA und verlangte deutliche Zinssenkungen."
-   }
-  ],
-  "note": "Überblick über die Weltlage auf Basis aktueller Berichte.",
-  "updated": "30. Dezember 2026"
- },
+ "updated": "31. Dezember 2026",
  "videos": [
   {
    "n": "CNBC",
@@ -565,19 +559,9 @@
   ]
  },
  "track": {
-  "updated": "30. Dezember 2026",
+  "updated": "31. Dezember 2026",
   "days": 5,
   "lessons": [
-   {
-    "date": "2026-12-15",
-    "sym": "HRL",
-    "text": "Nach extremen Kurseinbrüchen führen weitere Abstufungen wegen technischer Gegenbewegungen oft nicht zu mehr Unterperformance."
-   },
-   {
-    "date": "2026-12-15",
-    "sym": "AAPL",
-    "text": "Das Wiederholen bekannter Einschätzungen ohne neue Katalysatoren schützt nicht vor marktweiten Korrekturen."
-   },
    {
     "date": "2026-12-15",
     "sym": "PHM",
@@ -717,6 +701,16 @@
     "date": "2026-12-30",
     "sym": "AMD",
     "text": "Sehr optimistische Analystenziele verhindern bei hoch bewerteten Tech-Aktien keine kurzfristigen institutionellen Abverkäufe."
+   },
+   {
+    "date": "2026-12-31",
+    "sym": "CHWY",
+    "text": "Gute Quartalszahlen und Aktienrückkäufe schützen kurzfristig nicht vor Verkaufsdruck bei geringem Handelsvolumen."
+   },
+   {
+    "date": "2026-12-31",
+    "sym": "AMD",
+    "text": "Optimistische Analysten-Kursziele bieten keinen Schutz vor kurzfristiger Marktvolatilität."
    }
   ],
   "items": [
@@ -2785,7 +2779,12 @@
     "why": "General Dynamics übertraf die Q3-Erwartungen mit 4,49 USD EPS bei 14,57 Mrd. USD Umsatz und hob die Jahresprognose an.",
     "entry": 381.32,
     "spy0": 740.23,
-    "verdict": "offen"
+    "verdict": "Treffer",
+    "now": 382.86,
+    "perf": 0.4,
+    "spy": -1.4,
+    "checked": "2026-12-31",
+    "post": "Die Einschätzung war korrekt, da die Aktie dank starker Fundamentaldaten und positiver Sektordynamik den Gesamtmarkt übertraf."
    },
    {
     "id": "2026-12-26|Claude-Idee|CHWY|Kaufidee prüfen",
@@ -2798,7 +2797,12 @@
     "why": "Übertraf die Q3-Ziele, hob die Umsatzprognose an und erweiterte das Aktienrückkaufprogramm um 1,25 Mrd. USD.",
     "entry": 26.86,
     "spy0": 740.23,
-    "verdict": "offen"
+    "verdict": "Fehlschlag",
+    "now": 25.67,
+    "perf": -4.4,
+    "spy": -1.4,
+    "checked": "2026-12-31",
+    "post": "Die Kaufidee schlug fehl, da die Aktie trotz guter Zahlen und Rückkäufe bei sehr geringem Handelsvolumen unter Verkaufsdruck geriet."
    },
    {
     "id": "2026-12-26|Claude-Idee|PAYX|Beobachten",
@@ -2811,7 +2815,11 @@
     "why": "Übertraf im Q2 die Ergebniserwartungen und hob die Prognose für das bereinigte EPS-Wachstum auf 8 bis 9 % an.",
     "entry": 112.92,
     "spy0": 740.23,
-    "verdict": "offen"
+    "verdict": "nicht bewertet",
+    "now": 114.3,
+    "perf": 1.2,
+    "spy": -1.4,
+    "checked": "2026-12-31"
    },
    {
     "id": "2026-12-26|Claude-Idee|STLA|Eher meiden",
@@ -2824,7 +2832,12 @@
     "why": "JPMorgan stufte die Aktie auf Underweight herab und reduzierte das Kursziel drastisch auf 2 EUR.",
     "entry": 3.22,
     "spy0": 740.23,
-    "verdict": "offen"
+    "verdict": "Treffer",
+    "now": 3.03,
+    "perf": -5.9,
+    "spy": -1.4,
+    "checked": "2026-12-31",
+    "post": "Die Warnung war zutreffend, da drastische Kurszielsenkungen von Analysten den bestehenden Abwärtstrend weiter verstärkten."
    },
    {
     "id": "2026-12-26|Stifel (Ruben Roy)|AMD|Kauf",
@@ -2837,7 +2850,12 @@
     "why": "Bestätigte das Kauf-Rating mit einem Kursziel von 725 USD aufgrund der starken Nachfrage nach KI- und Server-Prozessoren.",
     "entry": 481.1,
     "spy0": 740.23,
-    "verdict": "offen"
+    "verdict": "Fehlschlag",
+    "now": 473.05,
+    "perf": -1.7,
+    "spy": -1.4,
+    "checked": "2026-12-31",
+    "post": "Der Kaufaufruf schlug kurzfristig fehl, da die Aktie trotz hoher Analystenziele von der allgemeinen Marktvolatilität mit heruntergezogen wurde."
    },
    {
     "id": "2026-12-26|Guggenheim|DIS|Kauf",
@@ -2850,7 +2868,12 @@
     "why": "Hob das Kursziel für The Walt Disney Company vor den Weihnachtsfeiertagen an.",
     "entry": 136.27,
     "spy0": 740.23,
-    "verdict": "offen"
+    "verdict": "Treffer",
+    "now": 134.86,
+    "perf": -1.0,
+    "spy": -1.4,
+    "checked": "2026-12-31",
+    "post": "Die Einschätzung war ein relativer Treffer, da mehrere Analysten-Upgrades die Aktie im Vergleich zum fallenden Gesamtmarkt stützten."
    },
    {
     "id": "2026-12-29|Claude-Idee|META|Kaufidee prüfen",
@@ -2954,6 +2977,71 @@
     "why": "Aktie verzeichnete am Handelstag ein deutliches Minus von 3,29 % auf 58,86 USD und leidet unter anhaltendem Ausverkaufsdruck.",
     "entry": 58.86,
     "spy0": 736.27,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-31|Claude-Idee|PLTR|Kaufidee prüfen",
+    "date": "2026-12-31",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "PLTR",
+    "tv": "NASDAQ:PLTR",
+    "call": "Kaufidee prüfen",
+    "why": "Analysten verweisen auf stark steigende Umsätze im US-Verteidigungssektor; Run-Rate für Mavin AI überschreitet 1 Mrd. USD.",
+    "entry": 212.92,
+    "spy0": 729.61,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-31|Claude-Idee|IBM|Kaufidee prüfen",
+    "date": "2026-12-31",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "IBM",
+    "tv": "NYSE:IBM",
+    "call": "Kaufidee prüfen",
+    "why": "Citi und Barclays hoben das Kursziel auf neue Rekordstände an, getrieben von starker Nachfrage nach Cybersecurity-Lösungen.",
+    "entry": 285.59,
+    "spy0": 729.61,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-31|Claude-Idee|CRWV|Beobachten",
+    "date": "2026-12-31",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "CRWV",
+    "tv": "NASDAQ:CRWV",
+    "call": "Beobachten",
+    "why": "Cantor Fitzgerald stufte die Aktie auf Overweight mit neuem Kursziel von 104 USD hoch.",
+    "entry": 53.82,
+    "spy0": 729.61,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-31|Claude-Idee|KER|Eher meiden",
+    "date": "2026-12-31",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "KER",
+    "tv": "EPA:KER",
+    "call": "Eher meiden",
+    "why": "Aussagen des Managements über Kundengruppen lösten Kritik und Verunsicherung bei Anlegern aus.",
+    "entry": null,
+    "spy0": 729.61,
+    "verdict": "offen"
+   },
+   {
+    "id": "2026-12-31|Louie DiPalma (William Blair)|PLTR|Kauf",
+    "date": "2026-12-31",
+    "src": "Experte",
+    "who": "Louie DiPalma (William Blair)",
+    "sym": "PLTR",
+    "tv": "NASDAQ:PLTR",
+    "call": "Kauf",
+    "why": "Erwartet eine Verdopplung der Umsätze mit dem Mavin-AI-Schlachtfeldmanagementsystem des US-Verteidigungsministeriums auf 2 Milliarden USD im Jahr 2027.",
+    "entry": 212.92,
+    "spy0": 729.61,
     "verdict": "offen"
    }
   ]
@@ -4308,6 +4396,91 @@
      "x": "Europäische Märkte entkoppeln sich temporär von US-politischen Turbulenzen und tendieren weiter fest."
     }
    ]
+  },
+  {
+   "date": "Dienstag, 29. Dezember 2026",
+   "tl": "US-Märkte schließen nach Tech-Dämpfer und Renditeanstieg tiefer; S&P 500 fällt auf 7.393,40 Punkte, DAX legt leicht zu.",
+   "summary": "Die US-Börsen schlossen am Dienstag, dem 29. Dezember 2026, durch Abgaben im Tech-Sektor und kletternde Anleiherenditen im Minus. Der S&P 500 gab um 0,34 % auf 7.393,40 Punkte nach, während der DAX ein leichtes Plus von 0,15 % erzielte.",
+   "indices": [
+    {
+     "n": "S&P 500",
+     "p": -0.34,
+     "v": "7393.40"
+    },
+    {
+     "n": "Nasdaq Composite",
+     "p": -0.61,
+     "v": "24936.33"
+    },
+    {
+     "n": "Dow Jones",
+     "p": -0.05,
+     "v": "50455.94"
+    },
+    {
+     "n": "Nasdaq 100",
+     "p": -0.6,
+     "v": "27755.77"
+    }
+   ],
+   "today": [
+    {
+     "h": "US-Indizes geben nach Tech-Abgaben nach",
+     "x": "Der S&P 500 sank um 0,34 %, der Nasdaq Composite gab um 0,61 % nach."
+    },
+    {
+     "h": "US-Rendite klettert über 5 %",
+     "x": "Die 10-jährige US-Staatsanleihe stieg auf 5,06 %."
+    },
+    {
+     "h": "DAX schließt mit leichtem Plus",
+     "x": "Der DAX stieg am vorletzten Handelstag des Jahres um 0,15 % auf 26.493,64 Punkte."
+    }
+   ],
+   "report": [
+    {
+     "h": "Wall Street gibt nach Kursrücksetzern bei Big Tech nach",
+     "p": [
+      "Die US-Aktienmärkte schlossen am Dienstag, dem 29. Dezember 2026, durchweg im Minus. Grund dafür waren erneute Abgaben bei großen Technologieaktien sowie steigende Anleiherenditen, die die Marktstimmung belasteten.",
+      "Der S&P 500 verlor 0,34 % auf 7.393,40 Punkte. Der technologielastige Nasdaq Composite gab um 0,61 % auf 24.936,33 Zähler nach, während der Dow Jones mit -0,05 % auf 50.455,94 Punkte nahezu unverändert schloss."
+     ]
+    },
+    {
+     "h": "Sektorenentwicklung und Anleiherenditen",
+     "p": [
+      "Unter den S&P-500-Sektoren stach Energie (XLE) mit einem Anstieg von 1,30 % als stärkster Gewinner hervor, gefolgt von Rohstoffen (+0,22 %) und Gesundheit (+0,20 %). Die größten Verluste verzeichneten die Sektoren Kommunikation (-0,84 %), Immobilien (-0,69 %) und Technologie (-0,62 %).",
+      "Parallel dazu kletterte die Rendite der 10-jährigen US-Staatsanleihen um 0,56 % auf 5,06 %, was zinsempfindliche Marktsegmente bremste. Rohöl der Sorte WTI fiel um 1,20 % auf 78,93 USD, Gold verbilligte sich um 1,08 % auf 3.564,20 USD."
+     ]
+    },
+    {
+     "h": "Rücksetzer bei Halbleitern und Tech-Schwergewichten",
+     "p": [
+      "Ein erneut schwächerer Handel bei Halbleitern drückte auf die Indizes. Broadcom (-1,52 %), Alphabet (-1,59 %) und Nvidia (-1,23 %) gerieten unter Verkaufsdruck.",
+      "Zusätzlich sorgte die Anklage gegen den Cloud-Anbieter Megaspeed in Singapur wegen mutmaßlicher Umgehung von US-Exportkontrollen für Nvidia-Chips nach China für Gesprächsstoff am Markt."
+     ]
+    },
+    {
+     "h": "Verhaltene Dynamik im DAX zur Jahresendrally",
+     "p": [
+      "Der deutsche Leitindex DAX schloss am 29. Dezember mit einem verhaltenen Plus von 0,15 % bei 26.493,64 Punkten. Die Jahresendrally setzte sich damit verhalten fort.",
+      "Angetrieben wurde der Index von Erholungsgewinnen bei Rheinmetall (+3,19 %) und Adidas (+1,44 %), während Papiere der Automobilhersteller wie BMW (-1,21 %) und Volkswagen (-1,12 %) den Markt bremsten."
+     ]
+    }
+   ],
+   "scenarios": [
+    {
+     "t": "Anleiherenditen stabilisieren sich",
+     "x": "Ein Rückgang der 10-jährigen US-Renditen unter 5 % nimmt den Druck von Big Tech und begünstigt eine Erholung zum Jahresstart 2027."
+    },
+    {
+     "t": "Anhaltende Sektorenrotation",
+     "x": "Anleger schichten weiter aus hochbewerteten Tech-Werten in Substanzwerte wie Energie und Basiskonsum um."
+    },
+    {
+     "t": "Regulatorischer Druck nimmt zu",
+     "x": "Neue Untersuchungsergebnisse zu Chip-Schmuggel oder Exportkontrollen dämpfen die Stimmung im Halbleitersektor nachhaltig."
+    }
+   ]
   }
  ],
  "podcasts": {
@@ -4423,6 +4596,6 @@
   "search": false,
   "tavily": true,
   "ntfy": true,
-  "run": "2026-12-30T06:21Z"
+  "run": "2026-12-31T06:26Z"
  }
 }
