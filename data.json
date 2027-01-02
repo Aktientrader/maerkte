@@ -1,12 +1,8 @@
 {
  "calendar": [
   {
-   "d": "1. Januar 2027",
-   "t": "Beginn des staatlich geförderten Aktiensparens in Deutschland als Altersvorsorge"
-  },
-  {
-   "d": "1. Januar 2027",
-   "t": "Eröffnung des Insolvenzverfahrens der Warenhauskette Galeria"
+   "d": "4. Januar 2027",
+   "t": "Beginn der neuen Handelswoche mit wichtigen US-Wirtschaftsdaten"
   },
   {
    "d": "9. Januar 2027",
@@ -15,6 +11,10 @@
   {
    "d": "21. Januar 2027",
    "t": "Netflix veröffentlicht Ergebnisse des vierten Quartals 2026"
+  },
+  {
+   "d": "28. Januar 2027",
+   "t": "Intel veröffentlicht Quartalsergebnisse"
   }
  ],
  "date": "Donnerstag, 31. Dezember 2026",
@@ -27,43 +27,43 @@
     "why": "Gab um 0,50 % auf 208,00 EUR nach."
    }
   ],
-  "summary": "Der DAX beendete das Börsenjahr 2026 mit einem Jahresplus von über 8 Prozent und zeigte sich zum Jahresultimo robust.",
+  "summary": "Der DAX beendete den Handelstag am 30. Dezember 2026 mit einem Plus von 0,35 % bei 26.585,06 Punkten und schloss das Jahr mit einem deutlichen Gesamtgewinn ab.",
   "updated": "1. Januar 2027",
   "winners": [
    {
     "n": "SAP",
     "p": 1.21,
     "s": "XETR:SAP",
-    "why": "Legte um 1,21 % auf 195,50 EUR zu."
-   },
-   {
-    "n": "Siemens",
-    "p": 0.79,
-    "s": "XETR:SIE",
-    "why": "Stieg um 0,79 % auf 266,65 EUR."
+    "why": "Stieg um 1,21 % auf 195,50 EUR; gestützt von starkem Cloud-Umsatzwachstum von 26 % und positiven Zielen für 2027."
    },
    {
     "n": "Adidas",
     "p": 0.82,
     "s": "XETR:ADS",
-    "why": "Gewann 0,82 % auf 165,50 EUR."
+    "why": "Gewann 0,82 % auf 165,50 EUR nach optimistischen Analysteneinschätzungen von der Citigroup."
+   },
+   {
+    "n": "Siemens",
+    "p": 0.79,
+    "s": "XETR:SIE",
+    "why": "Legte um 0,79 % auf 266,65 EUR zu und beendete das Jahr mit einem Jahresplus von rund 11 %."
    },
    {
     "n": "Dt. Bank",
     "p": 0.66,
     "s": "XETR:DBK",
-    "why": "Verzeichnete ein Plus von 0,66 % auf 31,25 EUR."
+    "why": "Stieg um 0,66 % auf 31,25 EUR."
    },
    {
     "n": "Bayer",
     "p": 0.65,
     "s": "XETR:BAYN",
-    "why": "Stieg um 0,65 % auf 55,74 EUR und wurde als einer der Gewinner des deutschen Börsenjahres 2026 genannt."
+    "why": "Legte um 0,65 % auf 55,74 EUR zu und gehörte zu den Gewinnern des Börsenjahres 2026."
    }
   ]
  },
  "drawdown": {
-  "close": 27555.18,
+  "close": 27264.36,
   "name": "Nasdaq 100",
   "record": 31224.47,
   "recordDate": "nicht belegt"
@@ -83,99 +83,106 @@
     "why": "Investiert wegen des rasanten Anstiegs KI-gestützter Angriffsmethoden aggressiv in Cybersecurity-Unternehmen."
    }
   ],
-  "note": "Analysteneinschätzungen aus den Schlagzeilen.",
-  "updated": "1. Januar 2027"
+  "note": "Analysteneinschätzungen aus den vorliegenden Schlagzeilen.",
+  "updated": "2. Januar 2027"
  },
  "feed": {
   "ideas": [
    {
     "call": "Kaufidee prüfen",
-    "risk": "Hohe Bewertungsaufschläge und Zyklizität im Halbleitersektor.",
+    "risk": "Zyklische Schwankungen und Halbleitermarktrisiken.",
     "sym": "MU",
     "tv": "NASDAQ:MU",
-    "why": "Micron wird laut Finanzberichten mit einem niedrigen Forward-Multiple gehandelt, und HBM-Volumina für 2027 sind bereits weitgehend ausverkauft.",
-    "why_desc": "Bewertung und Nachfrage"
-   },
-   {
-    "call": "Kaufidee prüfen",
-    "risk": "Makroökonomischer Druck und Konsumzurückhaltung.",
-    "sym": "PYPL",
-    "tv": "NASDAQ:PYPL",
-    "why": "Wird laut Marktanalysen zu niedrigen Forward-Earnings-Multiplikatoren bei stabiler Geschäftsentwicklung gehandelt.",
+    "why": "Micron wird laut Finanzberichten zu 4x der Gewinnprognosen für 2027 gehandelt und die HBM-Kapazitäten sind für 2027 bereits weitgehend ausverkauft.",
     "why_desc": "Günstige Bewertung"
    },
    {
-    "call": "Beobachten",
-    "risk": "Wettbewerbsdruck und geopolitische Risiken.",
-    "sym": "NVDA",
-    "tv": "NASDAQ:NVDA",
-    "why": "Nach einem schwierigen Jahr 2022 und den Jüngsten Belastungen setzen Analysten auf ein mögliches Comeback im Jahr 2027.",
-    "why_desc": "Erholungspotenzial"
+    "call": "Kaufidee prüfen",
+    "risk": "Hoher Bewertungsdruck und Wettbewerb im Cloud-Markt.",
+    "sym": "CRWV",
+    "tv": "NASDAQ:CRWV",
+    "why": "Cantor Fitzgerald hat das Kursziel für CoreWeave von 96 USD auf 104 USD angehoben und behält das Overweight-Rating bei.",
+    "why_desc": "Kurszielerhöhung"
+   },
+   {
+    "call": "Kaufidee prüfen",
+    "risk": "Konsumzurückhaltung im Bekleidungssektor.",
+    "sym": "COLM",
+    "tv": "NASDAQ:COLM",
+    "why": "Columbia Sportswear übertraf im 3. Quartal die Erwartungen beim Umsatz und hob die Prognose für das Gesamtjahr an.",
+    "why_desc": "Prognoseanhebung"
    },
    {
     "call": "Eher meiden",
-    "risk": "Lieferkettenprobleme und gesenkte Prognosen.",
+    "risk": "Lieferkettenprobleme und sinkende Margen.",
     "sym": "CYIENTDLM",
     "tv": "NSE:CYIENTDLM",
-    "why": "Das Unternehmen musste kürzlich seine FY27-Prognose wegen Lieferkettenengpässen senken, was Kursstürze auslöste.",
+    "why": "Das Unternehmen hat seine FY27-Umsatz- und EBITDA-Margenerwartungen wegen Lieferkettenengpässen gesenkt, worauf der Kurs stark einbrach.",
     "why_desc": "Gesenkte Guidance"
    }
   ],
   "items": [
    {
-    "h": "US-Aktien beenden schlechtestes Jahr seit 2022 mit Verlusten an Silvester",
-    "mood": "neg",
-    "prio": 3,
-    "src": "Reuters",
-    "sum": "Die Wall Street schloss das Jahr 2026 mit einem breit angelegten Ausverkauf und Verlusten am letzten Handelstag ab.",
-    "t": "Fri, 01 Jan 2027 00:46",
-    "tk": [
-     "FOREXCOM:SPXUSD"
-    ]
-   },
-   {
-    "h": "USA erhöhen Schutzzölle auf kanadische Autos und Autoteile auf 35 Prozent",
+    "h": "US-Regierung erhöht Zölle auf kanadische Autos auf 35 Prozent",
     "mood": "neg",
     "prio": 3,
     "src": "Tagesschau Wirtschaft",
-    "sum": "Die US-Regierung verschärft den Handelsstreit mit Kanada durch eine deutliche Erhöhung der Zölle auf Autos und Autoteile.",
+    "sum": "Die US-Regierung hebt die Zölle auf kanadische Autos und Autoteile von 25 auf 35 Prozent an. Kanada droht mit Gegenmaßnahmen.",
     "t": "Fri, 01 Jan 2027 07:02",
     "tk": []
    },
    {
-    "h": "Ölpreis legt zum Jahresausklang durch Iran-Sorgen kräftig zu",
+    "h": "Ölpreise steigen nach neuen US- und Israel-Angriffen auf den Iran",
     "mood": "neu",
-    "prio": 2,
-    "src": "Finanzen.net",
-    "sum": "Rohöl verteuerte sich im Zuge geopolitischer Spannungen und Sorgen rund um den Iran zum Jahresende.",
-    "t": "Thu, 31 Dec 2026 13:47",
+    "prio": 3,
+    "src": "MarketWatch",
+    "sum": "Militärische Schläge im Nahen Osten lassen die Rohölpreise auf Handelsplattformen steigen.",
+    "t": "Sat, 02 Jan 2027 02:26",
     "tk": [
      "NYMEX:CL.F"
     ]
    },
    {
-    "h": "Trump verhängt Importzoll auf Kupfer und schockt Rohstoffmärkte",
-    "mood": "neg",
+    "h": "Mindestlohn in Deutschland steigt auf 14,60 Euro",
+    "mood": "pos",
     "prio": 2,
-    "src": "Manager Magazin",
-    "sum": "Neue Zölle auf Kupfer lösten weltweite Versorgungsängste und starke Preissprünge aus.",
-    "t": "Thu, 31 Dec 2026 10:11",
+    "src": "Tagesschau Wirtschaft",
+    "sum": "Seit dem 1. Januar gilt in Deutschland ein neuer gesetzlicher Mindestlohn von 14,60 Euro pro Stunde.",
+    "t": "Fri, 01 Jan 2027 15:54",
     "tk": []
    },
    {
-    "h": "Analysten blicken zuversichtlich auf das KI-Comeback 2027",
+    "h": "Ende des Tankrabatts führt zu Preissprung an Zapfsäulen",
+    "mood": "neg",
+    "prio": 2,
+    "src": "Tagesschau Wirtschaft",
+    "sum": "Mit dem Auslaufen der Sonderregelungen zum Jahreswechsel sind die Kraftstoffpreise für Benzin und Diesel sofort gestiegen.",
+    "t": "Fri, 01 Jan 2027 14:16",
+    "tk": []
+   },
+   {
+    "h": "Fed-Protokoll zeigt Bereitschaft zu weiteren Zinserhöhungen",
+    "mood": "neg",
+    "prio": 2,
+    "src": "CNBC",
+    "sum": "Das Protokoll der Sitzung vom 8.-9. Dezember offenbart, dass Fed-Offizielle weitere Zinsanhebungen für möglich halten.",
+    "t": "Wed, 30 Dec 2026 19:43",
+    "tk": []
+   },
+   {
+    "h": "Ehang erhält Flugtaxi-Lizenz in Sri Lanka",
     "mood": "pos",
     "prio": 1,
-    "src": "MarketWatch",
-    "sum": "Trotz eines schwierigen Jahres 2026 für Technologie-Schwergewichte setzen Experten im kommenden Jahr auf deutliche Erholungseffekte.",
-    "t": "Thu, 31 Dec 2026 20:35",
+    "src": "CNBC",
+    "sum": "Das chinesische Unternehmen Ehang erhält erstmals außerhalb Chinas ein Betreiberzertifikat für Lufttaxis.",
+    "t": "Wed, 30 Dec 2026 23:13",
     "tk": [
-     "NASDAQ:NVDA"
+     "NASDAQ:EH"
     ]
    }
   ],
-  "note": "Ausgewählte Nachrichten aus den bereitgestellten Quellen.",
-  "updated": "1. Januar 2027"
+  "note": "Auswahl aktueller Berichte aus den Quellen.",
+  "updated": "2. Januar 2027"
  },
  "indices": [
   {
@@ -207,7 +214,7 @@
     "NASDAQ:MSFT",
     "NASDAQ:ADBE"
    ],
-   "x": "Große Tech-Konzerne bleiben trotz historisch hoher Bewertungen zentrale Pfeiler des Gesamtmarktes."
+   "x": "Große Tech-Konzerne bleiben trotz hoher Bewertungen zentrale Pfeiler des Gesamtmarktes."
   },
   {
    "r": "Geopolitische Kontrollen und Lieferkettenengpässe.",
@@ -242,138 +249,155 @@
    "n": "XOM",
    "p": 1.19,
    "s": "NYSE:XOM",
-   "why": "Stieg um 1,19 % auf 163,73 USD, gestützt von festeren Ölpreisen und geopolitischen Sorgen."
+   "why": "Legte um 1.19 % auf 163.73 USD zu, gestützt von steigenden Rohölpreisen und geplante Öl-Lieferungen aus Brasilien."
   },
   {
    "n": "TSLA",
    "p": 0.63,
    "s": "NASDAQ:TSLA",
-   "why": "Legte um 0,63 % auf 389,99 USD zu."
+   "why": "Stieg um 0.63 % auf 389.99 USD."
   },
   {
-   "n": "GOOGL",
-   "p": -0.28,
-   "s": "NASDAQ:GOOGL",
-   "why": "Gab um 0,28 % auf 281,25 USD nach."
+   "n": "PEP",
+   "p": 0.35,
+   "s": "NASDAQ:PEP",
+   "why": "Gewann 0.35 % auf 139.26 USD."
   },
   {
-   "n": "AAPL",
-   "p": -0.78,
-   "s": "NASDAQ:AAPL",
-   "why": "Sank um 0,78 % auf 337,33 USD."
-  },
-  {
-   "n": "MSFT",
-   "p": -1.05,
-   "s": "NASDAQ:MSFT",
-   "why": "Verlor 1,05 % auf 457,31 USD."
-  },
-  {
-   "n": "NVDA",
-   "p": -1.33,
-   "s": "NASDAQ:NVDA",
-   "why": "Gab um 1,33 % auf 134,85 USD nach."
-  },
-  {
-   "n": "INTC",
-   "p": -1.86,
-   "s": "NASDAQ:INTC",
-   "why": "Sank um 1,86 % auf 55,52 USD."
+   "n": "ORCL",
+   "p": -2.1,
+   "s": "NYSE:ORCL",
+   "why": "Fiel um 2.10 % auf 111.04 USD im Zuge des breiten Ausverkaufs bei Software- und Cloud-Werten."
   },
   {
    "n": "V",
    "p": -2.0,
    "s": "NYSE:V",
-   "why": "Verlor 2,00 % auf 434,24 USD."
+   "why": "Verlor 2.00 % auf 434.24 USD."
+  },
+  {
+   "n": "MA",
+   "p": -1.91,
+   "s": "NYSE:MA",
+   "why": "Gab um 1.91 % auf 663.60 USD nach, da Sorgen über Zinsentwicklungen und Konsumausgaben belasteten."
+  },
+  {
+   "n": "INTC",
+   "p": -1.86,
+   "s": "NASDAQ:INTC",
+   "why": "Sank um 1.86 % auf 55.52 USD, obwohl Berichte über Bestellungen chinesischer Kunden vorlagen."
+  },
+  {
+   "n": "AVGO",
+   "p": -1.74,
+   "s": "NASDAQ:AVGO",
+   "why": "Fiel um 1.74 % auf 386.85 USD."
   }
  ],
  "news": {
   "items": [
    {
-    "dir": "Handelspolitik",
-    "down": "Kanadische Autoindustrie",
-    "h": "USA erhöhen Zölle auf kanadische Autos und Autoteile auf 35 Prozent",
+    "dir": "Handelskonflikt",
+    "down": "Kanadische Automobilhersteller",
+    "h": "USA erhöhen Autozölle auf Kanada auf 35 Prozent",
     "reg": "Nordamerika",
     "tk": [],
-    "up": "US-Inlandsmarkt",
-    "what": "Die US-Regierung hat die Zölle im Handelsstreit mit Kanada angehoben, woraufhin der kanadische Premier Carney mit Gegenmaßnahmen drohte."
+    "up": "US-Automobilsektor",
+    "what": "Die USA heben die Einfuhrzölle auf kanadische Fahrzeuge an. Kanadas Regierung droht mit Gegenmaßnahmen."
    },
    {
-    "dir": "Rohstoffmärkte",
-    "down": "Industrielle Abnehmer",
-    "h": "Trump verhängt US-Importzölle auf Kupfer",
-    "reg": "USA / Welt",
+    "dir": "Freihandel",
+    "down": "Geschützte heimische Märkte",
+    "h": "EU und Indonesien einigen sich auf Zollabbau",
+    "reg": "Europa / Asien",
     "tk": [],
-    "up": "Rohstoffpreise",
-    "what": "Die von den USA verhängten Kupferzölle führten zu globalen Versorgungsängsten und spürbaren Preisanstiegen."
+    "up": "Exportwirtschaft",
+    "what": "Die Europäische Union und Indonesien bauen gegenseitig Importzölle ab."
+   },
+   {
+    "dir": "Geopolitik",
+    "down": "Verbraucher und Rohstoffimporteure",
+    "h": "Spannungen im Nahen Osten treiben Ölpreise",
+    "reg": "Naher Osten",
+    "tk": [
+     "NYMEX:CL.F"
+    ],
+    "up": "Energiesektor",
+    "what": "Angriffe auf den Iran und Sorgen um die Straße von Hormus lassen Rohölpreise steigen."
    }
   ],
-  "note": "Globale Ereignisse aus den aktuellen Berichten.",
-  "updated": "1. Januar 2027"
+  "note": "Wichtige globale Entwicklungen aus den Berichten.",
+  "updated": "2. Januar 2027"
  },
  "radar": [
   {
    "n": "Capital One",
-   "r": "Übernahme von Cars.com für rund 993 Millionen USD vereinbart.",
+   "r": "Kauf von Cars.com für rund 993 Millionen USD angekündigt.",
    "s": "NYSE:COF",
    "src": "CNBC, 21. Dez. 2026",
-   "th": "Ausbau des Portfolios im Autosektor."
+   "th": "Erweiterung des Portfolios im Automobilbereich."
   },
   {
    "n": "Ehang",
-   "r": "Erste ausländische Flugtaxi-Lizenz außerhalb Chinas in Sri Lanka erhalten.",
+   "r": "Erste Flugtaxi-Betreiberlizenz außerhalb Chinas in Sri Lanka erhalten.",
    "s": "NASDAQ:EH",
    "src": "CNBC, 30. Dez. 2026",
-   "th": "Kommerzialisierung der Luftmobilität."
+   "th": "Kommerzielle Nutzung von Lufttaxis."
   }
  ],
  "report": [
   {
-   "h": "Wall Street beendet das Börsenjahr 2026 mit Verlusten",
+   "h": "US-Märkte beenden Börsenjahr 2026 mit Verlusten",
    "p": [
-    "Die US-Aktienmärkte verzeichneten zum Jahresausklang am 31. Dezember 2026 einen breiten Abverkauf und beendeten das Jahr mit Verlusten. Der S&P 500 schloss bei 7.265,61 Punkten (-0,90 %), während der Nasdaq Composite auf 24.493,17 Zähler (-0,96 %) fiel.",
-    "Der Dow Jones Industrial Average gab um 0,88 % auf 49.520,78 Punkte nach, und der technologielastige Nasdaq 100 verlor 1,06 % auf 27.264,36 Zähler. Damit markierte das Jahresende für US-Investoren das schwächste Börsenjahr seit 2022."
+    "Die US-Aktienmärkte haben den letzten Handelstag des Jahres am 31. Dezember 2026 mit breiten Abschlägen beendet. Der S&P 500 verlor 0,90 % auf 7.265,61 Punkte, während der Nasdaq Composite um 0,96 % auf 24.493,17 Zähler nachgab.",
+    "Der Dow Jones Industrial Average sank um 0,88 % auf 49.520,78 Punkte und der Nasdaq 100 büßte 1,06 % auf 27.264,36 Punkte ein. Damit schlossen die Wall-Street-Indizes ein turbulentes Börsenjahr schwach ab."
    ]
   },
   {
-   "h": "Geopolitische Spannungen und neue US-Zölle belasten Märkte",
+   "h": "Handelspolitik und Geopolitik belasten das Sentiment",
    "p": [
-    "Neben anhaltenden Inflationssorgen und einer falkenhaften Haltung der US-Notenbank prägten neue handelspolitische Maßnahmen das Marktgeschehen. Die US-Regierung erhöhte die Einfuhrzölle auf Autos und Autoteile aus Kanada von 25 auf 35 Prozent, was im Nachbarland scharfe Kritik und Drohungen mit Gegenmaßnahmen auslöste.",
-    "Zusätzlich sorgten von US-Präsident Trump verhängte Kupferzölle für Unruhe an den Rohstoffmärkten und schürten globale Versorgungsängste. Der Ölpreis (WTI) legte infolge von Sorgen um den Iran kräftig um 5,91 % auf 80,87 USD zu."
+    "Zusätzlicher Druck auf die Märkte entstand durch neue Zollsorgen und geopolitische Spannungen. Die US-Regierung kündigte eine Erhöhung der Zölle auf kanadische Autos und Autoteile von 25 auf 35 Prozent an, was scharfen Protest aus Ottawa nach sich zog.",
+    "Gleichzeitig sorgten militärische Entwicklungen im Nahen Osten für einen kräftigen Preissprung beim Rohöl. WTI-Öl stieg am 31. Dezember um 5,91 % auf 80,87 USD je Barrel, während Gold als sicherer Hafen um 1,79 % auf 3.596,70 USD zulegte."
    ]
   },
   {
-   "h": "Sektorenentwicklung und Edelmetalle",
+   "h": "Zins- und Notenbankausblick für 2027",
    "p": [
-    "Fast alle S&P-500-Sektoren schlossen den Handelstag im Minus. Besonders stark betroffen waren Industrie (-1,49 %), Technologie (-1,37 %) und Immobilien (-1,33 %). Lediglich der Energiesektor XLE verzeichnete ein kleines Plus von 0,11 %.",
-    "Sichere Häfen waren weiter gefragt: Gold verteuerte sich um 1,79 % auf 3.596,70 USD. Die Rendite der 10-jährigen US-Staatsanleihe stieg um 2,85 % auf 5,20 %."
+    "Aus den veröffentlichten Sitzungsprotokollen der Federal Reserve geht hervor, dass einige Währungshüter weiterhin offen für Zinsanhebungen sind. Die Rendite 10-jähriger US-Staatsanleihen stieg um 2,85 % auf 5,20 %.",
+    "Händler an den Terminmärkten sind gespalten über den Zinspfad für das Jahr 2027. Sorgen vor einer anhaltend restriktiven Geldpolitik dämpften die Stimmung der Anleger am Jahresende."
    ]
   },
   {
-   "h": "Deutscher DAX hält sich stabil zum Jahresende",
+   "h": "Sektorentwicklung an der Wall Street",
    "p": [
-    "Im Gegensatz zu den US-Börsen zeigte sich der deutsche Aktienmarkt zum Jahresschlusstag stabil. Der DAX beendete das Börsenjahr am 30. Dezember 2026 mit einem Plus von 0,35 % bei 26.585,06 Punkten und verbuchte auf Jahressicht ein soliden Gewinn von über 8 Prozent.",
-    "Zu den Gewinnern des Jahres in Deutschland zählten insbesondere Werte wie Bayer, während Rüstungswerte und Automobilwerte wechselhafte Verläufe zeigten."
+    "Fast alle S&P-500-Sektoren schlossen im roten Bereich. Zu den schwächsten Branchen gehörten Industrie XLB (-1,49 %), Technologie XLK (-1,37 %) sowie Immobilien XLRE (-1,33 %).",
+    "Einzig der Energiesektor XLE konnte sich mit einem leichten Plus von 0,11 % knapp im grünen Bereich halten, profitierend vom Anstieg der Rohölnotierungen."
+   ]
+  },
+  {
+   "h": "Deutscher Aktienmarkt schließt stabiler ab",
+   "p": [
+    "Der DAX beendete sein Börsenjahr bereits am 30. Dezember 2026 mit einem Zuwachs von 0,35 % bei 26.585,06 Punkten. Gewinne bei Schwergewichten wie SAP (+1,21 %) und Siemens (+0,79 %) stützten den deutschen Leitindex zum Jahresende."
    ]
   }
  ],
  "risks": [
-  "Anhaltende geopolitische Risiken und mögliche Eskalationen im Nahen Osten treiben die Energiepreise.",
-  "Neue protektionistische US-Handelszölle (wie auf Kupfer und kanadische Autos) belasten die globale Lieferkette.",
-  "Die restriktive Geldpolitik der Federal Reserve birgt das Risiko weiterer Zinserhöhungen im Jahr 2027."
+  "Anhaltende geopolitische Spannungen im Nahen Osten treiben die Energiepreise und die Inflation.",
+  "Verschärfte US-Zölle auf Autos und Rohstoffe drohen internationale Lieferketten zu belasten.",
+  "Die restriktive Haltung der US-Notenbank Fed könnte Zinsen 2027 weiter anheben."
  ],
  "scenarios": [
   {
-   "t": "Fortsetzung der Tech-Schwäche",
-   "x": "Hohe Bewertungen und steigende Anleiherenditen üben weiterhin Abwärtsdruck auf den Technologiesektor aus."
+   "t": "Zinsdruck hält an",
+   "x": "Die US-Notenbank Fed hebt die Zinsen im Jahr 2027 weiter an, was Aktienbewertungen belastet."
   },
   {
-   "t": "Rohstoff- und Inflationsrally",
-   "x": "Zölle und geopolitische Krisen halten Öl- und Metallpreise auf erhöhtem Niveau."
+   "t": "Rohstoffschock durch Konflikte",
+   "x": "Eskalationen im Nahen Osten führen zu dauerhaft hohen Öl- und Rohstoffpreisen."
   },
   {
-   "t": "Konjunkturelle Erholung in Europa",
-   "x": "Der DAX stabilisiert sich nach dem Jahresplus weiter auf hohem Niveau, gestützt von defensiven Werten."
+   "t": "Handelskonflikte weiten sich aus",
+   "x": "Steigende Importzölle verschlechtern die Rahmenbedingungen für die globale Automobil- und Fertigungsindustrie."
   }
  ],
  "sectors": [
@@ -423,7 +447,7 @@
   }
  ],
  "sectorsNote": "1-Tages-Veränderung der S&P-500-Sektor-ETFs zum Stand 31. Dezember 2026.",
- "summary": "Die US-Börsen beendeten das Jahr 2026 am 31. Dezember mit Verlusten und verzeichneten ihr schwächstes Jahr seit 2022. Belastend wirkten neue US-Zölle auf Kupfer und kanadische Autos sowie Inflations- und Zinssorgen. Rohöl und Gold legten kräftig zu.",
+ "summary": "Die US-Börsen gaben am 31. Dezember 2026 nach. Der S&P 500 verlor 0,90 %, der Nasdaq 100 sank um 1,06 %. Belastend wirkten neue US-Autozölle gegen Kanada sowie falkenhafte Signale der US-Notenbank. Rohöl und Gold verzeichneten deutliche Gewinne.",
  "ticker": [
   "FOREXCOM:SPXUSD",
   "NASDAQ:NDX",
@@ -432,22 +456,22 @@
   "NASDAQ:NVDA",
   "NYSE:XOM"
  ],
- "tl": "US-Merkte schließen enttäuschendes Börsenjahr 2026 mit Abverkäufen ab; S&P 500 bei 7265,61 Punkten, Öl und Gold steigen deutlich.",
+ "tl": "US-Märkte beenden Börsenjahr 2026 mit Verlusten; S&P 500 fällt am 31. Dezember auf 7265,61 Punkte.",
  "today": [
   {
-   "h": "Wall Street beendet 2026 mit breiten Verlusten",
-   "x": "Der S&P 500 verlor am letzten Handelstag 0,90 %, der Nasdaq Composite gab um 0,96 % nach."
+   "h": "US-Indizes beenden Jahr im Minus",
+   "x": "Der S&P 500 fiel am 31. Dezember um 0,90 %, der Nasdaq Composite gab um 0,96 % nach."
   },
   {
-   "h": "Neue US-Zölle auf kanadische Autos und Kupfer",
-   "x": "Die US-Regierung verschärft den Handelskurs mit Zöllen von 35 Prozent auf Autos aus Kanada."
+   "h": "Rohöl WTI und Gold legen spürbar zu",
+   "x": "Geopolitische Sorgen treiben Rohöl WTI um 5,91 % auf 80,87 USD, Gold steigt um 1,79 % auf 3.596,70 USD."
   },
   {
-   "h": "Rohöl und Gold gesucht",
-   "x": "Geopolitische Sorgen und Iran-Ängste treiben WTI-Öl um fast 6 % nach oben."
+   "h": "USA verschärfen Autozölle gegen Kanada",
+   "x": "Die US-Regierung hebt Importzölle auf kanadische Autos auf 35 Prozent an."
   }
  ],
- "updated": "1. Januar 2027",
+ "updated": "2. Januar 2027",
  "videos": [
   {
    "n": "CNBC",
@@ -497,7 +521,7 @@
   ]
  },
  "track": {
-  "updated": "1. Januar 2027",
+  "updated": "2. Januar 2027",
   "days": 5,
   "lessons": [
    {
@@ -3033,6 +3057,58 @@
     "entry": null,
     "spy0": 723.41,
     "verdict": "offen"
+   },
+   {
+    "id": "2027-01-02|Claude-Idee|MU|Kaufidee prüfen",
+    "date": "2027-01-02",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "MU",
+    "tv": "NASDAQ:MU",
+    "call": "Kaufidee prüfen",
+    "why": "Micron wird laut Finanzberichten zu 4x der Gewinnprognosen für 2027 gehandelt und die HBM-Kapazitäten sind für 2027 bereits weitgehend ausverkauft.",
+    "entry": 680.03,
+    "spy0": 723.41,
+    "verdict": "offen"
+   },
+   {
+    "id": "2027-01-02|Claude-Idee|CRWV|Kaufidee prüfen",
+    "date": "2027-01-02",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "CRWV",
+    "tv": "NASDAQ:CRWV",
+    "call": "Kaufidee prüfen",
+    "why": "Cantor Fitzgerald hat das Kursziel für CoreWeave von 96 USD auf 104 USD angehoben und behält das Overweight-Rating bei.",
+    "entry": 51.57,
+    "spy0": 723.41,
+    "verdict": "offen"
+   },
+   {
+    "id": "2027-01-02|Claude-Idee|COLM|Kaufidee prüfen",
+    "date": "2027-01-02",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "COLM",
+    "tv": "NASDAQ:COLM",
+    "call": "Kaufidee prüfen",
+    "why": "Columbia Sportswear übertraf im 3. Quartal die Erwartungen beim Umsatz und hob die Prognose für das Gesamtjahr an.",
+    "entry": 65.76,
+    "spy0": 723.41,
+    "verdict": "offen"
+   },
+   {
+    "id": "2027-01-02|Claude-Idee|CYIENTDLM|Eher meiden",
+    "date": "2027-01-02",
+    "src": "Claude",
+    "who": "Claude-Idee",
+    "sym": "CYIENTDLM",
+    "tv": "NSE:CYIENTDLM",
+    "call": "Eher meiden",
+    "why": "Das Unternehmen hat seine FY27-Umsatz- und EBITDA-Margenerwartungen wegen Lieferkettenengpässen gesenkt, worauf der Kurs stark einbrach.",
+    "entry": null,
+    "spy0": 723.41,
+    "verdict": "offen"
    }
   ]
  },
@@ -4667,10 +4743,10 @@
  },
  "meta": {
   "engine": "gemini",
-  "model": "gemini-3.5-flash-lite",
+  "model": "gemini-3.5-flash",
   "search": false,
   "tavily": true,
   "ntfy": true,
-  "run": "2027-01-01T06:22Z"
+  "run": "2027-01-02T06:08Z"
  }
 }
